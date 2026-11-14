@@ -63,6 +63,6 @@ $env:PUBLIC_TILE_PROXY_BASE = 'https://tiles.example.cn'
 npm --prefix shenzhen run build
 ```
 
-代理只接受 `/tiles/osm/tiles.json` 和限定缩放级别的 `/tiles/osm/{z}/{x}/{y}` 路径，不接受任意目标地址；应在代理前配置 HTTPS、缓存和来源限制。完整部署说明见 [tile-proxy/README.md](tile-proxy/README.md)。没有配置代理时仍使用原始地址；地图初始化失败后，点击重置视野按钮重试加载。
+代理只接受 OSM TileJSON、限定缩放级别的 `/tiles/osm/{z}/{x}/{y}` 与 `/tiles/osm-vector/{z}/{x}/{y}`，以及 `/tiles/assets/` 下的指定图标和字体资源，不接受任意目标地址；应在代理前配置 HTTPS、缓存和来源限制。完整部署说明见 [tile-proxy/README.md](tile-proxy/README.md)。没有配置代理时仍使用原始地址；地图初始化失败后，点击重置视野按钮重试加载。
 
 城市的数据、已去过站点和站点说明独立维护，详见 [成都说明](chengdu/README.md)、[东莞说明](dongguan/README.md)、[杭州说明](hangzhou/README.md)、[昆明说明](kunming/README.md)、[南宁说明](nanning/README.md)、[绍兴说明](shaoxing/README.md) 与 [深圳说明](shenzhen/README.md)。

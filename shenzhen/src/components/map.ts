@@ -21,7 +21,7 @@ function mountCity(data: MetroPayload, existingMap?: MapLibreMap, initialCamera?
   const { stations, lines, meta, visitedStations, coordinates, city, stationNotes, basemap, operatorsByStation, lineNames, neighbors, transportTransfers = {}, throughServices = [] } = data;
   // A same-origin or separately deployed proxy can be selected at build time.
   // The proxy keeps the upstream host out of browser requests while preserving
-  // the TileJSON-relative `/tiles/osm/...` paths expected by VersaTiles style.
+  // TileJSON-relative paths and the style's sprite and glyph resources.
   const configuredProxyBase = typeof import.meta.env.PUBLIC_TILE_PROXY_BASE === 'string'
     ? import.meta.env.PUBLIC_TILE_PROXY_BASE.trim().replace(/\/+$/, '')
     : '';
@@ -489,7 +489,13 @@ function mountCity(data: MetroPayload, existingMap?: MapLibreMap, initialCamera?
             label: '#333a36', labelHalo: '#ffffff',
           },
           layers: { roads: { paths: false, footway: false, steps: false }, pois: false, markings: false, transit: false, buildings: true, sites: false, airport: false, boundaries: false, land: { urban: false, agriculture: false }, labels: { streets: false, addresses: false } },
-          urls: { base: tileBase, osm: tileJsonUrl },
+          urls: {
+            base: tileBase, osm: tileJsonUrl,
+            ...(configuredProxyBase ? {
+              sprite: [{ id: 'base', url: `${configuredProxyBase}/tiles/assets/sprites/base` }],
+              glyphsPattern: `${configuredProxyBase}/tiles/assets/glyphs/{fontstack}/{range}.pbf`,
+            } : {}),
+          },
         }));
         for (const layer of style.layers) {
           if (layer.type === 'line' && layer.id.includes('street-')) {
