@@ -1,0 +1,4527 @@
+{
+  "1": [
+    {
+      "stations": [
+        "汉口北",
+        "滠口新城",
+        "滕子岗",
+        "堤角",
+        "新荣",
+        "丹水池:1",
+        "徐州新村",
+        "二七路",
+        "头道街",
+        "黄浦路",
+        "三阳路",
+        "大智路",
+        "循礼门",
+        "友谊路",
+        "利济北路",
+        "崇仁路",
+        "硚口路",
+        "太平洋",
+        "宗关",
+        "汉西一路",
+        "古田四路",
+        "古田三路",
+        "古田二路",
+        "古田一路",
+        "舵落口",
+        "竹叶海",
+        "额头湾",
+        "五环大道",
+        "东吴大道",
+        "码头潭公园",
+        "三店",
+        "径河"
+      ],
+      "maxStationDistance": 0.8,
+      "stationDistances": {
+        "汉口北": 0.0,
+        "滠口新城": 0.51,
+        "滕子岗": 0.28,
+        "堤角": 0.31,
+        "新荣": 0.58,
+        "丹水池:1": 0.25,
+        "徐州新村": 0.3,
+        "二七路": 0.51,
+        "头道街": 0.31,
+        "黄浦路": 0.25,
+        "三阳路": 0.53,
+        "大智路": 0.43,
+        "循礼门": 0.57,
+        "友谊路": 0.12,
+        "利济北路": 0.4,
+        "崇仁路": 0.54,
+        "硚口路": 0.49,
+        "太平洋": 0.45,
+        "宗关": 0.43,
+        "汉西一路": 0.42,
+        "古田四路": 0.48,
+        "古田三路": 0.38,
+        "古田二路": 0.25,
+        "古田一路": 0.36,
+        "舵落口": 0.59,
+        "竹叶海": 0.1,
+        "额头湾": 0.34,
+        "五环大道": 0.27,
+        "东吴大道": 0.38,
+        "码头潭公园": 0.8,
+        "三店": 0.38,
+        "径河": 0.0
+      },
+      "capsuleContacts": {
+        "黄浦路": [
+          1840.0,
+          1824.5
+        ],
+        "三阳路": [
+          1805.016,
+          1882.744
+        ],
+        "大智路": [
+          1770.0,
+          1924.0
+        ],
+        "循礼门": [
+          1726.573,
+          1969.5
+        ],
+        "宗关": [
+          1395.269,
+          2000.401
+        ],
+        "码头潭公园": [
+          829.735,
+          1674.893
+        ]
+      },
+      "segments": [
+        {
+          "from": "汉口北",
+          "to": "滠口新城",
+          "length": 203.0,
+          "directLength": 187.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "滠口新城",
+          "to": "滕子岗",
+          "length": 64.5,
+          "directLength": 63.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "滕子岗",
+          "to": "堤角",
+          "length": 62.6,
+          "directLength": 56.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "堤角",
+          "to": "新荣",
+          "length": 66.3,
+          "directLength": 62.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新荣",
+          "to": "丹水池:1",
+          "length": 94.8,
+          "directLength": 88.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "丹水池:1",
+          "to": "徐州新村",
+          "length": 93.7,
+          "directLength": 86.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "徐州新村",
+          "to": "二七路",
+          "length": 51.9,
+          "directLength": 49.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "二七路",
+          "to": "头道街",
+          "length": 52.8,
+          "directLength": 49.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "头道街",
+          "to": "黄浦路",
+          "length": 72.4,
+          "directLength": 66.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "黄浦路",
+          "to": "三阳路",
+          "length": 76.6,
+          "directLength": 70.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "三阳路",
+          "to": "大智路",
+          "length": 52.4,
+          "directLength": 50.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "大智路",
+          "to": "循礼门",
+          "length": 69.1,
+          "directLength": 67.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "循礼门",
+          "to": "友谊路",
+          "length": 55.9,
+          "directLength": 51.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "友谊路",
+          "to": "利济北路",
+          "length": 54.3,
+          "directLength": 50.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "利济北路",
+          "to": "崇仁路",
+          "length": 53.1,
+          "directLength": 50.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "崇仁路",
+          "to": "硚口路",
+          "length": 71.8,
+          "directLength": 66.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "硚口路",
+          "to": "太平洋",
+          "length": 62.3,
+          "directLength": 56.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "太平洋",
+          "to": "宗关",
+          "length": 93.7,
+          "directLength": 86.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "宗关",
+          "to": "汉西一路",
+          "length": 53.6,
+          "directLength": 50.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉西一路",
+          "to": "古田四路",
+          "length": 49.9,
+          "directLength": 47.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "古田四路",
+          "to": "古田三路",
+          "length": 47.9,
+          "directLength": 46.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "古田三路",
+          "to": "古田二路",
+          "length": 52.8,
+          "directLength": 48.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "古田二路",
+          "to": "古田一路",
+          "length": 94.2,
+          "directLength": 88.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "古田一路",
+          "to": "舵落口",
+          "length": 90.1,
+          "directLength": 81.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "舵落口",
+          "to": "竹叶海",
+          "length": 44.8,
+          "directLength": 43.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "竹叶海",
+          "to": "额头湾",
+          "length": 57.1,
+          "directLength": 50.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "额头湾",
+          "to": "五环大道",
+          "length": 93.7,
+          "directLength": 91.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "五环大道",
+          "to": "东吴大道",
+          "length": 96.6,
+          "directLength": 75.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "东吴大道",
+          "to": "码头潭公园",
+          "length": 53.9,
+          "directLength": 51.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "码头潭公园",
+          "to": "三店",
+          "length": 116.6,
+          "directLength": 108.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "三店",
+          "to": "径河",
+          "length": 64.8,
+          "directLength": 63.6,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 239,
+        "rawPointCount": 2268,
+        "maxTracedCorridorDeviation": 1.65,
+        "p95TracedCorridorDeviation": 1.11
+      }
+    }
+  ],
+  "2": [
+    {
+      "stations": [
+        "佛祖岭",
+        "藏龙东街",
+        "秀湖",
+        "金融港北",
+        "黄龙山路",
+        "武汉东站",
+        "佳园路",
+        "光谷大道",
+        "华中科技大学",
+        "珞雄路",
+        "光谷广场",
+        "杨家湾",
+        "虎泉",
+        "广埠屯",
+        "街道口",
+        "宝通寺",
+        "中南路",
+        "洪山广场",
+        "小龟山",
+        "螃蟹岬",
+        "积玉桥",
+        "江汉路",
+        "循礼门",
+        "中山公园",
+        "青年路",
+        "王家墩东",
+        "范湖",
+        "汉口火车站",
+        "长港路",
+        "常青花园",
+        "金银潭",
+        "常青城",
+        "宏图大道",
+        "盘龙城",
+        "巨龙大道",
+        "宋家岗",
+        "航空总部",
+        "天河机场"
+      ],
+      "maxStationDistance": 2.75,
+      "stationDistances": {
+        "佛祖岭": 0.0,
+        "藏龙东街": 0.21,
+        "秀湖": 0.11,
+        "金融港北": 0.27,
+        "黄龙山路": 0.22,
+        "武汉东站": 0.4,
+        "佳园路": 0.35,
+        "光谷大道": 0.1,
+        "华中科技大学": 0.82,
+        "珞雄路": 0.69,
+        "光谷广场": 0.48,
+        "杨家湾": 0.58,
+        "虎泉": 1.16,
+        "广埠屯": 0.48,
+        "街道口": 0.22,
+        "宝通寺": 0.33,
+        "中南路": 0.09,
+        "洪山广场": 2.75,
+        "小龟山": 0.3,
+        "螃蟹岬": 0.54,
+        "积玉桥": 0.49,
+        "江汉路": 0.58,
+        "循礼门": 1.09,
+        "中山公园": 0.19,
+        "青年路": 0.36,
+        "王家墩东": 0.16,
+        "范湖": 0.64,
+        "汉口火车站": 0.5,
+        "长港路": 0.49,
+        "常青花园": 0.62,
+        "金银潭": 0.36,
+        "常青城": 1.31,
+        "宏图大道": 1.01,
+        "盘龙城": 0.16,
+        "巨龙大道": 1.0,
+        "宋家岗": 0.26,
+        "航空总部": 0.27,
+        "天河机场": 0.0
+      },
+      "capsuleContacts": {
+        "武汉东站": [
+          2515.607,
+          2591.5
+        ],
+        "光谷广场": [
+          2340.494,
+          2471.5
+        ],
+        "虎泉": [
+          2174.246,
+          2420.5
+        ],
+        "街道口": [
+          2082.717,
+          2338.5
+        ],
+        "中南路": [
+          1970.524,
+          2272.0
+        ],
+        "洪山广场": [
+          1993.5,
+          2219.5
+        ],
+        "螃蟹岬": [
+          1891.315,
+          2170.5
+        ],
+        "积玉桥": [
+          1850.0,
+          2124.0
+        ],
+        "江汉路": [
+          1748.5,
+          2000.862
+        ],
+        "循礼门": [
+          1716.947,
+          1969.5
+        ],
+        "王家墩东": [
+          1591.204,
+          1914.0
+        ],
+        "范湖": [
+          1571.782,
+          1828.0
+        ],
+        "常青花园": [
+          1477.958,
+          1620.5
+        ],
+        "宏图大道": [
+          1675.0,
+          1434.0
+        ],
+        "巨龙大道": [
+          1542.875,
+          1170.437
+        ]
+      },
+      "segments": [
+        {
+          "from": "佛祖岭",
+          "to": "藏龙东街",
+          "length": 59.0,
+          "directLength": 54.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "藏龙东街",
+          "to": "秀湖",
+          "length": 113.0,
+          "directLength": 81.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "秀湖",
+          "to": "金融港北",
+          "length": 88.0,
+          "directLength": 90.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "金融港北",
+          "to": "黄龙山路",
+          "length": 119.9,
+          "directLength": 109.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "黄龙山路",
+          "to": "武汉东站",
+          "length": 66.1,
+          "directLength": 63.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武汉东站",
+          "to": "佳园路",
+          "length": 89.5,
+          "directLength": 81.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "佳园路",
+          "to": "光谷大道",
+          "length": 72.1,
+          "directLength": 55.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷大道",
+          "to": "华中科技大学",
+          "length": 56.5,
+          "directLength": 54.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "华中科技大学",
+          "to": "珞雄路",
+          "length": 57.0,
+          "directLength": 51.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "珞雄路",
+          "to": "光谷广场",
+          "length": 29.7,
+          "directLength": 28.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷广场",
+          "to": "杨家湾",
+          "length": 87.7,
+          "directLength": 87.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "杨家湾",
+          "to": "虎泉",
+          "length": 103.5,
+          "directLength": 94.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "虎泉",
+          "to": "广埠屯",
+          "length": 69.6,
+          "directLength": 64.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "广埠屯",
+          "to": "街道口",
+          "length": 68.8,
+          "directLength": 63.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "街道口",
+          "to": "宝通寺",
+          "length": 77.1,
+          "directLength": 70.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "宝通寺",
+          "to": "中南路",
+          "length": 84.4,
+          "directLength": 61.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "中南路",
+          "to": "洪山广场",
+          "length": 60.6,
+          "directLength": 55.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "洪山广场",
+          "to": "小龟山",
+          "length": 67.6,
+          "directLength": 61.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "小龟山",
+          "to": "螃蟹岬",
+          "length": 60.6,
+          "directLength": 54.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "螃蟹岬",
+          "to": "积玉桥",
+          "length": 87.9,
+          "directLength": 61.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "积玉桥",
+          "to": "江汉路",
+          "length": 209.3,
+          "directLength": 159.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "江汉路",
+          "to": "循礼门",
+          "length": 42.8,
+          "directLength": 42.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "循礼门",
+          "to": "中山公园",
+          "length": 81.6,
+          "directLength": 72.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "中山公园",
+          "to": "青年路",
+          "length": 64.3,
+          "directLength": 52.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "青年路",
+          "to": "王家墩东",
+          "length": 60.1,
+          "directLength": 56.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "王家墩东",
+          "to": "范湖",
+          "length": 94.3,
+          "directLength": 88.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "范湖",
+          "to": "汉口火车站",
+          "length": 61.9,
+          "directLength": 57.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉口火车站",
+          "to": "长港路",
+          "length": 89.9,
+          "directLength": 85.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "长港路",
+          "to": "常青花园",
+          "length": 96.8,
+          "directLength": 87.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "常青花园",
+          "to": "金银潭",
+          "length": 69.0,
+          "directLength": 65.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "金银潭",
+          "to": "常青城",
+          "length": 111.9,
+          "directLength": 82.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "常青城",
+          "to": "宏图大道",
+          "length": 169.9,
+          "directLength": 145.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "宏图大道",
+          "to": "盘龙城",
+          "length": 232.2,
+          "directLength": 215.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "盘龙城",
+          "to": "巨龙大道",
+          "length": 89.5,
+          "directLength": 74.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "巨龙大道",
+          "to": "宋家岗",
+          "length": 129.5,
+          "directLength": 123.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "宋家岗",
+          "to": "航空总部",
+          "length": 80.4,
+          "directLength": 79.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "航空总部",
+          "to": "天河机场",
+          "length": 355.6,
+          "directLength": 246.5,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 377,
+        "rawPointCount": 3551,
+        "maxTracedCorridorDeviation": 3.13,
+        "p95TracedCorridorDeviation": 1.47
+      }
+    }
+  ],
+  "3": [
+    {
+      "stations": [
+        "沌阳大道",
+        "东风公司",
+        "体育中心",
+        "三角湖",
+        "汉阳客运站",
+        "四新大道",
+        "陶家岭",
+        "龙阳村",
+        "王家湾",
+        "宗关",
+        "双墩",
+        "武汉商务区",
+        "云飞路",
+        "范湖",
+        "菱角湖",
+        "香港路",
+        "惠济二路",
+        "赵家条",
+        "罗家庄",
+        "二七小路",
+        "兴业路:3",
+        "后湖大道",
+        "市民之家",
+        "宏图大道"
+      ],
+      "maxStationDistance": 0.93,
+      "stationDistances": {
+        "沌阳大道": 0.0,
+        "东风公司": 0.16,
+        "体育中心": 0.35,
+        "三角湖": 0.09,
+        "汉阳客运站": 0.09,
+        "四新大道": 0.21,
+        "陶家岭": 0.08,
+        "龙阳村": 0.48,
+        "王家湾": 0.22,
+        "宗关": 0.93,
+        "双墩": 0.37,
+        "武汉商务区": 0.32,
+        "云飞路": 0.19,
+        "范湖": 0.61,
+        "菱角湖": 0.16,
+        "香港路": 0.57,
+        "惠济二路": 0.15,
+        "赵家条": 0.31,
+        "罗家庄": 0.38,
+        "二七小路": 0.68,
+        "兴业路:3": 0.22,
+        "后湖大道": 0.1,
+        "市民之家": 0.32,
+        "宏图大道": 0.0
+      },
+      "capsuleContacts": {
+        "王家湾": [
+          1303.522,
+          2115.5
+        ],
+        "宗关": [
+          1386.777,
+          2001.463
+        ],
+        "双墩": [
+          1421.938,
+          1959.483
+        ],
+        "武汉商务区": [
+          1501.554,
+          1901.5
+        ],
+        "范湖": [
+          1569.896,
+          1828.0
+        ],
+        "香港路": [
+          1710.982,
+          1845.982
+        ],
+        "后湖大道": [
+          1816.636,
+          1563.607
+        ],
+        "宏图大道": [
+          1681.5,
+          1434.0
+        ]
+      },
+      "segments": [
+        {
+          "from": "沌阳大道",
+          "to": "东风公司",
+          "length": 89.5,
+          "directLength": 85.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "东风公司",
+          "to": "体育中心",
+          "length": 46.8,
+          "directLength": 44.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "体育中心",
+          "to": "三角湖",
+          "length": 85.9,
+          "directLength": 81.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "三角湖",
+          "to": "汉阳客运站",
+          "length": 91.5,
+          "directLength": 87.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉阳客运站",
+          "to": "四新大道",
+          "length": 59.6,
+          "directLength": 55.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "四新大道",
+          "to": "陶家岭",
+          "length": 84.6,
+          "directLength": 78.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "陶家岭",
+          "to": "龙阳村",
+          "length": 58.8,
+          "directLength": 54.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "龙阳村",
+          "to": "王家湾",
+          "length": 64.3,
+          "directLength": 60.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "王家湾",
+          "to": "宗关",
+          "length": 157.5,
+          "directLength": 143.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "宗关",
+          "to": "双墩",
+          "length": 58.8,
+          "directLength": 53.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "双墩",
+          "to": "武汉商务区",
+          "length": 105.5,
+          "directLength": 96.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武汉商务区",
+          "to": "云飞路",
+          "length": 76.8,
+          "directLength": 65.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "云飞路",
+          "to": "范湖",
+          "length": 46.6,
+          "directLength": 42.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "范湖",
+          "to": "菱角湖",
+          "length": 104.9,
+          "directLength": 93.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "菱角湖",
+          "to": "香港路",
+          "length": 53.3,
+          "directLength": 50.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "香港路",
+          "to": "惠济二路",
+          "length": 68.9,
+          "directLength": 64.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "惠济二路",
+          "to": "赵家条",
+          "length": 45.6,
+          "directLength": 42.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "赵家条",
+          "to": "罗家庄",
+          "length": 52.1,
+          "directLength": 52.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "罗家庄",
+          "to": "二七小路",
+          "length": 41.1,
+          "directLength": 39.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "二七小路",
+          "to": "兴业路:3",
+          "length": 86.3,
+          "directLength": 80.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "兴业路:3",
+          "to": "后湖大道",
+          "length": 63.0,
+          "directLength": 57.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "后湖大道",
+          "to": "市民之家",
+          "length": 96.8,
+          "directLength": 76.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "市民之家",
+          "to": "宏图大道",
+          "length": 138.1,
+          "directLength": 116.8,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 187,
+        "rawPointCount": 1772,
+        "maxTracedCorridorDeviation": 2.28,
+        "p95TracedCorridorDeviation": 1.29
+      }
+    }
+  ],
+  "4": [
+    {
+      "stations": [
+        "柏林",
+        "新庙村",
+        "临嶂大道",
+        "蔡甸广场",
+        "凤凰路",
+        "新农",
+        "知音",
+        "集贤",
+        "新天",
+        "黄金口",
+        "孟家铺",
+        "永安堂",
+        "玉龙路",
+        "王家湾",
+        "十里铺",
+        "七里庙",
+        "五里墩",
+        "汉阳火车站",
+        "钟家村",
+        "拦江路",
+        "复兴路",
+        "首义路",
+        "武昌火车站",
+        "梅苑小区",
+        "中南路",
+        "洪山广场",
+        "楚河汉街",
+        "青鱼嘴",
+        "东亭",
+        "岳家嘴",
+        "铁机路",
+        "罗家港",
+        "园林路",
+        "仁和路",
+        "工业四路",
+        "杨春湖",
+        "武汉火车站"
+      ],
+      "maxStationDistance": 1.03,
+      "stationDistances": {
+        "柏林": 0.0,
+        "新庙村": 0.52,
+        "临嶂大道": 0.93,
+        "蔡甸广场": 0.34,
+        "凤凰路": 0.39,
+        "新农": 0.47,
+        "知音": 0.58,
+        "集贤": 0.53,
+        "新天": 0.57,
+        "黄金口": 0.27,
+        "孟家铺": 0.39,
+        "永安堂": 0.55,
+        "玉龙路": 0.51,
+        "王家湾": 0.48,
+        "十里铺": 0.16,
+        "七里庙": 0.2,
+        "五里墩": 0.35,
+        "汉阳火车站": 0.32,
+        "钟家村": 0.93,
+        "拦江路": 0.36,
+        "复兴路": 0.32,
+        "首义路": 0.5,
+        "武昌火车站": 0.93,
+        "梅苑小区": 0.46,
+        "中南路": 0.36,
+        "洪山广场": 1.03,
+        "楚河汉街": 0.2,
+        "青鱼嘴": 0.04,
+        "东亭": 0.45,
+        "岳家嘴": 0.61,
+        "铁机路": 0.68,
+        "罗家港": 0.39,
+        "园林路": 0.14,
+        "仁和路": 0.54,
+        "工业四路": 0.6,
+        "杨春湖": 0.58,
+        "武汉火车站": 0.0
+      },
+      "capsuleContacts": {
+        "王家湾": [
+          1301.115,
+          2115.5
+        ],
+        "十里铺": [
+          1352.789,
+          2132.876
+        ],
+        "钟家村": [
+          1610.0,
+          2198.0
+        ],
+        "复兴路": [
+          1797.041,
+          2294.0
+        ],
+        "武昌火车站": [
+          1887.043,
+          2316.798
+        ],
+        "中南路": [
+          1979.053,
+          2272.0
+        ],
+        "洪山广场": [
+          1999.5,
+          2219.5
+        ],
+        "岳家嘴": [
+          2128.054,
+          2023.851
+        ],
+        "园林路": [
+          2215.0,
+          1878.5
+        ]
+      },
+      "segments": [
+        {
+          "from": "柏林",
+          "to": "新庙村",
+          "length": 84.6,
+          "directLength": 81.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新庙村",
+          "to": "临嶂大道",
+          "length": 128.4,
+          "directLength": 117.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "临嶂大道",
+          "to": "蔡甸广场",
+          "length": 77.3,
+          "directLength": 73.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "蔡甸广场",
+          "to": "凤凰路",
+          "length": 128.5,
+          "directLength": 120.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "凤凰路",
+          "to": "新农",
+          "length": 82.6,
+          "directLength": 78.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新农",
+          "to": "知音",
+          "length": 105.1,
+          "directLength": 97.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "知音",
+          "to": "集贤",
+          "length": 126.6,
+          "directLength": 118.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "集贤",
+          "to": "新天",
+          "length": 81.8,
+          "directLength": 77.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新天",
+          "to": "黄金口",
+          "length": 159.4,
+          "directLength": 127.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "黄金口",
+          "to": "孟家铺",
+          "length": 157.7,
+          "directLength": 155.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "孟家铺",
+          "to": "永安堂",
+          "length": 88.1,
+          "directLength": 84.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "永安堂",
+          "to": "玉龙路",
+          "length": 74.6,
+          "directLength": 68.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "玉龙路",
+          "to": "王家湾",
+          "length": 53.8,
+          "directLength": 49.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "王家湾",
+          "to": "十里铺",
+          "length": 54.6,
+          "directLength": 52.2,
+          "maxOffBandFraction": 0.04
+        },
+        {
+          "from": "十里铺",
+          "to": "七里庙",
+          "length": 74.6,
+          "directLength": 69.2,
+          "maxOffBandFraction": 0.029
+        },
+        {
+          "from": "七里庙",
+          "to": "五里墩",
+          "length": 61.5,
+          "directLength": 57.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "五里墩",
+          "to": "汉阳火车站",
+          "length": 70.6,
+          "directLength": 65.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉阳火车站",
+          "to": "钟家村",
+          "length": 95.6,
+          "directLength": 74.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "钟家村",
+          "to": "拦江路",
+          "length": 49.5,
+          "directLength": 45.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "拦江路",
+          "to": "复兴路",
+          "length": 198.4,
+          "directLength": 182.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "复兴路",
+          "to": "首义路",
+          "length": 41.7,
+          "directLength": 41.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "首义路",
+          "to": "武昌火车站",
+          "length": 47.5,
+          "directLength": 44.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武昌火车站",
+          "to": "梅苑小区",
+          "length": 55.3,
+          "directLength": 52.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "梅苑小区",
+          "to": "中南路",
+          "length": 72.3,
+          "directLength": 58.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "中南路",
+          "to": "洪山广场",
+          "length": 61.9,
+          "directLength": 57.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "洪山广场",
+          "to": "楚河汉街",
+          "length": 60.3,
+          "directLength": 56.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "楚河汉街",
+          "to": "青鱼嘴",
+          "length": 83.1,
+          "directLength": 79.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "青鱼嘴",
+          "to": "东亭",
+          "length": 53.3,
+          "directLength": 51.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "东亭",
+          "to": "岳家嘴",
+          "length": 52.4,
+          "directLength": 49.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "岳家嘴",
+          "to": "铁机路",
+          "length": 67.4,
+          "directLength": 64.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "铁机路",
+          "to": "罗家港",
+          "length": 68.8,
+          "directLength": 56.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "罗家港",
+          "to": "园林路",
+          "length": 59.9,
+          "directLength": 52.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "园林路",
+          "to": "仁和路",
+          "length": 80.1,
+          "directLength": 74.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "仁和路",
+          "to": "工业四路",
+          "length": 98.6,
+          "directLength": 94.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "工业四路",
+          "to": "杨春湖",
+          "length": 64.3,
+          "directLength": 58.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "杨春湖",
+          "to": "武汉火车站",
+          "length": 52.6,
+          "directLength": 47.5,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 314,
+        "rawPointCount": 2979,
+        "maxTracedCorridorDeviation": 2.03,
+        "p95TracedCorridorDeviation": 1.24
+      }
+    }
+  ],
+  "5": [
+    {
+      "stations": [
+        "红霞",
+        "黄家湖(武科大)",
+        "中医药大学",
+        "白沙六路",
+        "光霞",
+        "张家湾",
+        "烽火村",
+        "八铺街",
+        "复兴路",
+        "彭刘杨",
+        "司门口黄鹤楼",
+        "昙华林武胜门",
+        "积玉桥",
+        "三层楼",
+        "三角路",
+        "徐家棚",
+        "杨园铁四院",
+        "余家头",
+        "科普公园",
+        "建设二路",
+        "和平公园",
+        "红钢城",
+        "青宜居",
+        "工人村",
+        "武钢",
+        "厂前",
+        "武汉站东广场"
+      ],
+      "maxStationDistance": 0.85,
+      "stationDistances": {
+        "红霞": 0.0,
+        "黄家湖(武科大)": 0.55,
+        "中医药大学": 0.42,
+        "白沙六路": 0.55,
+        "光霞": 0.58,
+        "张家湾": 0.14,
+        "烽火村": 0.56,
+        "八铺街": 0.65,
+        "复兴路": 0.41,
+        "彭刘杨": 0.51,
+        "司门口黄鹤楼": 0.56,
+        "昙华林武胜门": 0.46,
+        "积玉桥": 0.85,
+        "三层楼": 0.42,
+        "三角路": 0.5,
+        "徐家棚": 0.45,
+        "杨园铁四院": 0.24,
+        "余家头": 0.51,
+        "科普公园": 0.15,
+        "建设二路": 0.43,
+        "和平公园": 0.34,
+        "红钢城": 0.13,
+        "青宜居": 0.08,
+        "工人村": 0.42,
+        "武钢": 0.48,
+        "厂前": 0.16,
+        "武汉站东广场": 0.0
+      },
+      "capsuleContacts": {
+        "复兴路": [
+          1801.991,
+          2294.0
+        ],
+        "积玉桥": [
+          1845.0,
+          2121.5
+        ],
+        "徐家棚": [
+          1978.0,
+          1936.5
+        ],
+        "科普公园": [
+          2145.479,
+          1766.122
+        ]
+      },
+      "segments": [
+        {
+          "from": "红霞",
+          "to": "黄家湖(武科大)",
+          "length": 80.5,
+          "directLength": 77.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "黄家湖(武科大)",
+          "to": "中医药大学",
+          "length": 79.3,
+          "directLength": 72.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "中医药大学",
+          "to": "白沙六路",
+          "length": 215.1,
+          "directLength": 163.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "白沙六路",
+          "to": "光霞",
+          "length": 62.0,
+          "directLength": 61.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光霞",
+          "to": "张家湾",
+          "length": 110.5,
+          "directLength": 108.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "张家湾",
+          "to": "烽火村",
+          "length": 97.6,
+          "directLength": 90.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "烽火村",
+          "to": "八铺街",
+          "length": 75.0,
+          "directLength": 70.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "八铺街",
+          "to": "复兴路",
+          "length": 94.6,
+          "directLength": 88.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "复兴路",
+          "to": "彭刘杨",
+          "length": 44.8,
+          "directLength": 44.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "彭刘杨",
+          "to": "司门口黄鹤楼",
+          "length": 36.5,
+          "directLength": 34.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "司门口黄鹤楼",
+          "to": "昙华林武胜门",
+          "length": 54.6,
+          "directLength": 49.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "昙华林武胜门",
+          "to": "积玉桥",
+          "length": 54.3,
+          "directLength": 51.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "积玉桥",
+          "to": "三层楼",
+          "length": 68.4,
+          "directLength": 61.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "三层楼",
+          "to": "三角路",
+          "length": 95.2,
+          "directLength": 91.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "三角路",
+          "to": "徐家棚",
+          "length": 79.1,
+          "directLength": 74.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "徐家棚",
+          "to": "杨园铁四院",
+          "length": 81.5,
+          "directLength": 80.4,
+          "maxOffBandFraction": 0.032
+        },
+        {
+          "from": "杨园铁四院",
+          "to": "余家头",
+          "length": 73.9,
+          "directLength": 72.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "余家头",
+          "to": "科普公园",
+          "length": 94.0,
+          "directLength": 90.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "科普公园",
+          "to": "建设二路",
+          "length": 87.1,
+          "directLength": 81.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "建设二路",
+          "to": "和平公园",
+          "length": 71.7,
+          "directLength": 68.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "和平公园",
+          "to": "红钢城",
+          "length": 97.1,
+          "directLength": 91.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "红钢城",
+          "to": "青宜居",
+          "length": 110.8,
+          "directLength": 101.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "青宜居",
+          "to": "工人村",
+          "length": 89.1,
+          "directLength": 74.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "工人村",
+          "to": "武钢",
+          "length": 112.4,
+          "directLength": 104.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武钢",
+          "to": "厂前",
+          "length": 80.1,
+          "directLength": 51.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "厂前",
+          "to": "武汉站东广场",
+          "length": 59.8,
+          "directLength": 48.0,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 235,
+        "rawPointCount": 2214,
+        "maxTracedCorridorDeviation": 2.14,
+        "p95TracedCorridorDeviation": 1.25
+      }
+    }
+  ],
+  "6": [
+    {
+      "stations": [
+        "新城十一路",
+        "码头潭公园",
+        "五环体育中心",
+        "二雅路",
+        "海口三路",
+        "金银湖公园",
+        "金银湖",
+        "园博园北",
+        "轻工大学",
+        "常青花园",
+        "杨汊湖",
+        "石桥",
+        "唐家墩",
+        "三眼桥",
+        "香港路",
+        "苗栗路",
+        "大智路",
+        "江汉路",
+        "六渡桥",
+        "汉正街",
+        "武胜路",
+        "琴台",
+        "钟家村",
+        "马鹦路",
+        "建港",
+        "前进村",
+        "国博中心北",
+        "国博中心南",
+        "老关村",
+        "江城大道",
+        "车城东路",
+        "东风公司"
+      ],
+      "maxStationDistance": 1.27,
+      "stationDistances": {
+        "新城十一路": 0.0,
+        "码头潭公园": 0.56,
+        "五环体育中心": 0.28,
+        "二雅路": 0.55,
+        "海口三路": 0.53,
+        "金银湖公园": 0.31,
+        "金银湖": 0.23,
+        "园博园北": 0.4,
+        "轻工大学": 0.52,
+        "常青花园": 0.4,
+        "杨汊湖": 0.25,
+        "石桥": 0.55,
+        "唐家墩": 0.36,
+        "三眼桥": 0.14,
+        "香港路": 0.5,
+        "苗栗路": 0.14,
+        "大智路": 0.94,
+        "江汉路": 0.34,
+        "六渡桥": 0.27,
+        "汉正街": 0.03,
+        "武胜路": 0.67,
+        "琴台": 0.42,
+        "钟家村": 0.5,
+        "马鹦路": 0.32,
+        "建港": 0.16,
+        "前进村": 0.29,
+        "国博中心北": 0.25,
+        "国博中心南": 1.27,
+        "老关村": 0.47,
+        "江城大道": 0.16,
+        "车城东路": 0.48,
+        "东风公司": 0.0
+      },
+      "capsuleContacts": {
+        "码头潭公园": [
+          835.468,
+          1666.293
+        ],
+        "园博园北": [
+          1370.819,
+          1635.5
+        ],
+        "常青花园": [
+          1480.3,
+          1620.5
+        ],
+        "石桥": [
+          1605.471,
+          1682.721
+        ],
+        "香港路": [
+          1711.424,
+          1847.437
+        ],
+        "大智路": [
+          1762.5,
+          1922.0
+        ],
+        "江汉路": [
+          1748.5,
+          2001.974
+        ],
+        "钟家村": [
+          1604.5,
+          2198.0
+        ],
+        "国博中心南": [
+          1444.5,
+          2473.0
+        ],
+        "老关村": [
+          1390.762,
+          2549.946
+        ]
+      },
+      "segments": [
+        {
+          "from": "新城十一路",
+          "to": "码头潭公园",
+          "length": 81.7,
+          "directLength": 81.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "码头潭公园",
+          "to": "五环体育中心",
+          "length": 77.8,
+          "directLength": 70.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "五环体育中心",
+          "to": "二雅路",
+          "length": 93.0,
+          "directLength": 89.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "二雅路",
+          "to": "海口三路",
+          "length": 84.1,
+          "directLength": 79.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "海口三路",
+          "to": "金银湖公园",
+          "length": 80.6,
+          "directLength": 76.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "金银湖公园",
+          "to": "金银湖",
+          "length": 147.7,
+          "directLength": 131.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "金银湖",
+          "to": "园博园北",
+          "length": 101.0,
+          "directLength": 97.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "园博园北",
+          "to": "轻工大学",
+          "length": 72.3,
+          "directLength": 64.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "轻工大学",
+          "to": "常青花园",
+          "length": 45.3,
+          "directLength": 43.0,
+          "maxOffBandFraction": 0.045
+        },
+        {
+          "from": "常青花园",
+          "to": "杨汊湖",
+          "length": 135.5,
+          "directLength": 107.6,
+          "maxOffBandFraction": 0.017
+        },
+        {
+          "from": "杨汊湖",
+          "to": "石桥",
+          "length": 43.1,
+          "directLength": 40.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "石桥",
+          "to": "唐家墩",
+          "length": 96.4,
+          "directLength": 88.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "唐家墩",
+          "to": "三眼桥",
+          "length": 56.8,
+          "directLength": 52.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "三眼桥",
+          "to": "香港路",
+          "length": 64.9,
+          "directLength": 62.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "香港路",
+          "to": "苗栗路",
+          "length": 49.6,
+          "directLength": 46.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "苗栗路",
+          "to": "大智路",
+          "length": 45.1,
+          "directLength": 42.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "大智路",
+          "to": "江汉路",
+          "length": 87.1,
+          "directLength": 80.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "江汉路",
+          "to": "六渡桥",
+          "length": 57.3,
+          "directLength": 53.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "六渡桥",
+          "to": "汉正街",
+          "length": 61.1,
+          "directLength": 56.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉正街",
+          "to": "武胜路",
+          "length": 37.0,
+          "directLength": 34.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武胜路",
+          "to": "琴台",
+          "length": 114.2,
+          "directLength": 73.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "琴台",
+          "to": "钟家村",
+          "length": 59.3,
+          "directLength": 56.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "钟家村",
+          "to": "马鹦路",
+          "length": 75.3,
+          "directLength": 72.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "马鹦路",
+          "to": "建港",
+          "length": 85.7,
+          "directLength": 79.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "建港",
+          "to": "前进村",
+          "length": 54.1,
+          "directLength": 52.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "前进村",
+          "to": "国博中心北",
+          "length": 89.2,
+          "directLength": 86.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "国博中心北",
+          "to": "国博中心南",
+          "length": 52.0,
+          "directLength": 47.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "国博中心南",
+          "to": "老关村",
+          "length": 100.7,
+          "directLength": 94.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "老关村",
+          "to": "江城大道",
+          "length": 165.5,
+          "directLength": 135.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "江城大道",
+          "to": "车城东路",
+          "length": 133.3,
+          "directLength": 119.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "车城东路",
+          "to": "东风公司",
+          "length": 89.3,
+          "directLength": 83.9,
+          "maxOffBandFraction": 0.026
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 268,
+        "rawPointCount": 2545,
+        "maxTracedCorridorDeviation": 2.09,
+        "p95TracedCorridorDeviation": 1.35
+      }
+    }
+  ],
+  "7": [
+    {
+      "stations": [
+        "黄陂广场",
+        "百泰路",
+        "青仔村(轨道产业基地)",
+        "横店",
+        "裕福路",
+        "天阳大道",
+        "腾龙大道",
+        "巨龙大道",
+        "汤云海路",
+        "马池",
+        "园博园北",
+        "园博园",
+        "常码头",
+        "武汉商务区",
+        "王家墩东",
+        "取水楼",
+        "香港路",
+        "三阳路",
+        "徐家棚",
+        "湖北大学",
+        "新河街",
+        "螃蟹岬",
+        "小东门",
+        "武昌火车站",
+        "瑞安街",
+        "建安街",
+        "湖工大",
+        "板桥",
+        "野芷湖",
+        "新路村",
+        "大花岭",
+        "江夏客厅",
+        "谭鑫培公园",
+        "北华街",
+        "纸坊大街",
+        "青龙山地铁小镇"
+      ],
+      "maxStationDistance": 2.64,
+      "stationDistances": {
+        "黄陂广场": 0.0,
+        "百泰路": 0.4,
+        "青仔村(轨道产业基地)": 0.04,
+        "横店": 0.34,
+        "裕福路": 0.12,
+        "天阳大道": 0.51,
+        "腾龙大道": 0.46,
+        "巨龙大道": 0.17,
+        "汤云海路": 0.26,
+        "马池": 0.17,
+        "园博园北": 0.17,
+        "园博园": 0.39,
+        "常码头": 0.37,
+        "武汉商务区": 0.4,
+        "王家墩东": 0.28,
+        "取水楼": 0.1,
+        "香港路": 0.26,
+        "三阳路": 0.43,
+        "徐家棚": 2.64,
+        "湖北大学": 0.06,
+        "新河街": 0.51,
+        "螃蟹岬": 0.13,
+        "小东门": 0.52,
+        "武昌火车站": 0.46,
+        "瑞安街": 0.12,
+        "建安街": 0.15,
+        "湖工大": 0.46,
+        "板桥": 0.57,
+        "野芷湖": 0.5,
+        "新路村": 0.28,
+        "大花岭": 0.32,
+        "江夏客厅": 0.53,
+        "谭鑫培公园": 0.28,
+        "北华街": 0.12,
+        "纸坊大街": 0.22,
+        "青龙山地铁小镇": 0.0
+      },
+      "capsuleContacts": {
+        "巨龙大道": [
+          1548.577,
+          1173.288
+        ],
+        "园博园北": [
+          1371.549,
+          1635.5
+        ],
+        "武汉商务区": [
+          1500.561,
+          1901.5
+        ],
+        "王家墩东": [
+          1591.337,
+          1913.834
+        ],
+        "香港路": [
+          1715.086,
+          1850.086
+        ],
+        "三阳路": [
+          1795.192,
+          1884.381
+        ],
+        "徐家棚": [
+          1972.0,
+          1944.5
+        ],
+        "螃蟹岬": [
+          1889.406,
+          2170.5
+        ],
+        "武昌火车站": [
+          1883.977,
+          2315.409
+        ],
+        "野芷湖": [
+          1901.5,
+          2754.839
+        ]
+      },
+      "segments": [
+        {
+          "from": "黄陂广场",
+          "to": "百泰路",
+          "length": 119.6,
+          "directLength": 109.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "百泰路",
+          "to": "青仔村(轨道产业基地)",
+          "length": 148.8,
+          "directLength": 139.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "青仔村(轨道产业基地)",
+          "to": "横店",
+          "length": 633.6,
+          "directLength": 550.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "横店",
+          "to": "裕福路",
+          "length": 142.5,
+          "directLength": 130.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "裕福路",
+          "to": "天阳大道",
+          "length": 146.2,
+          "directLength": 136.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "天阳大道",
+          "to": "腾龙大道",
+          "length": 258.0,
+          "directLength": 241.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "腾龙大道",
+          "to": "巨龙大道",
+          "length": 122.4,
+          "directLength": 111.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "巨龙大道",
+          "to": "汤云海路",
+          "length": 130.7,
+          "directLength": 116.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汤云海路",
+          "to": "马池",
+          "length": 318.0,
+          "directLength": 290.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "马池",
+          "to": "园博园北",
+          "length": 122.4,
+          "directLength": 111.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "园博园北",
+          "to": "园博园",
+          "length": 136.6,
+          "directLength": 122.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "园博园",
+          "to": "常码头",
+          "length": 107.9,
+          "directLength": 100.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "常码头",
+          "to": "武汉商务区",
+          "length": 95.9,
+          "directLength": 86.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武汉商务区",
+          "to": "王家墩东",
+          "length": 95.0,
+          "directLength": 90.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "王家墩东",
+          "to": "取水楼",
+          "length": 70.3,
+          "directLength": 65.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "取水楼",
+          "to": "香港路",
+          "length": 79.4,
+          "directLength": 74.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "香港路",
+          "to": "三阳路",
+          "length": 119.9,
+          "directLength": 95.2,
+          "maxOffBandFraction": 0.02
+        },
+        {
+          "from": "三阳路",
+          "to": "徐家棚",
+          "length": 198.0,
+          "directLength": 181.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "徐家棚",
+          "to": "湖北大学",
+          "length": 95.2,
+          "directLength": 73.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "湖北大学",
+          "to": "新河街",
+          "length": 126.2,
+          "directLength": 118.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新河街",
+          "to": "螃蟹岬",
+          "length": 56.8,
+          "directLength": 56.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "螃蟹岬",
+          "to": "小东门",
+          "length": 60.5,
+          "directLength": 58.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "小东门",
+          "to": "武昌火车站",
+          "length": 93.0,
+          "directLength": 87.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武昌火车站",
+          "to": "瑞安街",
+          "length": 116.9,
+          "directLength": 102.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "瑞安街",
+          "to": "建安街",
+          "length": 70.8,
+          "directLength": 69.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "建安街",
+          "to": "湖工大",
+          "length": 133.1,
+          "directLength": 125.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "湖工大",
+          "to": "板桥",
+          "length": 65.7,
+          "directLength": 62.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "板桥",
+          "to": "野芷湖",
+          "length": 90.1,
+          "directLength": 83.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "野芷湖",
+          "to": "新路村",
+          "length": 151.2,
+          "directLength": 127.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新路村",
+          "to": "大花岭",
+          "length": 193.6,
+          "directLength": 182.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "大花岭",
+          "to": "江夏客厅",
+          "length": 158.8,
+          "directLength": 146.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "江夏客厅",
+          "to": "谭鑫培公园",
+          "length": 123.3,
+          "directLength": 119.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "谭鑫培公园",
+          "to": "北华街",
+          "length": 80.1,
+          "directLength": 77.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "北华街",
+          "to": "纸坊大街",
+          "length": 85.7,
+          "directLength": 83.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "纸坊大街",
+          "to": "青龙山地铁小镇",
+          "length": 186.4,
+          "directLength": 171.8,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 523,
+        "rawPointCount": 4942,
+        "maxTracedCorridorDeviation": 2.48,
+        "p95TracedCorridorDeviation": 1.34
+      }
+    }
+  ],
+  "8": [
+    {
+      "stations": [
+        "金潭路",
+        "宏图大道",
+        "塔子湖",
+        "中一路",
+        "竹叶山",
+        "赵家条",
+        "黄浦路",
+        "徐家棚",
+        "徐东",
+        "汪家墩",
+        "岳家嘴",
+        "梨园",
+        "省博湖北日报",
+        "中南医院",
+        "水果湖",
+        "洪山路",
+        "小洪山",
+        "街道口",
+        "马房山",
+        "文治街",
+        "文昌路",
+        "省农科院",
+        "马湖",
+        "野芷湖",
+        "黄家湖地铁小镇",
+        "军运村"
+      ],
+      "maxStationDistance": 2.39,
+      "stationDistances": {
+        "金潭路": 0.0,
+        "宏图大道": 2.39,
+        "塔子湖": 0.72,
+        "中一路": 0.43,
+        "竹叶山": 0.28,
+        "赵家条": 0.72,
+        "黄浦路": 0.34,
+        "徐家棚": 0.87,
+        "徐东": 0.11,
+        "汪家墩": 0.36,
+        "岳家嘴": 1.04,
+        "梨园": 0.27,
+        "省博湖北日报": 0.41,
+        "中南医院": 0.46,
+        "水果湖": 0.19,
+        "洪山路": 0.53,
+        "小洪山": 0.74,
+        "街道口": 0.1,
+        "马房山": 0.2,
+        "文治街": 0.53,
+        "文昌路": 0.35,
+        "省农科院": 0.07,
+        "马湖": 0.68,
+        "野芷湖": 0.53,
+        "黄家湖地铁小镇": 0.05,
+        "军运村": 0.0
+      },
+      "capsuleContacts": {
+        "宏图大道": [
+          1687.5,
+          1434.0
+        ],
+        "中一路": [
+          1692.0,
+          1633.4
+        ],
+        "黄浦路": [
+          1833.0,
+          1826.5
+        ],
+        "徐家棚": [
+          1986.0,
+          1927.0
+        ],
+        "汪家墩": [
+          2068.201,
+          1970.015
+        ],
+        "岳家嘴": [
+          2132.349,
+          2024.86
+        ],
+        "街道口": [
+          2085.32,
+          2338.5
+        ],
+        "马房山": [
+          2069.082,
+          2418.0
+        ],
+        "野芷湖": [
+          1901.5,
+          2751.098
+        ]
+      },
+      "segments": [
+        {
+          "from": "金潭路",
+          "to": "宏图大道",
+          "length": 49.5,
+          "directLength": 45.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "宏图大道",
+          "to": "塔子湖",
+          "length": 118.3,
+          "directLength": 109.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "塔子湖",
+          "to": "中一路",
+          "length": 96.6,
+          "directLength": 90.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "中一路",
+          "to": "竹叶山",
+          "length": 95.6,
+          "directLength": 88.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "竹叶山",
+          "to": "赵家条",
+          "length": 77.9,
+          "directLength": 75.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "赵家条",
+          "to": "黄浦路",
+          "length": 95.7,
+          "directLength": 81.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "黄浦路",
+          "to": "徐家棚",
+          "length": 196.2,
+          "directLength": 183.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "徐家棚",
+          "to": "徐东",
+          "length": 67.9,
+          "directLength": 60.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "徐东",
+          "to": "汪家墩",
+          "length": 38.8,
+          "directLength": 39.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汪家墩",
+          "to": "岳家嘴",
+          "length": 76.7,
+          "directLength": 74.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "岳家嘴",
+          "to": "梨园",
+          "length": 57.0,
+          "directLength": 52.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "梨园",
+          "to": "省博湖北日报",
+          "length": 105.1,
+          "directLength": 66.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "省博湖北日报",
+          "to": "中南医院",
+          "length": 76.9,
+          "directLength": 69.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "中南医院",
+          "to": "水果湖",
+          "length": 77.1,
+          "directLength": 67.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "水果湖",
+          "to": "洪山路",
+          "length": 45.8,
+          "directLength": 42.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "洪山路",
+          "to": "小洪山",
+          "length": 105.3,
+          "directLength": 77.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "小洪山",
+          "to": "街道口",
+          "length": 65.1,
+          "directLength": 57.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "街道口",
+          "to": "马房山",
+          "length": 87.5,
+          "directLength": 81.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "马房山",
+          "to": "文治街",
+          "length": 101.3,
+          "directLength": 94.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "文治街",
+          "to": "文昌路",
+          "length": 109.4,
+          "directLength": 94.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "文昌路",
+          "to": "省农科院",
+          "length": 97.9,
+          "directLength": 68.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "省农科院",
+          "to": "马湖",
+          "length": 65.7,
+          "directLength": 63.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "马湖",
+          "to": "野芷湖",
+          "length": 77.6,
+          "directLength": 70.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "野芷湖",
+          "to": "黄家湖地铁小镇",
+          "length": 218.5,
+          "directLength": 193.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "黄家湖地铁小镇",
+          "to": "军运村",
+          "length": 71.5,
+          "directLength": 66.1,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 239,
+        "rawPointCount": 2278,
+        "maxTracedCorridorDeviation": 2.51,
+        "p95TracedCorridorDeviation": 1.34
+      }
+    }
+  ],
+  "11": [
+    {
+      "stations": [
+        "江安路",
+        "紫阳湖",
+        "武昌站东广场",
+        "丁字桥",
+        "马房山",
+        "虎泉",
+        "武汉体育学院",
+        "光谷广场",
+        "关山大道",
+        "武汉东站",
+        "湖口",
+        "光谷同济医院",
+        "光谷生物园",
+        "光谷四路",
+        "光谷五路",
+        "光谷六路",
+        "豹澥",
+        "光谷七路",
+        "长岭山",
+        "未来一路",
+        "未来三路",
+        "左岭",
+        "葛店南站"
+      ],
+      "maxStationDistance": 1.87,
+      "stationDistances": {
+        "江安路": 0.0,
+        "紫阳湖": 0.47,
+        "武昌站东广场": 1.87,
+        "丁字桥": 0.61,
+        "马房山": 0.48,
+        "虎泉": 0.84,
+        "武汉体育学院": 0.48,
+        "光谷广场": 0.82,
+        "关山大道": 0.24,
+        "武汉东站": 0.26,
+        "湖口": 0.44,
+        "光谷同济医院": 0.58,
+        "光谷生物园": 0.13,
+        "光谷四路": 0.5,
+        "光谷五路": 0.25,
+        "光谷六路": 0.7,
+        "豹澥": 0.4,
+        "光谷七路": 0.28,
+        "长岭山": 0.45,
+        "未来一路": 0.4,
+        "未来三路": 0.51,
+        "左岭": 0.21,
+        "葛店南站": 0.0
+      },
+      "capsuleContacts": {
+        "武昌站东广场": [
+          1913.5,
+          2327.5
+        ],
+        "马房山": [
+          2068.304,
+          2417.645
+        ],
+        "虎泉": [
+          2178.643,
+          2420.5
+        ],
+        "光谷广场": [
+          2340.742,
+          2471.5
+        ],
+        "武汉东站": [
+          2515.9,
+          2591.5
+        ],
+        "光谷五路": [
+          2902.51,
+          2601.642
+        ]
+      },
+      "segments": [
+        {
+          "from": "江安路",
+          "to": "紫阳湖",
+          "length": 86.6,
+          "directLength": 77.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "紫阳湖",
+          "to": "武昌站东广场",
+          "length": 153.0,
+          "directLength": 108.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武昌站东广场",
+          "to": "丁字桥",
+          "length": 76.5,
+          "directLength": 67.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "丁字桥",
+          "to": "马房山",
+          "length": 125.9,
+          "directLength": 114.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "马房山",
+          "to": "虎泉",
+          "length": 106.8,
+          "directLength": 106.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "虎泉",
+          "to": "武汉体育学院",
+          "length": 83.6,
+          "directLength": 73.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武汉体育学院",
+          "to": "光谷广场",
+          "length": 120.2,
+          "directLength": 113.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷广场",
+          "to": "关山大道",
+          "length": 110.7,
+          "directLength": 99.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "关山大道",
+          "to": "武汉东站",
+          "length": 128.7,
+          "directLength": 114.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武汉东站",
+          "to": "湖口",
+          "length": 99.9,
+          "directLength": 91.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "湖口",
+          "to": "光谷同济医院",
+          "length": 104.3,
+          "directLength": 97.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷同济医院",
+          "to": "光谷生物园",
+          "length": 90.6,
+          "directLength": 84.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷生物园",
+          "to": "光谷四路",
+          "length": 63.3,
+          "directLength": 61.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷四路",
+          "to": "光谷五路",
+          "length": 70.4,
+          "directLength": 63.5,
+          "maxOffBandFraction": 0.067
+        },
+        {
+          "from": "光谷五路",
+          "to": "光谷六路",
+          "length": 54.8,
+          "directLength": 55.0,
+          "maxOffBandFraction": 0.036
+        },
+        {
+          "from": "光谷六路",
+          "to": "豹澥",
+          "length": 63.1,
+          "directLength": 56.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "豹澥",
+          "to": "光谷七路",
+          "length": 65.7,
+          "directLength": 65.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷七路",
+          "to": "长岭山",
+          "length": 161.3,
+          "directLength": 158.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "长岭山",
+          "to": "未来一路",
+          "length": 126.6,
+          "directLength": 121.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "未来一路",
+          "to": "未来三路",
+          "length": 119.5,
+          "directLength": 111.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "未来三路",
+          "to": "左岭",
+          "length": 86.1,
+          "directLength": 82.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "左岭",
+          "to": "葛店南站",
+          "length": 223.3,
+          "directLength": 220.3,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 248,
+        "rawPointCount": 2330,
+        "maxTracedCorridorDeviation": 2.88,
+        "p95TracedCorridorDeviation": 1.39
+      }
+    }
+  ],
+  "12": [
+    {
+      "stations": [
+        "楚祥大道",
+        "富安街",
+        "瑞安街东",
+        "武昌站东广场",
+        "十五中",
+        "何家垅",
+        "公正路",
+        "秦园中路",
+        "汪家墩",
+        "团结大道",
+        "园林路",
+        "钢都花园",
+        "科普公园",
+        "丹水池:12",
+        "百步亭",
+        "兴业路:12",
+        "后湖四路",
+        "中一路",
+        "石桥",
+        "汉口站北广场",
+        "华安里",
+        "汉西路北",
+        "双墩",
+        "汉西路南",
+        "汉钢",
+        "十里铺",
+        "墨水湖公园",
+        "港口村",
+        "芳草路",
+        "四新中路",
+        "四新南路",
+        "国博新城",
+        "国博中心南",
+        "夹套河",
+        "市农科院",
+        "光霞",
+        "省农科院南",
+        "楚祥大道"
+      ],
+      "maxStationDistance": 2.77,
+      "stationDistances": {
+        "楚祥大道": 0.0,
+        "富安街": 0.19,
+        "瑞安街东": 0.25,
+        "武昌站东广场": 1.13,
+        "十五中": 0.37,
+        "何家垅": 0.36,
+        "公正路": 0.43,
+        "秦园中路": 0.45,
+        "汪家墩": 0.82,
+        "团结大道": 0.38,
+        "园林路": 0.27,
+        "钢都花园": 0.67,
+        "科普公园": 0.46,
+        "丹水池:12": 0.23,
+        "百步亭": 0.38,
+        "兴业路:12": 0.45,
+        "后湖四路": 0.27,
+        "中一路": 0.52,
+        "石桥": 0.31,
+        "汉口站北广场": 1.62,
+        "华安里": 0.31,
+        "汉西路北": 0.34,
+        "双墩": 0.42,
+        "汉西路南": 0.25,
+        "汉钢": 0.51,
+        "十里铺": 0.73,
+        "墨水湖公园": 0.38,
+        "港口村": 0.16,
+        "芳草路": 0.17,
+        "四新中路": 0.41,
+        "四新南路": 0.53,
+        "国博新城": 0.41,
+        "国博中心南": 2.77,
+        "夹套河": 0.22,
+        "市农科院": 0.38,
+        "光霞": 0.5,
+        "省农科院南": 0.72
+      },
+      "capsuleContacts": {
+        "武昌站东广场": [
+          1903.5,
+          2329.0
+        ],
+        "汪家墩": [
+          2073.873,
+          1974.946
+        ],
+        "园林路": [
+          2213.0,
+          1879.5
+        ],
+        "科普公园": [
+          2148.82,
+          1763.417
+        ],
+        "中一路": [
+          1692.5,
+          1637.5
+        ],
+        "石桥": [
+          1600.084,
+          1687.241
+        ],
+        "双墩": [
+          1423.572,
+          1959.29
+        ],
+        "十里铺": [
+          1351.6,
+          2132.233
+        ],
+        "国博中心南": [
+          1449.5,
+          2483.5
+        ]
+      },
+      "segments": [
+        {
+          "from": "楚祥大道",
+          "to": "富安街",
+          "length": 46.0,
+          "directLength": 46.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "富安街",
+          "to": "瑞安街东",
+          "length": 81.7,
+          "directLength": 79.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "瑞安街东",
+          "to": "武昌站东广场",
+          "length": 130.9,
+          "directLength": 102.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武昌站东广场",
+          "to": "十五中",
+          "length": 77.3,
+          "directLength": 71.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "十五中",
+          "to": "何家垅",
+          "length": 77.9,
+          "directLength": 70.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "何家垅",
+          "to": "公正路",
+          "length": 59.6,
+          "directLength": 55.7,
+          "maxOffBandFraction": 0.08
+        },
+        {
+          "from": "公正路",
+          "to": "秦园中路",
+          "length": 180.8,
+          "directLength": 146.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "秦园中路",
+          "to": "汪家墩",
+          "length": 62.9,
+          "directLength": 60.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汪家墩",
+          "to": "团结大道",
+          "length": 86.7,
+          "directLength": 81.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "团结大道",
+          "to": "园林路",
+          "length": 105.6,
+          "directLength": 87.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "园林路",
+          "to": "钢都花园",
+          "length": 93.7,
+          "directLength": 87.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "钢都花园",
+          "to": "科普公园",
+          "length": 48.8,
+          "directLength": 45.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "科普公园",
+          "to": "丹水池:12",
+          "length": 247.1,
+          "directLength": 241.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "丹水池:12",
+          "to": "百步亭",
+          "length": 103.1,
+          "directLength": 86.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "百步亭",
+          "to": "兴业路:12",
+          "length": 80.4,
+          "directLength": 73.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "兴业路:12",
+          "to": "后湖四路",
+          "length": 69.7,
+          "directLength": 65.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "后湖四路",
+          "to": "中一路",
+          "length": 87.2,
+          "directLength": 77.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "中一路",
+          "to": "石桥",
+          "length": 107.0,
+          "directLength": 98.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "石桥",
+          "to": "汉口站北广场",
+          "length": 88.7,
+          "directLength": 84.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉口站北广场",
+          "to": "华安里",
+          "length": 114.2,
+          "directLength": 104.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "华安里",
+          "to": "汉西路北",
+          "length": 134.4,
+          "directLength": 103.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉西路北",
+          "to": "双墩",
+          "length": 95.6,
+          "directLength": 87.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "双墩",
+          "to": "汉西路南",
+          "length": 61.1,
+          "directLength": 57.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉西路南",
+          "to": "汉钢",
+          "length": 95.9,
+          "directLength": 81.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "汉钢",
+          "to": "十里铺",
+          "length": 120.1,
+          "directLength": 88.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "十里铺",
+          "to": "墨水湖公园",
+          "length": 73.6,
+          "directLength": 67.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "墨水湖公园",
+          "to": "港口村",
+          "length": 93.7,
+          "directLength": 87.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "港口村",
+          "to": "芳草路",
+          "length": 68.8,
+          "directLength": 62.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "芳草路",
+          "to": "四新中路",
+          "length": 86.6,
+          "directLength": 69.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "四新中路",
+          "to": "四新南路",
+          "length": 58.1,
+          "directLength": 56.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "四新南路",
+          "to": "国博新城",
+          "length": 84.9,
+          "directLength": 77.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "国博新城",
+          "to": "国博中心南",
+          "length": 58.3,
+          "directLength": 53.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "国博中心南",
+          "to": "夹套河",
+          "length": 220.1,
+          "directLength": 207.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "夹套河",
+          "to": "市农科院",
+          "length": 66.9,
+          "directLength": 63.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "市农科院",
+          "to": "光霞",
+          "length": 86.1,
+          "directLength": 81.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光霞",
+          "to": "省农科院南",
+          "length": 145.5,
+          "directLength": 136.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "省农科院南",
+          "to": "楚祥大道",
+          "length": 78.3,
+          "directLength": 72.9,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 377,
+        "rawPointCount": 3595,
+        "maxTracedCorridorDeviation": 2.22,
+        "p95TracedCorridorDeviation": 1.36
+      }
+    }
+  ],
+  "16": [
+    {
+      "stations": [
+        "国博中心南",
+        "老关村",
+        "南太子湖",
+        "沌口",
+        "小军山",
+        "枫林",
+        "大军山",
+        "桂子湖",
+        "马影河",
+        "协子河",
+        "湾湖",
+        "周家河",
+        "纱帽",
+        "通航机场"
+      ],
+      "maxStationDistance": 0.58,
+      "stationDistances": {
+        "国博中心南": 0.0,
+        "老关村": 0.31,
+        "南太子湖": 0.49,
+        "沌口": 0.1,
+        "小军山": 0.34,
+        "枫林": 0.56,
+        "大军山": 0.27,
+        "桂子湖": 0.56,
+        "马影河": 0.58,
+        "协子河": 0.28,
+        "湾湖": 0.08,
+        "周家河": 0.31,
+        "纱帽": 0.16,
+        "通航机场": 0.0
+      },
+      "capsuleContacts": {
+        "国博中心南": [
+          1447.5,
+          2479.0
+        ],
+        "老关村": [
+          1396.284,
+          2554.088
+        ]
+      },
+      "segments": [
+        {
+          "from": "国博中心南",
+          "to": "老关村",
+          "length": 95.5,
+          "directLength": 90.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "老关村",
+          "to": "南太子湖",
+          "length": 118.6,
+          "directLength": 107.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "南太子湖",
+          "to": "沌口",
+          "length": 128.0,
+          "directLength": 125.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "沌口",
+          "to": "小军山",
+          "length": 474.7,
+          "directLength": 444.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "小军山",
+          "to": "枫林",
+          "length": 122.7,
+          "directLength": 119.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "枫林",
+          "to": "大军山",
+          "length": 112.5,
+          "directLength": 106.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "大军山",
+          "to": "桂子湖",
+          "length": 267.6,
+          "directLength": 243.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "桂子湖",
+          "to": "马影河",
+          "length": 191.6,
+          "directLength": 172.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "马影河",
+          "to": "协子河",
+          "length": 83.1,
+          "directLength": 77.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "协子河",
+          "to": "湾湖",
+          "length": 97.4,
+          "directLength": 86.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "湾湖",
+          "to": "周家河",
+          "length": 205.2,
+          "directLength": 138.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "周家河",
+          "to": "纱帽",
+          "length": 190.1,
+          "directLength": 177.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "纱帽",
+          "to": "通航机场",
+          "length": 92.9,
+          "directLength": 90.8,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 231,
+        "rawPointCount": 2184,
+        "maxTracedCorridorDeviation": 1.87,
+        "p95TracedCorridorDeviation": 1.3
+      }
+    }
+  ],
+  "19": [
+    {
+      "stations": [
+        "新月溪公园",
+        "光谷五路",
+        "花山河",
+        "花山新城",
+        "鼓架山",
+        "武东",
+        "武汉站西广场"
+      ],
+      "maxStationDistance": 0.58,
+      "stationDistances": {
+        "新月溪公园": 0.0,
+        "光谷五路": 0.03,
+        "花山河": 0.24,
+        "花山新城": 0.58,
+        "鼓架山": 0.36,
+        "武东": 0.16,
+        "武汉站西广场": 0.0
+      },
+      "capsuleContacts": {
+        "光谷五路": [
+          2903.889,
+          2601.2
+        ]
+      },
+      "segments": [
+        {
+          "from": "新月溪公园",
+          "to": "光谷五路",
+          "length": 59.7,
+          "directLength": 59.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷五路",
+          "to": "花山河",
+          "length": 404.4,
+          "directLength": 356.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "花山河",
+          "to": "花山新城",
+          "length": 114.0,
+          "directLength": 93.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "花山新城",
+          "to": "鼓架山",
+          "length": 260.7,
+          "directLength": 209.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "鼓架山",
+          "to": "武东",
+          "length": 212.9,
+          "directLength": 166.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武东",
+          "to": "武汉站西广场",
+          "length": 293.8,
+          "directLength": 248.6,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 143,
+        "rawPointCount": 1348,
+        "maxTracedCorridorDeviation": 1.91,
+        "p95TracedCorridorDeviation": 1.42
+      }
+    }
+  ],
+  "21": [
+    {
+      "stations": [
+        "中一路",
+        "新春",
+        "后湖大道",
+        "百步亭花园路",
+        "新荣",
+        "幸福湾",
+        "朱家河",
+        "谌家矶",
+        "青龙",
+        "高车",
+        "武湖",
+        "沙口",
+        "军民村",
+        "武生院",
+        "阳逻",
+        "阳逻开发区",
+        "施岗",
+        "金台"
+      ],
+      "maxStationDistance": 1.19,
+      "stationDistances": {
+        "中一路": 0.0,
+        "新春": 0.56,
+        "后湖大道": 0.37,
+        "百步亭花园路": 0.4,
+        "新荣": 1.19,
+        "幸福湾": 0.14,
+        "朱家河": 0.35,
+        "谌家矶": 0.16,
+        "青龙": 0.28,
+        "高车": 0.32,
+        "武湖": 0.38,
+        "沙口": 0.35,
+        "军民村": 0.18,
+        "武生院": 0.2,
+        "阳逻": 0.28,
+        "阳逻开发区": 0.25,
+        "施岗": 0.49,
+        "金台": 0.0
+      },
+      "capsuleContacts": {
+        "中一路": [
+          1691.5,
+          1630.0
+        ],
+        "后湖大道": [
+          1817.013,
+          1561.976
+        ]
+      },
+      "segments": [
+        {
+          "from": "中一路",
+          "to": "新春",
+          "length": 99.4,
+          "directLength": 93.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新春",
+          "to": "后湖大道",
+          "length": 55.6,
+          "directLength": 51.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "后湖大道",
+          "to": "百步亭花园路",
+          "length": 72.8,
+          "directLength": 66.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "百步亭花园路",
+          "to": "新荣",
+          "length": 108.8,
+          "directLength": 101.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "新荣",
+          "to": "幸福湾",
+          "length": 121.1,
+          "directLength": 108.5,
+          "maxOffBandFraction": 0.038
+        },
+        {
+          "from": "幸福湾",
+          "to": "朱家河",
+          "length": 145.4,
+          "directLength": 126.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "朱家河",
+          "to": "谌家矶",
+          "length": 53.1,
+          "directLength": 49.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "谌家矶",
+          "to": "青龙",
+          "length": 189.3,
+          "directLength": 163.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "青龙",
+          "to": "高车",
+          "length": 137.6,
+          "directLength": 115.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "高车",
+          "to": "武湖",
+          "length": 133.4,
+          "directLength": 122.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武湖",
+          "to": "沙口",
+          "length": 267.6,
+          "directLength": 257.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "沙口",
+          "to": "军民村",
+          "length": 227.1,
+          "directLength": 207.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "军民村",
+          "to": "武生院",
+          "length": 62.1,
+          "directLength": 58.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武生院",
+          "to": "阳逻",
+          "length": 164.6,
+          "directLength": 152.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "阳逻",
+          "to": "阳逻开发区",
+          "length": 85.8,
+          "directLength": 80.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "阳逻开发区",
+          "to": "施岗",
+          "length": 194.4,
+          "directLength": 184.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "施岗",
+          "to": "金台",
+          "length": 119.9,
+          "directLength": 111.1,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 236,
+        "rawPointCount": 2240,
+        "maxTracedCorridorDeviation": 1.91,
+        "p95TracedCorridorDeviation": 1.31
+      }
+    }
+  ],
+  "chedu": [
+    {
+      "stations": [
+        "车轮广场",
+        "水府街",
+        "车城大道",
+        "滨湖社区",
+        "莲湖路",
+        "枫树一路",
+        "枫树三路",
+        "枫树五路",
+        "枫树六路",
+        "武汉商学院",
+        "格力电器",
+        "东风大道",
+        "硃山湖大道",
+        "硃山湖北",
+        "硃山湖南",
+        "硃山",
+        "凤凰苑",
+        "黄陵正街",
+        "幸福桥",
+        "蒲潭",
+        "官莲湖车辆基地",
+        "得胜港"
+      ],
+      "maxStationDistance": 2.16,
+      "stationDistances": {
+        "车轮广场": 0.0,
+        "水府街": 2.16,
+        "车城大道": 0.76,
+        "滨湖社区": 1.95,
+        "莲湖路": 0.45,
+        "枫树一路": 0.38,
+        "枫树三路": 0.25,
+        "枫树五路": 0.33,
+        "枫树六路": 0.28,
+        "武汉商学院": 0.43,
+        "格力电器": 1.4,
+        "东风大道": 0.4,
+        "硃山湖大道": 0.36,
+        "硃山湖北": 0.36,
+        "硃山湖南": 0.53,
+        "硃山": 0.2,
+        "凤凰苑": 0.22,
+        "黄陵正街": 0.97,
+        "幸福桥": 0.3,
+        "蒲潭": 0.15,
+        "官莲湖车辆基地": 0.29,
+        "得胜港": 0.0
+      },
+      "capsuleContacts": {},
+      "segments": [
+        {
+          "from": "车轮广场",
+          "to": "水府街",
+          "length": 49.6,
+          "directLength": 48.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "水府街",
+          "to": "车城大道",
+          "length": 40.3,
+          "directLength": 37.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "车城大道",
+          "to": "滨湖社区",
+          "length": 52.1,
+          "directLength": 47.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "滨湖社区",
+          "to": "莲湖路",
+          "length": 39.9,
+          "directLength": 38.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "莲湖路",
+          "to": "枫树一路",
+          "length": 78.1,
+          "directLength": 72.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "枫树一路",
+          "to": "枫树三路",
+          "length": 66.4,
+          "directLength": 62.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "枫树三路",
+          "to": "枫树五路",
+          "length": 62.8,
+          "directLength": 56.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "枫树五路",
+          "to": "枫树六路",
+          "length": 43.5,
+          "directLength": 39.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "枫树六路",
+          "to": "武汉商学院",
+          "length": 69.8,
+          "directLength": 67.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "武汉商学院",
+          "to": "格力电器",
+          "length": 38.4,
+          "directLength": 33.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "格力电器",
+          "to": "东风大道",
+          "length": 25.7,
+          "directLength": 24.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "东风大道",
+          "to": "硃山湖大道",
+          "length": 40.1,
+          "directLength": 35.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "硃山湖大道",
+          "to": "硃山湖北",
+          "length": 46.6,
+          "directLength": 44.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "硃山湖北",
+          "to": "硃山湖南",
+          "length": 45.7,
+          "directLength": 44.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "硃山湖南",
+          "to": "硃山",
+          "length": 44.6,
+          "directLength": 40.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "硃山",
+          "to": "凤凰苑",
+          "length": 64.6,
+          "directLength": 57.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "凤凰苑",
+          "to": "黄陵正街",
+          "length": 61.8,
+          "directLength": 55.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "黄陵正街",
+          "to": "幸福桥",
+          "length": 41.9,
+          "directLength": 38.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "幸福桥",
+          "to": "蒲潭",
+          "length": 29.5,
+          "directLength": 29.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "蒲潭",
+          "to": "官莲湖车辆基地",
+          "length": 21.8,
+          "directLength": 20.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "官莲湖车辆基地",
+          "to": "得胜港",
+          "length": 41.1,
+          "directLength": 38.3,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 157,
+        "rawPointCount": 983,
+        "maxTracedCorridorDeviation": 2.2,
+        "p95TracedCorridorDeviation": 1.07
+      }
+    }
+  ],
+  "l1": [
+    {
+      "stations": [
+        "光谷:华中大",
+        "光谷:步行街省中医院",
+        "光谷:常青藤路",
+        "光谷:创业街",
+        "光谷:雄楚大道",
+        "光谷:新竹路",
+        "光谷:武汉职院",
+        "光谷:光谷天地",
+        "光谷:软件园路",
+        "光谷:华夏学院",
+        "光谷:当代国际花园",
+        "光谷:光谷大道",
+        "光谷:工程大学",
+        "光谷:流芳园横路",
+        "光谷:高新四路",
+        "光谷:高新五路",
+        "光谷:佛祖岭"
+      ],
+      "maxStationDistance": 2.34,
+      "stationDistances": {
+        "光谷:华中大": 0.0,
+        "光谷:步行街省中医院": 2.34,
+        "光谷:常青藤路": 0.26,
+        "光谷:创业街": 0.58,
+        "光谷:雄楚大道": 0.73,
+        "光谷:新竹路": 1.67,
+        "光谷:武汉职院": 0.4,
+        "光谷:光谷天地": 1.29,
+        "光谷:软件园路": 1.68,
+        "光谷:华夏学院": 0.16,
+        "光谷:当代国际花园": 0.33,
+        "光谷:光谷大道": 0.38,
+        "光谷:工程大学": 0.45,
+        "光谷:流芳园横路": 0.06,
+        "光谷:高新四路": 0.3,
+        "光谷:高新五路": 1.18,
+        "光谷:佛祖岭": 0.0
+      },
+      "capsuleContacts": {},
+      "segments": [
+        {
+          "from": "光谷:华中大",
+          "to": "光谷:步行街省中医院",
+          "length": 32.4,
+          "directLength": 26.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:步行街省中医院",
+          "to": "光谷:常青藤路",
+          "length": 31.8,
+          "directLength": 21.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:常青藤路",
+          "to": "光谷:创业街",
+          "length": 29.3,
+          "directLength": 22.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:创业街",
+          "to": "光谷:雄楚大道",
+          "length": 28.5,
+          "directLength": 26.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:雄楚大道",
+          "to": "光谷:新竹路",
+          "length": 52.5,
+          "directLength": 50.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:新竹路",
+          "to": "光谷:武汉职院",
+          "length": 27.3,
+          "directLength": 24.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:武汉职院",
+          "to": "光谷:光谷天地",
+          "length": 59.0,
+          "directLength": 54.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:光谷天地",
+          "to": "光谷:软件园路",
+          "length": 25.7,
+          "directLength": 25.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:软件园路",
+          "to": "光谷:华夏学院",
+          "length": 47.3,
+          "directLength": 43.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:华夏学院",
+          "to": "光谷:当代国际花园",
+          "length": 45.3,
+          "directLength": 32.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:当代国际花园",
+          "to": "光谷:光谷大道",
+          "length": 69.3,
+          "directLength": 67.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:光谷大道",
+          "to": "光谷:工程大学",
+          "length": 38.5,
+          "directLength": 34.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:工程大学",
+          "to": "光谷:流芳园横路",
+          "length": 69.8,
+          "directLength": 50.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:流芳园横路",
+          "to": "光谷:高新四路",
+          "length": 43.3,
+          "directLength": 40.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:高新四路",
+          "to": "光谷:高新五路",
+          "length": 48.6,
+          "directLength": 42.7,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:高新五路",
+          "to": "光谷:佛祖岭",
+          "length": 36.1,
+          "directLength": 34.8,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 105,
+        "rawPointCount": 666,
+        "maxTracedCorridorDeviation": 2.88,
+        "p95TracedCorridorDeviation": 1.9
+      }
+    }
+  ],
+  "l2": [
+    {
+      "stations": [
+        "光谷:城铁汤逊湖",
+        "光谷:三园路",
+        "光谷:华中科技园",
+        "光谷:武大园",
+        "光谷:万科城市花园",
+        "光谷:当代国际花园",
+        "光谷:光谷大道",
+        "光谷:工程大学",
+        "光谷:仪表学校",
+        "光谷:国际网球中心",
+        "光谷:奥体中心",
+        "光谷:奥风路",
+        "光谷:大吕路",
+        "光谷:光谷四路",
+        "光谷:光谷五路",
+        "光谷:花溪路",
+        "光谷:神墩五路",
+        "光谷:高科园路",
+        "光谷:高科园二路",
+        "光谷:高新二路",
+        "光谷:神墩三路",
+        "光谷:光谷七路",
+        "光谷:华为武汉基地",
+        "光谷:九峰一路",
+        "光谷:光谷植物园"
+      ],
+      "maxStationDistance": 1.94,
+      "stationDistances": {
+        "光谷:城铁汤逊湖": 0.0,
+        "光谷:三园路": 1.94,
+        "光谷:华中科技园": 0.32,
+        "光谷:武大园": 0.21,
+        "光谷:万科城市花园": 0.27,
+        "光谷:当代国际花园": 1.18,
+        "光谷:光谷大道": 0.85,
+        "光谷:工程大学": 0.48,
+        "光谷:仪表学校": 0.27,
+        "光谷:国际网球中心": 0.69,
+        "光谷:奥体中心": 0.45,
+        "光谷:奥风路": 0.2,
+        "光谷:大吕路": 0.59,
+        "光谷:光谷四路": 0.2,
+        "光谷:光谷五路": 0.32,
+        "光谷:花溪路": 0.67,
+        "光谷:神墩五路": 1.28,
+        "光谷:高科园路": 0.3,
+        "光谷:高科园二路": 0.48,
+        "光谷:高新二路": 0.32,
+        "光谷:神墩三路": 0.52,
+        "光谷:光谷七路": 1.12,
+        "光谷:华为武汉基地": 0.14,
+        "光谷:九峰一路": 1.67,
+        "光谷:光谷植物园": 0.0
+      },
+      "capsuleContacts": {},
+      "segments": [
+        {
+          "from": "光谷:城铁汤逊湖",
+          "to": "光谷:三园路",
+          "length": 24.1,
+          "directLength": 22.4,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:三园路",
+          "to": "光谷:华中科技园",
+          "length": 58.1,
+          "directLength": 53.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:华中科技园",
+          "to": "光谷:武大园",
+          "length": 51.6,
+          "directLength": 48.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:武大园",
+          "to": "光谷:万科城市花园",
+          "length": 33.5,
+          "directLength": 33.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:万科城市花园",
+          "to": "光谷:当代国际花园",
+          "length": 54.3,
+          "directLength": 48.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:当代国际花园",
+          "to": "光谷:光谷大道",
+          "length": 69.3,
+          "directLength": 67.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:光谷大道",
+          "to": "光谷:工程大学",
+          "length": 38.5,
+          "directLength": 34.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:工程大学",
+          "to": "光谷:仪表学校",
+          "length": 79.5,
+          "directLength": 74.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:仪表学校",
+          "to": "光谷:国际网球中心",
+          "length": 119.9,
+          "directLength": 113.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:国际网球中心",
+          "to": "光谷:奥体中心",
+          "length": 30.0,
+          "directLength": 30.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:奥体中心",
+          "to": "光谷:奥风路",
+          "length": 35.7,
+          "directLength": 34.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:奥风路",
+          "to": "光谷:大吕路",
+          "length": 53.7,
+          "directLength": 52.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:大吕路",
+          "to": "光谷:光谷四路",
+          "length": 53.3,
+          "directLength": 49.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:光谷四路",
+          "to": "光谷:光谷五路",
+          "length": 35.7,
+          "directLength": 35.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:光谷五路",
+          "to": "光谷:花溪路",
+          "length": 24.5,
+          "directLength": 21.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:花溪路",
+          "to": "光谷:神墩五路",
+          "length": 44.6,
+          "directLength": 39.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:神墩五路",
+          "to": "光谷:高科园路",
+          "length": 51.7,
+          "directLength": 50.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:高科园路",
+          "to": "光谷:高科园二路",
+          "length": 30.0,
+          "directLength": 30.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:高科园二路",
+          "to": "光谷:高新二路",
+          "length": 50.1,
+          "directLength": 42.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:高新二路",
+          "to": "光谷:神墩三路",
+          "length": 28.8,
+          "directLength": 28.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:神墩三路",
+          "to": "光谷:光谷七路",
+          "length": 57.3,
+          "directLength": 55.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:光谷七路",
+          "to": "光谷:华为武汉基地",
+          "length": 45.0,
+          "directLength": 39.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:华为武汉基地",
+          "to": "光谷:九峰一路",
+          "length": 31.0,
+          "directLength": 28.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:九峰一路",
+          "to": "光谷:光谷植物园",
+          "length": 24.1,
+          "directLength": 20.5,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 179,
+        "rawPointCount": 1123,
+        "maxTracedCorridorDeviation": 2.13,
+        "p95TracedCorridorDeviation": 1.28
+      }
+    }
+  ],
+  "l3": [
+    {
+      "stations": [
+        "光谷:华中大",
+        "光谷:步行街省中医院",
+        "光谷:常青藤路",
+        "光谷:创业街",
+        "光谷:雄楚大道",
+        "光谷:新竹路",
+        "光谷:武汉职院",
+        "光谷:光谷天地",
+        "光谷:软件园路",
+        "光谷:华夏学院",
+        "光谷:万科城市花园",
+        "光谷:武大园",
+        "光谷:华中科技园",
+        "光谷:三园路",
+        "光谷:城铁汤逊湖"
+      ],
+      "maxStationDistance": 2.37,
+      "stationDistances": {
+        "光谷:华中大": 0.0,
+        "光谷:步行街省中医院": 2.34,
+        "光谷:常青藤路": 0.24,
+        "光谷:创业街": 0.57,
+        "光谷:雄楚大道": 0.8,
+        "光谷:新竹路": 1.49,
+        "光谷:武汉职院": 0.22,
+        "光谷:光谷天地": 0.25,
+        "光谷:软件园路": 1.7,
+        "光谷:华夏学院": 1.09,
+        "光谷:万科城市花园": 0.23,
+        "光谷:武大园": 0.99,
+        "光谷:华中科技园": 1.11,
+        "光谷:三园路": 2.37,
+        "光谷:城铁汤逊湖": 0.0
+      },
+      "capsuleContacts": {},
+      "segments": [
+        {
+          "from": "光谷:华中大",
+          "to": "光谷:步行街省中医院",
+          "length": 32.4,
+          "directLength": 26.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:步行街省中医院",
+          "to": "光谷:常青藤路",
+          "length": 31.8,
+          "directLength": 21.9,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:常青藤路",
+          "to": "光谷:创业街",
+          "length": 29.3,
+          "directLength": 22.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:创业街",
+          "to": "光谷:雄楚大道",
+          "length": 28.5,
+          "directLength": 26.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:雄楚大道",
+          "to": "光谷:新竹路",
+          "length": 52.5,
+          "directLength": 50.5,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:新竹路",
+          "to": "光谷:武汉职院",
+          "length": 27.3,
+          "directLength": 24.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:武汉职院",
+          "to": "光谷:光谷天地",
+          "length": 59.0,
+          "directLength": 54.3,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:光谷天地",
+          "to": "光谷:软件园路",
+          "length": 25.7,
+          "directLength": 25.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:软件园路",
+          "to": "光谷:华夏学院",
+          "length": 47.3,
+          "directLength": 43.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:华夏学院",
+          "to": "光谷:万科城市花园",
+          "length": 51.2,
+          "directLength": 46.1,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:万科城市花园",
+          "to": "光谷:武大园",
+          "length": 33.5,
+          "directLength": 33.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:武大园",
+          "to": "光谷:华中科技园",
+          "length": 51.6,
+          "directLength": 48.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:华中科技园",
+          "to": "光谷:三园路",
+          "length": 58.1,
+          "directLength": 53.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "光谷:三园路",
+          "to": "光谷:城铁汤逊湖",
+          "length": 24.1,
+          "directLength": 22.4,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 84,
+        "rawPointCount": 535,
+        "maxTracedCorridorDeviation": 2.88,
+        "p95TracedCorridorDeviation": 1.73
+      }
+    }
+  ],
+  "skyrail": [
+    {
+      "stations": [
+        "空轨:九峰山",
+        "空轨:高新大道",
+        "空轨:高新二路",
+        "空轨:高新四路",
+        "空轨:综保区",
+        "空轨:龙泉山"
+      ],
+      "maxStationDistance": 0.76,
+      "stationDistances": {
+        "空轨:九峰山": 0.0,
+        "空轨:高新大道": 0.76,
+        "空轨:高新二路": 0.38,
+        "空轨:高新四路": 0.32,
+        "空轨:综保区": 0.15,
+        "空轨:龙泉山": 0.0
+      },
+      "capsuleContacts": {},
+      "segments": [
+        {
+          "from": "空轨:九峰山",
+          "to": "空轨:高新大道",
+          "length": 85.9,
+          "directLength": 78.2,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "空轨:高新大道",
+          "to": "空轨:高新二路",
+          "length": 93.9,
+          "directLength": 86.6,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "空轨:高新二路",
+          "to": "空轨:高新四路",
+          "length": 121.9,
+          "directLength": 110.8,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "空轨:高新四路",
+          "to": "空轨:综保区",
+          "length": 102.5,
+          "directLength": 102.0,
+          "maxOffBandFraction": 0.0
+        },
+        {
+          "from": "空轨:综保区",
+          "to": "空轨:龙泉山",
+          "length": 192.9,
+          "directLength": 164.3,
+          "maxOffBandFraction": 0.0
+        }
+      ],
+      "curve": {
+        "kind": "globally tangent-continuous cubic Bezier",
+        "cubicCount": 94,
+        "rawPointCount": 565,
+        "maxTracedCorridorDeviation": 2.37,
+        "p95TracedCorridorDeviation": 1.09
+      }
+    }
+  ]
+}

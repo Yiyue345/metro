@@ -9,7 +9,7 @@ import { lineBadgeSize } from '../data/line-badge-size.mjs';
 import 'maplibre-gl/dist/maplibre-gl.css';
 interface Props { dataset?: MetroCityDataset }
 const { dataset = shenzhenDataset } = Astro.props;
-const { city, mapMeta, stations, plannedStations, lines, englishNames, visitedStations, coordinates, stationNotes, basemap, operatorsByStation, lineNames, transportTransfers = {}, throughServices = [], diagramRegistration, externalLinesByStation = {} } = dataset;
+const { city, mapMeta, stations, plannedStations, lines, englishNames, visitedStations, coordinates, stationNotes, basemap, operatorsByStation, lineNames, transportTransfers = {}, connectedStationNames, throughServices = [], diagramRegistration, externalLinesByStation = {} } = dataset;
 const stationIds = new Set(stations.map(station => station.id));
 validateVisitedStations(visitedStations, stationIds);
 const allStations = [...stations, ...plannedStations];
@@ -24,7 +24,7 @@ const contextDatasets = contextualDatasets(city.id);
 const overlayDatasets = [...neighborDatasets, ...contextDatasets];
 const neighbors = [...neighborDatasets.map(neighbor => neighborCity(neighbor)), ...contextDatasets.map(context => neighborCity(context, false))];
 // Notes remain plain text even when they contain HTML script-closing sequences.
-const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBadgeSizes, meta: mapMeta, visitedStations, coordinates, city, stationNotes, basemap, operatorsByStation, lineNames, neighbors, transportTransfers, throughServices, diagramRegistration, externalLinesByStation }).replace(/</g, '\\u003c');
+const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBadgeSizes, meta: mapMeta, visitedStations, coordinates, city, stationNotes, basemap, operatorsByStation, lineNames, neighbors, transportTransfers, connectedStationNames, throughServices, diagramRegistration, externalLinesByStation }).replace(/</g, '\\u003c');
 ---
 <section class="map-workspace" data-map-mode="geographic" aria-label={`${city.name}地铁交互地图`}>
   <template id="metro-diagram-source"><MetroDiagram dataset={dataset} /></template>
@@ -40,11 +40,16 @@ const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBa
     <div class="search-panel">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
       <input id="station-search" type="search" placeholder="搜索地铁站" aria-label={`搜索${city.name}地铁站`} autocomplete="off" aria-controls="search-results" />
-      <kbd>/</kbd>
+      <button id="search-clear" class="search-clear" type="button" aria-label="清空搜索" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 4.5 7 7m0-7-7 7"/></svg></button>
+      <kbd id="search-shortcut">/</kbd>
       <div id="search-results" class="search-results" hidden></div>
     </div>
     <details class="line-panel">
-      <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h14"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="19" r="2"/></svg><span>线路站点</span><span id="line-count">全部</span><svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m5 6 3 3 3-3"/></svg></summary>
+      <summary>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h14"/><circle cx="9" cy="5" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="9" cy="19" r="2"/></svg>
+        <span>线路站点</span>
+        <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m5 6 3 3 3-3"/></svg>
+      </summary>
       <div class="line-options">
         <div class="line-grid" style={`--line-columns: ${lineColumns}`}>
           {lines.map(line => {
@@ -56,20 +61,27 @@ const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBa
     </details>
   </div>
   <aside id="station-card" class="station-card" aria-live="polite" hidden>
-    <div class="card-top"><div><span class="eyebrow">地铁站</span><h1 id="station-name"></h1></div><button id="close-card" class="icon-button" aria-label="关闭站点详情"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
-    <p id="station-english" class="station-english" lang="en"></p>
+    <div class="card-top">
+      <div class="card-heading">
+        <div class="station-title-row">
+          <h2 id="station-name"></h2>
+          <span id="station-visit-status" class="visited-badge" hidden>已去过</span>
+        </div>
+        <p id="station-english" class="station-english" lang="en" hidden></p>
+      </div>
+      <button id="close-card" class="icon-button" type="button" aria-label="关闭站点详情"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
     <div id="station-lines" class="station-lines"></div>
+    <div id="station-location-status" class="station-pills" hidden></div>
     <p id="station-transfers" class="station-transfers" hidden></p>
-    <div id="station-operators" class="station-operators" aria-label="线路运营公司"></div>
-    <p id="station-visit-status" class="station-status" hidden>已去过</p>
-    <p id="station-location-status" class="station-status" hidden></p>
     <p id="station-note" class="station-note" hidden></p>
+    <div id="station-operators" class="station-operators" aria-label="线路运营公司" hidden></div>
   </aside>
   <div class="zoom-controls" aria-label="地图缩放">
-    <button id="zoom-in" aria-label="放大地图" title="放大" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button id="zoom-in" type="button" aria-label="放大地图" title="放大" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
     <span id="zoom-level" title="当前地图缩放级别">…</span>
-    <button id="zoom-out" aria-label="缩小地图" title="缩小" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
-    <button id="reset-map" aria-label="重置地图视野" title="重置视野"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M8 20H4v-4"/><circle cx="12" cy="12" r="3"/></svg></button>
+    <button id="zoom-out" type="button" aria-label="缩小地图" title="缩小" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+    <button id="reset-map" type="button" aria-label="重置地图视野" title="重置视野"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M8 20H4v-4"/><circle cx="12" cy="12" r="3"/></svg></button>
   </div>
 </section>
 <script id="metro-city-data" type="application/json" set:html={metroPayload} />

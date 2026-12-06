@@ -13,7 +13,7 @@ const allStations = [...stations, ...plannedStations].filter(station => !omitSta
 const plannedById = new Map(plannedStations.map(station => [station.id, station]));
 const colors = new Map(lines.map(line => [line.id, line.color]));
 for (const line of Object.values(dataset.externalLinesByStation ?? {}).flat()) colors.set(line.id, line.color);
-const idPrefix = neighbor ? `neighbor-${city.id}` : 'station';
+const idPrefix = `${neighbor ? 'neighbor' : 'geographic'}-${city.id}`;
 const transfers = dataset.transportTransfers ?? {};
 validateTransportTransfers(transfers, new Set(stations.map(station => station.id)));
 function englishLines(name: string, maxLength = 24) {
@@ -25,11 +25,11 @@ function englishLines(name: string, maxLength = 24) {
   return result;
 }
 ---
-<svg id={neighbor ? `neighbor-diagram-${city.id}` : 'metro-map'} data-city={city.id} class={neighbor ? 'geographic-neighbor-diagram' : undefined} role={neighbor ? undefined : 'group'} aria-hidden={neighbor ? 'true' : undefined} aria-label={neighbor ? undefined : `${city.name}地铁站点地图，可拖动和缩放`} tabindex={neighbor ? undefined : '0'} viewBox={`0 0 ${mapMeta.width} ${mapMeta.height}`}>
+<svg id={neighbor ? `neighbor-diagram-${city.id}` : 'geographic-diagram'} data-city={city.id} class={neighbor ? 'geographic-neighbor-diagram' : undefined} role={neighbor ? undefined : 'group'} aria-hidden={neighbor ? 'true' : undefined} aria-label={neighbor ? undefined : `${city.name}地铁站点地图，可拖动和缩放`} viewBox={`0 0 ${mapMeta.width} ${mapMeta.height}`}>
   <g class="vector-layer routes-layer" aria-hidden="true">
     {routes.map(route => <g class="metro-route" data-route={route.id} stroke={route.color} stroke-width={route.width} fill="none">{route.paths.map(path => <path d={path} />)}{route.branchPaths?.map(path => <path d={path} />)}{route.terminalMarkers?.map(marker => <circle cx={marker.x} cy={marker.y} r={marker.radius} fill={route.color} stroke="#fff" stroke-width="1.8" />)}{route.inactivePaths?.map(path => <path d={path} stroke="#b6b6b6" />)}</g>)}
   </g>
-  <g id={neighbor ? `${idPrefix}-stations` : 'station-hotspots'}>
+  <g id={neighbor ? `${idPrefix}-stations` : 'geographic-station-hotspots'}>
     {allStations.map((station, index) => {
       const geometry: StationSymbolGeometry = (plannedById.get(station.id)?.symbol ?? symbols[station.id]) ?? { parts: [{ x: station.x, y: station.y, width: 10, height: 10, angle: 0, lines: station.lines, transfer: station.lines.length > 1 }] };
       const connections = (transfers[station.id] ?? []).map(transfer => `${transportModeLabels[transfer.mode]}：${transfer.destination}（${transportAccessLabels[transfer.access]}）`).join('；');

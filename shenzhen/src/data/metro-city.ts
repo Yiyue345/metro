@@ -42,6 +42,7 @@ export interface MetroCityDataset {
   basemap: { base: string; tileset: string; theme: string; attribution: string; maxZoom: number };
   operatorsByStation: Record<string, MetroOperator[]>; lineNames: Record<string, string>;
   transportTransfers?: Record<string, TransportTransfer[]>;
+  connectedStationNames?: Record<string, string[]>;
   throughServices?: string[][];
   diagramRegistration?: { origin: Coordinate; east: Coordinate };
   externalLinesByStation?: Record<string, ExternalMetroLine[]>;

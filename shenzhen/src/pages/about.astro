@@ -1,5 +1,6 @@
 ---
 import CityMenu from '../components/CityMenu.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
 import { Content } from '../content/about.md';
 import '../styles/tokens.css';
 import '../styles/global.css';
@@ -12,6 +13,19 @@ import '../styles/global.css';
     <meta name="theme-color" content="#ffffff" />
     <meta name="description" content="关于地铁足迹。" />
     <title>关于 / 地铁足迹</title>
+    <script is:inline>
+      (() => {
+        try {
+          const saved = localStorage.getItem('metro-theme');
+          const theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+          const meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#111716' : '#ffffff');
+        } catch {}
+      })();
+    </script>
   </head>
   <body class="content-page">
     <header class="masthead">
@@ -19,7 +33,10 @@ import '../styles/global.css';
         <CityMenu currentCity={null} currentPage="about" />
         <span class="brand-city">关于</span><span class="brand-slash">/</span><span class="brand-title">地铁足迹</span>
       </div>
-      <a class="page-map-link" href="/">返回地图</a>
+      <div class="masthead-actions">
+        <a class="page-map-link" href="/">返回地图</a>
+        <ThemeToggle />
+      </div>
     </header>
     <main><article class="about-content"><Content /></article></main>
   </body>

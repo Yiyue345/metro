@@ -3,15 +3,18 @@ import { createReadStream } from 'node:fs';
 import { cp, readdir, stat } from 'node:fs/promises';
 import { extname, isAbsolute, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { cities } from './src/data/cities.mjs';
 
 // Each city keeps its own public assets, served from the shared app origin.
-const cityPublicDirectories = ['nanning', 'dongguan', 'kunming', 'hangzhou', 'shaoxing', 'chengdu'].map(id => ({ id, publicDirectory: fileURLToPath(new URL(`../${id}/public/`, import.meta.url)) }));
+const cityPublicDirectories = cities.filter(city => city.assets !== 'root').map(city => ({
+  ...city, publicDirectory: fileURLToPath(new URL(`../${city.id}/public/`, import.meta.url)),
+}));
 const contentTypes = { '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.json': 'application/json' };
 const cityAssets = {
   name: 'metro-city-assets',
   hooks: {
     'astro:server:setup': ({ server }) => {
-      for (const { id, publicDirectory } of cityPublicDirectories) server.middlewares.use(`/${id}/`, async (request, response, next) => {
+      for (const { href, publicDirectory } of cityPublicDirectories) server.middlewares.use(href, async (request, response, next) => {
         let pathname;
         try { pathname = decodeURIComponent((request.url ?? '').split('?')[0]); }
         catch { response.statusCode = 400; response.end(); return; }
@@ -32,11 +35,11 @@ const cityAssets = {
       });
     },
     'astro:build:done': async ({ dir }) => {
-      for (const { id, publicDirectory } of cityPublicDirectories) {
-        const destination = fileURLToPath(new URL(`${id}/`, dir));
+      for (const { href, publicDirectory, assets } of cityPublicDirectories) {
+        const destination = fileURLToPath(new URL(href.slice(1), dir));
         // Only asset directories are copied, preserving the generated page index.
         for (const entry of await readdir(publicDirectory, { withFileTypes: true })) {
-          if (entry.isDirectory() && !(entry.name === 'maps' && ['kunming', 'hangzhou', 'shaoxing', 'chengdu'].includes(id))) await cp(join(publicDirectory, entry.name), join(destination, entry.name), { recursive: true });
+          if (entry.isDirectory() && !(entry.name === 'maps' && assets === 'without-maps')) await cp(join(publicDirectory, entry.name), join(destination, entry.name), { recursive: true });
         }
       }
     },

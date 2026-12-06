@@ -1,0 +1,182 @@
+{
+  "1": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#00509a",
+    "label": "1号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "2": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#ca2e86",
+    "label": "2号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "3": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#b19048",
+    "label": "3号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "4": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#68ad20",
+    "label": "4号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "5": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#943635",
+    "label": "5号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "6": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#00653e",
+    "label": "6号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "7": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#d84d25",
+    "label": "7号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "8": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#607d90",
+    "label": "8号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "11": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#bb8c18",
+    "label": "11号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "12": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#0068cf",
+    "label": "12号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "16": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#a42d48",
+    "label": "16号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "19": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#00836f",
+    "label": "19号线",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "21": {
+    "source": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/W020261028642603755817.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#9e145a",
+    "label": "阳逻线",
+    "size": [
+      86,
+      38
+    ]
+  },
+  "chedu": {
+    "source": "武汉地铁3.0-a运营版（至2026年11月）纯色底.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#c9581a",
+    "label": "车都T1",
+    "size": [
+      86,
+      38
+    ]
+  },
+  "l1": {
+    "source": "武汉地铁3.0-a运营版（至2026年11月）纯色底.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#766085",
+    "label": "光谷L1",
+    "size": [
+      86,
+      38
+    ]
+  },
+  "l2": {
+    "source": "武汉地铁3.0-a运营版（至2026年11月）纯色底.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#2f886e",
+    "label": "光谷L2",
+    "size": [
+      86,
+      38
+    ]
+  },
+  "l3": {
+    "source": "武汉地铁3.0-a运营版（至2026年11月）纯色底.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#2477a7",
+    "label": "光谷L3",
+    "size": [
+      86,
+      38
+    ]
+  },
+  "skyrail": {
+    "source": "武汉地铁3.0-a运营版（至2026年11月）纯色底.jpg",
+    "method": "Local SVG reconstruction of the named color-strip variant",
+    "color": "#087f9f",
+    "label": "光谷空轨",
+    "size": [
+      98,
+      38
+    ]
+  }
+}

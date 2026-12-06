@@ -1,6 +1,6 @@
 # 地铁足迹
 
-成都、东莞、杭州、昆明、南宁、绍兴与深圳共用一个 Astro 网站，只提供在线地图，通过左上角按城市名拼音排序的城市列表切换。
+成都、东莞、杭州、昆明、南宁、绍兴、深圳与武汉共用一个 Astro 网站，只提供在线地图，通过左上角按城市名拼音排序的城市列表切换。
 
 | 城市 | 页面 | 独立数据与资源 |
 | --- | --- | --- |
@@ -11,8 +11,9 @@
 | 南宁 | `/nanning/` | `nanning/data/`、`nanning/public/` |
 | 绍兴 | `/shaoxing/` | `shaoxing/data/`、`shaoxing/public/` |
 | 深圳 | `/` | `shenzhen/src/data/`、`shenzhen/public/` |
+| 武汉 | `/wuhan/` | `wuhan/data/`、`wuhan/public/` |
 
-另有 `/about/` 关于页，正文由 `shenzhen/src/content/about.md` 编辑，支持 Markdown。七城地图与关于页共八个页面。
+另有 `/about/` 关于页，正文由 `shenzhen/src/content/about.md` 编辑，支持 Markdown。
 
 **新增城市或更新参考图前，必须完整阅读 [参考图地图实现流程](docs/NEW_CITY_WORKFLOW.md)。** 该文档涵盖范围、坐标、图面提取、换乘拓扑、标签、三类标识、共享接入和交付检查；执行入口见 [AGENTS.md](AGENTS.md)。
 
@@ -28,9 +29,11 @@ npm run check
 npm run build
 ```
 
-构建输出为 `shenzhen/dist/`，包含七城地图、关于页及资源。各城无需单独安装或启动应用。共享界面位于 `shenzhen/src/components/`；深圳适配器为 `shenzhen/src/data/metro-city.ts`，其他城市适配器为同目录的 `chengdu-city.ts`、`dongguan-city.ts`、`hangzhou-city.ts`、`kunming-city.ts`、`nanning-city.ts` 与 `shaoxing-city.ts`。昆明仅收录 2026.07 运营版，已去过站点配置初始化为空。
+构建输出为 `shenzhen/dist/`，包含八城地图、关于页及资源。各城无需单独安装或启动应用。共享界面位于 `shenzhen/src/components/`；深圳适配器为 `shenzhen/src/data/metro-city.ts`，其他城市适配器为同目录的 `<city>-city.ts`。昆明仅收录 2026.07 运营版，已去过站点配置初始化为空。
 
 成都依据2026.11参考图，完整保留18条线路、396个运营站及预留芦葭，共397个真实 WGS84 坐标；蓉2暂时隐藏后显示17条线路、364个运营站及1个预留站。2号线东段六站恢复运营并新增龙泉驿火车站，S3资阳线补入6个运营站，芦葭不计运营。S3 inset配准后总canvas为5660×5130，区别于4800×4030主图裁切；1号分支、7号闭环、18／19共线及蓉2原始数据均保留。新版已通过数据、浏览器与构建检查，详见 [成都说明](chengdu/README.md)。
+
+武汉依据 2026.11 运营图，收录 13 条地铁线路、4 条有轨电车交路和 1 条空轨线路，共 366 个可交互站位。12 号线闭合成环，阳逻线连接线延至中一路。来源、几何与重建步骤见 [武汉说明](docs/cities/wuhan.md)。
 
 深圳和东莞会淡化显示彼此的地铁线网。拖近邻城站点所在区域时，对应地图边缘会浮出城市切换入口；点击后在同一页面内复用地图实例、平滑移向邻城并更新城市界面，浏览器地址和前进后退同步更新。每城拖动范围保持原有配置，邻城只在边界附近露出；只有点击切换后的动画可以跨过边界。邻城预览不参与本城的搜索、线路筛选和到访统计；昆明与南宁不显示邻城预览。
 

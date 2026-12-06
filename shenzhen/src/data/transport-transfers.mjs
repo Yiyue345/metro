@@ -19,6 +19,8 @@ export const railwayTransportModes = {
   '宣杭铁路': 'rail', '萧甬铁路': 'rail',
   '宁杭高速铁路': 'highSpeedRail', '杭甬高速铁路': 'highSpeedRail',
   '杭昌高速铁路': 'highSpeedRail', '合杭高速铁路': 'highSpeedRail', '杭台高速铁路': 'highSpeedRail',
+  '京广铁路': 'rail', '京广汉口联络线': 'rail', '武昌南环铁路': 'rail', '武咸城际铁路': 'rail',
+  '京广高速铁路': 'highSpeedRail', '合武铁路': 'highSpeedRail', '汉孝城际铁路': 'highSpeedRail', '武九客运专线': 'highSpeedRail',
   '穗深城际铁路': 'gdIntercity', '广惠城际铁路': 'gdIntercity',
 };
 

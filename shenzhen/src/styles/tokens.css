@@ -1,26 +1,141 @@
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 */
 :root {
-  --ink: #192d29;
-  --ink-soft: #67736e;
-  --paper: #fff;
-  --canvas: #f3f6f1;
-  --line: #e0e6df;
-  --accent: #245c43;
-  --muted: #7a847e;
-  --faint: #8c968f;
-  --divider-ink: #bac4bd;
-  --hover: #f4f7f2;
-  --hover-strong: #eef4ee;
-  --active: #eaf1e9;
-  --station-ring: #164f3a;
+  color-scheme: light;
+  --ink: #182a26;
+  --ink-soft: #5c6a64;
+  --paper: #ffffff;
+  --canvas: #f4f6f2;
+  --line: #dfe5df;
+  --line-strong: #cdd6cf;
+  --accent: #215a41;
+  --muted: #76827c;
+  --faint: #89958e;
+  --divider-ink: #b8c3bc;
+  --hover: rgb(24 42 38 / 5%);
+  --hover-strong: rgb(24 42 38 / 8.5%);
+  --active: #e7f0e9;
+
+  --surface: rgb(255 255 255 / 90%);
+  --surface-solid: #ffffff;
+  --surface-border: rgb(24 42 38 / 11%);
+  --surface-blur: 12px;
+  --shadow: 0 1px 2px rgb(20 38 32 / 7%), 0 8px 24px rgb(20 38 32 / 10%);
+  --shadow-soft: 0 1px 2px rgb(20 38 32 / 5%), 0 4px 14px rgb(20 38 32 / 8%);
+  --backdrop: rgb(18 32 28 / 30%);
+
   --station-outline: #242424;
   --station-visited: #ffc52e;
   --station-duration: 180ms;
   --station-connection: #252825;
-  --station-label: #333a36;
-  --station-hover: rgb(255 255 255 / 55%);
-  --station-selected: rgb(255 255 255 / 70%);
-  --station-filtered: rgb(255 255 255 / 65%);
-  --shadow: 0 3px 16px rgb(30 49 39 / 9%);
-  --radius: 8px;
+  --station-label: #2c3531;
+  --station-label-planned: #9ca39f;
+  --station-halo: #fafbf8;
+
+  --visited-bg: #fff6db;
+  --visited-border: #efc45c;
+  --visited-ink: #7a5200;
+  --visited-bar: #e3a718;
+  --progress-track: rgb(24 42 38 / 9%);
+  --pill-bg: rgb(24 42 38 / 6%);
+  --pill-border: rgb(24 42 38 / 10%);
+  --pill-ink: #51605a;
+  --operator-bg: transparent;
+  --attrib-bg: rgb(255 255 255 / 78%);
+  --attrib-ink: #5c6a64;
+  --badge-backing: transparent;
+
+  --radius: 10px;
+  --radius-lg: 12px;
+  --radius-sm: 6px;
   --font: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #e8efeb;
+  --ink-soft: #9aa9a2;
+  --paper: #141c1a;
+  --canvas: #0f1514;
+  --line: #24302c;
+  --line-strong: #31413c;
+  --accent: #5bbf92;
+  --muted: #7d8e87;
+  --faint: #6c7c75;
+  --divider-ink: #3e4e48;
+  --hover: rgb(232 239 235 / 7%);
+  --hover-strong: rgb(232 239 235 / 12%);
+  --active: rgb(91 191 146 / 16%);
+
+  --surface: rgb(22 30 28 / 86%);
+  --surface-solid: #161e1c;
+  --surface-border: rgb(232 239 235 / 11%);
+  --shadow: 0 2px 6px rgb(0 0 0 / 34%), 0 12px 28px rgb(0 0 0 / 42%);
+  --shadow-soft: 0 1px 4px rgb(0 0 0 / 28%), 0 6px 18px rgb(0 0 0 / 34%);
+  --backdrop: rgb(5 9 8 / 62%);
+
+  --station-outline: #d5dfd9;
+  --station-visited: #ffc52e;
+  --station-connection: #bac8c1;
+  --station-label: #e4ece7;
+  --station-label-planned: #7c8a84;
+  --station-halo: #111716;
+
+  --visited-bg: rgb(255 197 46 / 14%);
+  --visited-border: rgb(255 197 46 / 42%);
+  --visited-ink: #ffd466;
+  --visited-bar: #f5bc2d;
+  --progress-track: rgb(232 239 235 / 11%);
+  --pill-bg: rgb(232 239 235 / 8%);
+  --pill-border: rgb(232 239 235 / 13%);
+  --pill-ink: #b3c1ba;
+  --operator-bg: rgb(255 255 255 / 92%);
+  --attrib-bg: rgb(20 28 26 / 80%);
+  --attrib-ink: #9aa9a2;
+  --badge-backing: rgb(255 255 255 / 88%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --ink: #e8efeb;
+    --ink-soft: #9aa9a2;
+    --paper: #141c1a;
+    --canvas: #0f1514;
+    --line: #24302c;
+    --line-strong: #31413c;
+    --accent: #5bbf92;
+    --muted: #7d8e87;
+    --faint: #6c7c75;
+    --divider-ink: #3e4e48;
+    --hover: rgb(232 239 235 / 7%);
+    --hover-strong: rgb(232 239 235 / 12%);
+    --active: rgb(91 191 146 / 16%);
+
+    --surface: rgb(22 30 28 / 86%);
+    --surface-solid: #161e1c;
+    --surface-border: rgb(232 239 235 / 11%);
+    --shadow: 0 2px 6px rgb(0 0 0 / 34%), 0 12px 28px rgb(0 0 0 / 42%);
+    --shadow-soft: 0 1px 4px rgb(0 0 0 / 28%), 0 6px 18px rgb(0 0 0 / 34%);
+    --backdrop: rgb(5 9 8 / 62%);
+
+    --station-outline: #d5dfd9;
+    --station-visited: #ffc52e;
+    --station-connection: #bac8c1;
+    --station-label: #e4ece7;
+    --station-label-planned: #7c8a84;
+    --station-halo: #111716;
+
+    --visited-bg: rgb(255 197 46 / 14%);
+    --visited-border: rgb(255 197 46 / 42%);
+    --visited-ink: #ffd466;
+    --visited-bar: #f5bc2d;
+    --progress-track: rgb(232 239 235 / 11%);
+    --pill-bg: rgb(232 239 235 / 8%);
+    --pill-border: rgb(232 239 235 / 13%);
+    --pill-ink: #b3c1ba;
+    --operator-bg: rgb(255 255 255 / 92%);
+    --attrib-bg: rgb(20 28 26 / 80%);
+    --attrib-ink: #9aa9a2;
+    --badge-backing: rgb(255 255 255 / 88%);
+  }
 }

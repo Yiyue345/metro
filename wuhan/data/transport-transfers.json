@@ -1,0 +1,24 @@
+{
+  "天河机场": [
+    { "mode": "airport", "destination": "武汉天河国际机场", "access": "direct" },
+    { "mode": "highSpeedRail", "destination": "天河机场站", "access": "direct", "railways": ["汉孝城际铁路"] }
+  ],
+  "汉口火车站": [
+    { "mode": "rail", "destination": "汉口站", "access": "direct", "railways": ["京广汉口联络线"] },
+    { "mode": "highSpeedRail", "destination": "汉口站", "access": "direct", "railways": ["合武铁路", "汉孝城际铁路"] }
+  ],
+  "汉口站北广场": [
+    { "mode": "rail", "destination": "汉口站", "access": "direct", "railways": ["京广汉口联络线"] },
+    { "mode": "highSpeedRail", "destination": "汉口站", "access": "direct", "railways": ["合武铁路", "汉孝城际铁路"] }
+  ],
+  "武汉火车站": [{ "mode": "highSpeedRail", "destination": "武汉站", "access": "direct", "railways": ["京广高速铁路", "武九客运专线"] }],
+  "武汉站东广场": [{ "mode": "highSpeedRail", "destination": "武汉站", "access": "walk", "railways": ["京广高速铁路", "武九客运专线"] }],
+  "武汉站西广场": [{ "mode": "highSpeedRail", "destination": "武汉站", "access": "walk", "railways": ["京广高速铁路", "武九客运专线"] }],
+  "武昌火车站": [{ "mode": "rail", "destination": "武昌站", "access": "direct", "railways": ["京广铁路", "武咸城际铁路"] }],
+  "武昌站东广场": [{ "mode": "rail", "destination": "武昌站", "access": "walk", "railways": ["京广铁路", "武咸城际铁路"] }],
+  "武汉东站": [
+    { "mode": "rail", "destination": "武汉东站", "access": "direct", "railways": ["武昌南环铁路", "武咸城际铁路"] },
+    { "mode": "highSpeedRail", "destination": "武汉东站", "access": "direct", "railways": ["武九客运专线"] }
+  ],
+  "葛店南站": [{ "mode": "highSpeedRail", "destination": "葛店南站", "access": "walk", "railways": ["武九客运专线"] }]
+}

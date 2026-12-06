@@ -10,6 +10,7 @@ const cities = [
   ['杭州', new URL('../../hangzhou/data/', import.meta.url)],
   ['绍兴', new URL('../../shaoxing/data/', import.meta.url)],
   ['成都', new URL('../../chengdu/data/', import.meta.url)],
+  ['武汉', new URL('../../wuhan/data/', import.meta.url)],
 ];
 const modes = new Set();
 let stationCount = 0, badgeCount = 0;

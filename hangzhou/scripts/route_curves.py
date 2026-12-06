@@ -17,13 +17,12 @@ def gaussian(points,sigma):
     padded=np.pad(points,((half,half),(0,0)),mode='reflect')
     return np.column_stack([np.convolve(padded[:,axis],weights,mode='valid') for axis in [0,1]])
 
-def make_curve(rawpoints,fullimage,color,stationanchors,*,smoothing=4,knot_spacing=10):
+def make_curve(rawpoints,fullimage,color,stationanchors,*,smoothing=4,knot_spacing=10,centering_weight=None):
     raw=resample(rawpoints,2)
     center=raw.copy()
     target=np.array([int(color[i:i+2],16) for i in [1,3,5]])
     # Correct the grid path toward the middle of each real colored band.
     # Circles and gradients are excluded; they are bridged by global smoothing.
-    anchor_distance=np.min(np.linalg.norm(center[:,None,:]-np.asarray(stationanchors)[None,:,:],axis=2),axis=1)
     shifted_before=np.vstack([center[:4],center[:-4]])
     shifted_after=np.vstack([center[4:],center[-4:]])
     tangent=shifted_after-shifted_before
@@ -40,7 +39,16 @@ def make_curve(rawpoints,fullimage,color,stationanchors,*,smoothing=4,knot_spaci
     denominator=weights.sum(1)
     correction=(weights*offsets[None,:]).sum(1)/np.maximum(denominator,1e-8)
     correction=np.clip(correction,-2.5,2.5)
-    correction[(anchor_distance<19)|(denominator<1)]=0
+    corridor_limit=3.5
+    if centering_weight is None:
+        anchor_distance=np.min(np.linalg.norm(center[:,None,:]-np.asarray(stationanchors)[None,:,:],axis=2),axis=1)
+        correction[(anchor_distance<19)|(denominator<1)]=0
+    else:
+        weight=centering_weight(center)
+        confidence=np.clip((denominator-0.5)/2.5,0,1)
+        correction*=weight*confidence**2*(3-2*confidence)
+        # The reconstructed station bridge already follows the measured limbs.
+        corridor_limit=2.5+weight
     center+=normals*correction[:,None]
     # An eight-pixel kernel removes ring-induced wiggles as well as pixel stairs;
     # the corridor clamp below preserves the actual geographic bend locations.
@@ -48,7 +56,7 @@ def make_curve(rawpoints,fullimage,color,stationanchors,*,smoothing=4,knot_spaci
     smooth[0]=raw[0];smooth[-1]=raw[-1]
     # Keep displacement from the traced corridor bounded.
     movement=smooth-raw;lengths=np.linalg.norm(movement,axis=1)
-    smooth=raw+movement*np.minimum(1,3.5/np.maximum(lengths,1e-8))[:,None]
+    smooth=raw+movement*np.minimum(1,corridor_limit/np.maximum(lengths,1e-8))[:,None]
     knots=resample(smooth,knot_spacing)
     tangents=np.empty_like(knots)
     tangents[1:-1]=(knots[2:]-knots[:-2])/2

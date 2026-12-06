@@ -1,0 +1,2564 @@
+{
+  "武昌火车站": {
+    "x": 1855,
+    "y": 2284,
+    "anchor": "start",
+    "fontSize": 12,
+    "englishLineLength": 26
+  },
+  "十五中": {
+    "x": 1952,
+    "y": 2241,
+    "anchor": "end",
+    "fontSize": 13,
+    "englishLineLength": 18
+  },
+  "洪山广场": {
+    "x": 2026,
+    "y": 2245.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:华中大": {
+    "x": 2417,
+    "y": 2433,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "利济北路": {
+    "x": 1642.72,
+    "y": 2030.89,
+    "anchor": "start",
+    "fontSize": 13,
+    "englishLineLength": 26
+  },
+  "梅苑小区": {
+    "x": 1947,
+    "y": 2328,
+    "anchor": "start",
+    "fontSize": 13,
+    "englishLineLength": 26
+  },
+  "唐家墩": {
+    "x": 1605,
+    "y": 1764,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉口火车站": {
+    "x": 1564.5,
+    "y": 1793.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武汉火车站": {
+    "x": 2471,
+    "y": 1811,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "武汉站东广场": {
+    "x": 2501,
+    "y": 1843,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武汉站西广场": {
+    "x": 2490,
+    "y": 1886,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "园林路": {
+    "x": 2226,
+    "y": 1889,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "杨春湖": {
+    "x": 2430,
+    "y": 1868,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "小东门": {
+    "x": 1885.0,
+    "y": 2231.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武昌站东广场": {
+    "x": 1908.6,
+    "y": 2359.6,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "关山大道": {
+    "x": 2401.0,
+    "y": 2551.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:雄楚大道": {
+    "x": 2433,
+    "y": 2515,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "中南路": {
+    "x": 1988.0,
+    "y": 2285.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:创业街": {
+    "x": 2422,
+    "y": 2489,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "华中科技大学": {
+    "x": 2428.0,
+    "y": 2439.83,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "新月溪公园": {
+    "x": 2913.24,
+    "y": 2662.62,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "中山公园": {
+    "x": 1641.17,
+    "y": 1996.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:常青藤路": {
+    "x": 2383,
+    "y": 2494,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "空轨:高新二路": {
+    "x": 2855,
+    "y": 2660,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "小龟山": {
+    "x": 1930.71,
+    "y": 2214.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "洪山路": {
+    "x": 2043.5,
+    "y": 2217.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "豹澥": {
+    "x": 3011.14,
+    "y": 2605.32,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:步行街省中医院": {
+    "x": 2340,
+    "y": 2519.5,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 34
+  },
+  "金融港北": {
+    "x": 2465.71,
+    "y": 2764.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷五路": {
+    "x": 2913.8,
+    "y": 2629.2,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:光谷大道": {
+    "x": 2507,
+    "y": 2712,
+    "anchor": "middle",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:光谷四路": {
+    "x": 2850,
+    "y": 2705.5,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:光谷五路": {
+    "x": 2903,
+    "y": 2721,
+    "anchor": "middle",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "友谊路": {
+    "x": 1688.0,
+    "y": 1999.65,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "首义路": {
+    "x": 1844.25,
+    "y": 2325.25,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉正街": {
+    "x": 1666.5,
+    "y": 2078.73,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "取水楼": {
+    "x": 1663.38,
+    "y": 1910.24,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "何家垅": {
+    "x": 1977.8,
+    "y": 2195.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:新竹路": {
+    "x": 2413,
+    "y": 2576,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:大吕路": {
+    "x": 2814,
+    "y": 2733,
+    "anchor": "middle",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:花溪路": {
+    "x": 2929,
+    "y": 2705,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:当代国际花园": {
+    "x": 2414,
+    "y": 2761,
+    "anchor": "middle",
+    "fontSize": 10,
+    "englishLineLength": 18
+  },
+  "光谷大道": {
+    "x": 2482.0,
+    "y": 2471.29,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷广场": {
+    "x": 2325.5,
+    "y": 2468.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 18
+  },
+  "惠济二路": {
+    "x": 1738.91,
+    "y": 1785.91,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷六路": {
+    "x": 2947.76,
+    "y": 2579.38,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:高新四路": {
+    "x": 2564,
+    "y": 2811,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:神墩五路": {
+    "x": 2979,
+    "y": 2704,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:高科园路": {
+    "x": 3024,
+    "y": 2660,
+    "anchor": "middle",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "空轨:高新大道": {
+    "x": 2845,
+    "y": 2603,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "循礼门": {
+    "x": 1702.5,
+    "y": 1948.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "珞雄路": {
+    "x": 2348.29,
+    "y": 2419.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "宝通寺": {
+    "x": 2029.6,
+    "y": 2346.96,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "螃蟹岬": {
+    "x": 1876.5,
+    "y": 2190.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "香港路": {
+    "x": 1729.5,
+    "y": 1849.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "罗家庄": {
+    "x": 1826.57,
+    "y": 1741.9,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武胜路": {
+    "x": 1623.76,
+    "y": 2094.38,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "瑞安街": {
+    "x": 1862.62,
+    "y": 2419.76,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "水果湖": {
+    "x": 2060,
+    "y": 2187.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "公正路": {
+    "x": 1985.0,
+    "y": 2152.86,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "范湖": {
+    "x": 1555.5,
+    "y": 1811.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉口站北广场": {
+    "x": 1533.1,
+    "y": 1732.2,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:高科园二路": {
+    "x": 3049,
+    "y": 2694,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "二七小路": {
+    "x": 1824.62,
+    "y": 1697.76,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "楚河汉街": {
+    "x": 2030.8,
+    "y": 2158.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷七路": {
+    "x": 3086.0,
+    "y": 2606.14,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "秦园中路": {
+    "x": 2035.76,
+    "y": 2025.38,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "后湖四路": {
+    "x": 1770.0,
+    "y": 1667.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:软件园路": {
+    "x": 2402,
+    "y": 2679,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:光谷七路": {
+    "x": 3085,
+    "y": 2564.5,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "崇仁路": {
+    "x": 1577.11,
+    "y": 2025.78,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "青年路": {
+    "x": 1611.96,
+    "y": 1966.6,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "菱角湖": {
+    "x": 1652.5,
+    "y": 1871.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "兴业路:3": {
+    "x": 1835.0,
+    "y": 1624.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "青鱼嘴": {
+    "x": 2076.75,
+    "y": 2116.25,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "岳家嘴": {
+    "x": 2146.65,
+    "y": 2051.05,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "苗栗路": {
+    "x": 1726.14,
+    "y": 1879.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汪家墩": {
+    "x": 2095.9,
+    "y": 1976.1,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "紫阳湖": {
+    "x": 1815.5,
+    "y": 2356.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "丁字桥": {
+    "x": 1963.0,
+    "y": 2397.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "百步亭": {
+    "x": 1901.25,
+    "y": 1592.75,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "司门口黄鹤楼": {
+    "x": 1797.0,
+    "y": 2217.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "百步亭花园路": {
+    "x": 1889.0,
+    "y": 1541.35,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:流芳园横路": {
+    "x": 2556,
+    "y": 2776,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "王家墩东": {
+    "x": 1604.5,
+    "y": 1934.0,
+    "anchor": "start",
+    "fontSize": 13,
+    "englishLineLength": 26
+  },
+  "后湖大道": {
+    "x": 1804.4,
+    "y": 1547.8,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "中南医院": {
+    "x": 2115.5,
+    "y": 2167,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:武汉职院": {
+    "x": 2411,
+    "y": 2605,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:华夏学院": {
+    "x": 2379,
+    "y": 2722,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 34
+  },
+  "光谷:工程大学": {
+    "x": 2528,
+    "y": 2741,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 34
+  },
+  "光谷:神墩三路": {
+    "x": 3085,
+    "y": 2636,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "长港路": {
+    "x": 1510.04,
+    "y": 1696.6,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "云飞路": {
+    "x": 1550.5,
+    "y": 1867.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "赵家条": {
+    "x": 1796.0,
+    "y": 1778.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "复兴路": {
+    "x": 1790,
+    "y": 2319.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "八铺街": {
+    "x": 1809.24,
+    "y": 2384.62,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "彭刘杨": {
+    "x": 1792.5,
+    "y": 2251.27,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "三眼桥": {
+    "x": 1671.62,
+    "y": 1818.76,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "六渡桥": {
+    "x": 1718.0,
+    "y": 2053.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "湖工大": {
+    "x": 1858.5,
+    "y": 2614.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "小洪山": {
+    "x": 2090.5,
+    "y": 2272.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "兴业路:12": {
+    "x": 1833.3,
+    "y": 1592.7,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "华安里": {
+    "x": 1459.0,
+    "y": 1803.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:武大园": {
+    "x": 2361,
+    "y": 2796,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 18
+  },
+  "光谷:奥风路": {
+    "x": 2762,
+    "y": 2668,
+    "anchor": "middle",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "秀湖": {
+    "x": 2466.71,
+    "y": 2843.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "东亭": {
+    "x": 2108.0,
+    "y": 2080.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉钢": {
+    "x": 1431.24,
+    "y": 2116.38,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新春": {
+    "x": 1761.0,
+    "y": 1578.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "昙华林武胜门": {
+    "x": 1814.2,
+    "y": 2165.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:万科城市花园": {
+    "x": 2357,
+    "y": 2759,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:华为武汉基地": {
+    "x": 3073,
+    "y": 2538,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 34
+  },
+  "武汉商务区": {
+    "x": 1501.5,
+    "y": 1925.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷生物园": {
+    "x": 2775.76,
+    "y": 2568.62,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "墨水湖公园": {
+    "x": 1334.68,
+    "y": 2207.14,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "省农科院南": {
+    "x": 1896.76,
+    "y": 2649.62,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "武汉商学院": {
+    "x": 657,
+    "y": 2781,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "徐州新村": {
+    "x": 1930.5,
+    "y": 1693.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉西一路": {
+    "x": 1342.0,
+    "y": 1985.35,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "黄龙山路": {
+    "x": 2516.96,
+    "y": 2656.6,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "省农科院": {
+    "x": 1946.5,
+    "y": 2611.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷四路": {
+    "x": 2846.0,
+    "y": 2554.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "楚祥大道": {
+    "x": 1915.75,
+    "y": 2537.75,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "团结大道": {
+    "x": 2128.0,
+    "y": 1910.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉西路北": {
+    "x": 1386.76,
+    "y": 1888.62,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉西路南": {
+    "x": 1456.62,
+    "y": 2009.24,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "滨湖社区": {
+    "x": 956,
+    "y": 2622,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "硃山湖北": {
+    "x": 657,
+    "y": 2879,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:光谷天地": {
+    "x": 2405,
+    "y": 2654,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:高新五路": {
+    "x": 2576,
+    "y": 2857,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:高新二路": {
+    "x": 3084,
+    "y": 2664,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "空轨:高新四路": {
+    "x": 2862,
+    "y": 2781,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "头道街": {
+    "x": 1880.6,
+    "y": 1778,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "佳园路": {
+    "x": 2520.17,
+    "y": 2512.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "江汉路": {
+    "x": 1765.5,
+    "y": 1998.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "龙阳村": {
+    "x": 1273.09,
+    "y": 2169.91,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "十里铺": {
+    "x": 1365.8,
+    "y": 2120.1,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "铁机路": {
+    "x": 2182.0,
+    "y": 1993.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "徐家棚": {
+    "x": 1955,
+    "y": 1949.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "中一路": {
+    "x": 1679,
+    "y": 1624.4,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "竹叶山": {
+    "x": 1711.5,
+    "y": 1733.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "文昌路": {
+    "x": 1970,
+    "y": 2583,
+    "anchor": "middle",
+    "fontSize": 13,
+    "englishLineLength": 26
+  },
+  "富安街": {
+    "x": 1916.0,
+    "y": 2508.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新荣": {
+    "x": 1994.76,
+    "y": 1528.33,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "宗关": {
+    "x": 1390.56,
+    "y": 2031.99,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "双墩": {
+    "x": 1406.9,
+    "y": 1950.1,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "石桥": {
+    "x": 1627.9,
+    "y": 1690.2,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "琴台": {
+    "x": 1618.0,
+    "y": 2144.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "徐东": {
+    "x": 2033,
+    "y": 1965.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "省博湖北日报": {
+    "x": 2161.5,
+    "y": 2112.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷同济医院": {
+    "x": 2702.76,
+    "y": 2624.38,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "硃山湖大道": {
+    "x": 641,
+    "y": 2832,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:光谷植物园": {
+    "x": 3078,
+    "y": 2502,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 34
+  },
+  "古田四路": {
+    "x": 1301.28,
+    "y": 1956.89,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "藏龙东街": {
+    "x": 2514.92,
+    "y": 2927.08,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "常青花园": {
+    "x": 1491.5,
+    "y": 1640.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "沌阳大道": {
+    "x": 1023.0,
+    "y": 2589.86,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "东风公司": {
+    "x": 1050.0,
+    "y": 2505.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "轻工大学": {
+    "x": 1430.62,
+    "y": 1647.76,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "湖北大学": {
+    "x": 1956.24,
+    "y": 2040.62,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "瑞安街东": {
+    "x": 1911.24,
+    "y": 2433.38,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "车轮广场": {
+    "x": 980,
+    "y": 2593,
+    "anchor": "middle",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "车城大道": {
+    "x": 933,
+    "y": 2575,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "枫树六路": {
+    "x": 723,
+    "y": 2767,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "格力电器": {
+    "x": 605,
+    "y": 2780.25,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "东风大道": {
+    "x": 609,
+    "y": 2809,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "黄陵正街": {
+    "x": 617,
+    "y": 3073,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:仪表学校": {
+    "x": 2597,
+    "y": 2719,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:九峰一路": {
+    "x": 3043,
+    "y": 2516,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "丹水池:1": {
+    "x": 1940.5,
+    "y": 1622.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "黄浦路": {
+    "x": 1859.55,
+    "y": 1816.21,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "三阳路": {
+    "x": 1823.66,
+    "y": 1880.47,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "大智路": {
+    "x": 1783.0,
+    "y": 1935.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "硚口路": {
+    "x": 1522.72,
+    "y": 2078.89,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "太平洋": {
+    "x": 1458.8,
+    "y": 2039.4,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "广埠屯": {
+    "x": 2134.0,
+    "y": 2380.83,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "积玉桥": {
+    "x": 1834.7,
+    "y": 2113.6,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "陶家岭": {
+    "x": 1245.0,
+    "y": 2218.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "烽火村": {
+    "x": 1797.1,
+    "y": 2458.57,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "三层楼": {
+    "x": 1886.5,
+    "y": 2070.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "杨汊湖": {
+    "x": 1565.0,
+    "y": 1668.5,
+    "anchor": "end",
+    "fontSize": 13,
+    "englishLineLength": 26
+  },
+  "常码头": {
+    "x": 1449.0,
+    "y": 1836.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新河街": {
+    "x": 1898.5,
+    "y": 2115.8,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "建安街": {
+    "x": 1860.25,
+    "y": 2489.25,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "港口村": {
+    "x": 1296.5,
+    "y": 2279.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "芳草路": {
+    "x": 1269.8,
+    "y": 2342.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "水府街": {
+    "x": 957,
+    "y": 2535,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "幸福桥": {
+    "x": 587,
+    "y": 3099.0,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "厂前": {
+    "x": 2517.0,
+    "y": 1787.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "板桥": {
+    "x": 1858.5,
+    "y": 2677.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "马湖": {
+    "x": 1942,
+    "y": 2690,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "官莲湖车辆基地": {
+    "x": 548,
+    "y": 3128,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "五环体育中心": {
+    "x": 911.62,
+    "y": 1645.26,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "码头潭公园": {
+    "x": 819.23,
+    "y": 1691.15,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉阳火车站": {
+    "x": 1538.27,
+    "y": 2202.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "杨园铁四院": {
+    "x": 2020.91,
+    "y": 1866.91,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:华中科技园": {
+    "x": 2333,
+    "y": 2836,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "四新大道": {
+    "x": 1204.8,
+    "y": 2285.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "市民之家": {
+    "x": 1771.75,
+    "y": 1516.25,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "工业四路": {
+    "x": 2369.0,
+    "y": 1855.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "园博园北": {
+    "x": 1359.5,
+    "y": 1655.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "钢都花园": {
+    "x": 2186.38,
+    "y": 1798.76,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "国博新城": {
+    "x": 1390.0,
+    "y": 2481.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "硃山湖南": {
+    "x": 662,
+    "y": 2923,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:奥体中心": {
+    "x": 2728,
+    "y": 2713,
+    "anchor": "middle",
+    "fontSize": 11,
+    "englishLineLength": 18
+  },
+  "二七路": {
+    "x": 1905.1,
+    "y": 1735.6,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "额头湾": {
+    "x": 1006.24,
+    "y": 1784.24,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "佛祖岭": {
+    "x": 2545.71,
+    "y": 2879.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "街道口": {
+    "x": 2102.5,
+    "y": 2322.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "金银潭": {
+    "x": 1491.83,
+    "y": 1557.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "王家湾": {
+    "x": 1286.5,
+    "y": 2135.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "玉龙路": {
+    "x": 1239.14,
+    "y": 2122.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "七里庙": {
+    "x": 1415.0,
+    "y": 2173.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "钟家村": {
+    "x": 1620.5,
+    "y": 2195.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "拦江路": {
+    "x": 1638.36,
+    "y": 2246.64,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "三角路": {
+    "x": 1922.68,
+    "y": 1986.64,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "塔子湖": {
+    "x": 1697,
+    "y": 1540,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "马房山": {
+    "x": 2081.5,
+    "y": 2443.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "丹水池:12": {
+    "x": 1987.6,
+    "y": 1587.8,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "幸福湾": {
+    "x": 2044.75,
+    "y": 1427.25,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "凤凰苑": {
+    "x": 649,
+    "y": 3017,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:佛祖岭": {
+    "x": 2587,
+    "y": 2890,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "虎泉": {
+    "x": 2156.5,
+    "y": 2444.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武钢": {
+    "x": 2554.5,
+    "y": 1750.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "梨园": {
+    "x": 2192.5,
+    "y": 2022.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "硃山": {
+    "x": 646,
+    "y": 2960,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "蒲潭": {
+    "x": 544,
+    "y": 3093,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "武汉东站": {
+    "x": 2525.5,
+    "y": 2619.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武汉体育学院": {
+    "x": 2256.0,
+    "y": 2390.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光谷:国际网球中心": {
+    "x": 2685,
+    "y": 2675.5,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 34
+  },
+  "汉阳客运站": {
+    "x": 1176.04,
+    "y": 2333.39,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "国博中心北": {
+    "x": 1488.86,
+    "y": 2457.32,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "国博中心南": {
+    "x": 1469,
+    "y": 2485.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "光谷:城铁汤逊湖": {
+    "x": 2255,
+    "y": 2858,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "古田三路": {
+    "x": 1263.16,
+    "y": 1926.16,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "古田二路": {
+    "x": 1241.5,
+    "y": 1880.1,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "五环大道": {
+    "x": 914.89,
+    "y": 1788.28,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "东吴大道": {
+    "x": 866.24,
+    "y": 1718.76,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "体育中心": {
+    "x": 1099.5,
+    "y": 2485.2,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "科普公园": {
+    "x": 2125.1,
+    "y": 1761,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "建设二路": {
+    "x": 2223.9,
+    "y": 1733.43,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "市农科院": {
+    "x": 1660.5,
+    "y": 2657.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "枫树一路": {
+    "x": 864,
+    "y": 2694,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "枫树三路": {
+    "x": 809,
+    "y": 2723,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "枫树五路": {
+    "x": 739,
+    "y": 2728,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "滕子岗": {
+    "x": 2010.28,
+    "y": 1406.89,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "舵落口": {
+    "x": 1070.89,
+    "y": 1832.72,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "杨家湾": {
+    "x": 2241.0,
+    "y": 2495.71,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "五里墩": {
+    "x": 1463.38,
+    "y": 2190.76,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "罗家港": {
+    "x": 2198.0,
+    "y": 1934.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "余家头": {
+    "x": 2090.0,
+    "y": 1840.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "二雅路": {
+    "x": 990.86,
+    "y": 1693.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "马鹦路": {
+    "x": 1603.0,
+    "y": 2272.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "老关村": {
+    "x": 1406.74,
+    "y": 2565.18,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "江安路": {
+    "x": 1746.62,
+    "y": 2401.24,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "莲湖路": {
+    "x": 928,
+    "y": 2659,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "得胜港": {
+    "x": 499,
+    "y": 3142,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "光谷:三园路": {
+    "x": 2295,
+    "y": 2879,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "空轨:九峰山": {
+    "x": 2823,
+    "y": 2510,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "堤角": {
+    "x": 1993.5,
+    "y": 1456.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "光霞": {
+    "x": 1767.6,
+    "y": 2672.8,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "马池": {
+    "x": 1396.76,
+    "y": 1527.38,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "黄家湖(武科大)": {
+    "x": 1601.0,
+    "y": 2878.65,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "滠口新城": {
+    "x": 2035.35,
+    "y": 1344.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "古田一路": {
+    "x": 1145.0,
+    "y": 1867.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "宏图大道": {
+    "x": 1699,
+    "y": 1441,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "巨龙大道": {
+    "x": 1531.2,
+    "y": 1186.1,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "白沙六路": {
+    "x": 1768.11,
+    "y": 2709.72,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "和平公园": {
+    "x": 2280.38,
+    "y": 1694.24,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "海口三路": {
+    "x": 1070.1,
+    "y": 1685.57,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "车城东路": {
+    "x": 1129.76,
+    "y": 2563.38,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "未来三路": {
+    "x": 3475.86,
+    "y": 2609.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "四新中路": {
+    "x": 1275.9,
+    "y": 2410.57,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "四新南路": {
+    "x": 1320.91,
+    "y": 2445.09,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "竹叶海": {
+    "x": 1061.0,
+    "y": 1774.85,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "三角湖": {
+    "x": 1147.57,
+    "y": 2419.9,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "永安堂": {
+    "x": 1178.27,
+    "y": 2076.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "仁和路": {
+    "x": 2299.5,
+    "y": 1868.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "张家湾": {
+    "x": 1769.72,
+    "y": 2539.89,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "红钢城": {
+    "x": 2359.0,
+    "y": 1648.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "青宜居": {
+    "x": 2436.9,
+    "y": 1633.57,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "工人村": {
+    "x": 2493.24,
+    "y": 1677.38,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "前进村": {
+    "x": 1549.76,
+    "y": 2392.05,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "园博园": {
+    "x": 1398.0,
+    "y": 1764.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "野芷湖": {
+    "x": 1918.5,
+    "y": 2758.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "北华街": {
+    "x": 1933.75,
+    "y": 3406.25,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "文治街": {
+    "x": 2046.5,
+    "y": 2519.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "协子河": {
+    "x": 491.72,
+    "y": 3576.11,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "三店": {
+    "x": 824.72,
+    "y": 1566.11,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新农": {
+    "x": 551.75,
+    "y": 2151.75,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "建港": {
+    "x": 1583.32,
+    "y": 2356.14,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "湖口": {
+    "x": 2616.25,
+    "y": 2568.75,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "黄家湖地铁小镇": {
+    "x": 1796.5,
+    "y": 2913.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "中医药大学": {
+    "x": 1633.25,
+    "y": 2813.62,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新城十一路": {
+    "x": 741.0,
+    "y": 1669.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "金银湖公园": {
+    "x": 1154.75,
+    "y": 1666.25,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "谭鑫培公园": {
+    "x": 1924.76,
+    "y": 3329.38,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "阳逻开发区": {
+    "x": 3257.84,
+    "y": 1256.84,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "航空总部": {
+    "x": 1387.09,
+    "y": 1050.91,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "临嶂大道": {
+    "x": 310.0,
+    "y": 2079.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "蔡甸广场": {
+    "x": 393.25,
+    "y": 2033.75,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "黄陂广场": {
+    "x": 2230.43,
+    "y": 99.1,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "腾龙大道": {
+    "x": 1583.76,
+    "y": 1066.38,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "纸坊大街": {
+    "x": 1939.0,
+    "y": 3490.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "未来一路": {
+    "x": 3354.76,
+    "y": 2629.62,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "南太子湖": {
+    "x": 1368.0,
+    "y": 2667.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "通航机场": {
+    "x": 509.89,
+    "y": 3966.28,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "花山新城": {
+    "x": 2903.0,
+    "y": 2182.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "常青城": {
+    "x": 1547.31,
+    "y": 1528.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "盘龙城": {
+    "x": 1584.5,
+    "y": 1245.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "宋家岗": {
+    "x": 1441.63,
+    "y": 1109.21,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新庙村": {
+    "x": 194.7,
+    "y": 2019.7,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "凤凰路": {
+    "x": 475.62,
+    "y": 2128.24,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "孟家铺": {
+    "x": 1104.24,
+    "y": 2123.76,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "金银湖": {
+    "x": 1264.38,
+    "y": 1652.76,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "百泰路": {
+    "x": 2102.5,
+    "y": 94.5,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "金潭路": {
+    "x": 1716,
+    "y": 1395,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "军运村": {
+    "x": 1778,
+    "y": 2972,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "夹套河": {
+    "x": 1607.76,
+    "y": 2621.62,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "大军山": {
+    "x": 892.0,
+    "y": 3297.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "马影河": {
+    "x": 540,
+    "y": 3526.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "花山河": {
+    "x": 2966.5,
+    "y": 2261.2,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "朱家河": {
+    "x": 2159.62,
+    "y": 1383.24,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "谌家矶": {
+    "x": 2207.24,
+    "y": 1364.38,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "军民村": {
+    "x": 2966.88,
+    "y": 1204.41,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武生院": {
+    "x": 3029.5,
+    "y": 1217.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 34
+  },
+  "空轨:综保区": {
+    "x": 2864,
+    "y": 2883,
+    "anchor": "start",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "径河": {
+    "x": 825.0,
+    "y": 1502.5,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "柏林": {
+    "x": 115.11,
+    "y": 1988.72,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "知音": {
+    "x": 652.38,
+    "y": 2173.24,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "集贤": {
+    "x": 768.24,
+    "y": 2214.38,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新天": {
+    "x": 845.0,
+    "y": 2201.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "红霞": {
+    "x": 1596.16,
+    "y": 2945.16,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "左岭": {
+    "x": 3552.75,
+    "y": 2606.75,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "枫林": {
+    "x": 956.0,
+    "y": 3222.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "湾湖": {
+    "x": 414.72,
+    "y": 3647.89,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "纱帽": {
+    "x": 450,
+    "y": 3887,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "阳逻": {
+    "x": 3168.5,
+    "y": 1239.0,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "施岗": {
+    "x": 3439.5,
+    "y": 1226.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "金台": {
+    "x": 3549.59,
+    "y": 1155.88,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "天河机场": {
+    "x": 1350.6,
+    "y": 799.96,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "葛店南站": {
+    "x": 3778.0,
+    "y": 2580.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "青仔村(轨道产业基地)": {
+    "x": 1991.24,
+    "y": 125.24,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "青龙山地铁小镇": {
+    "x": 1991.14,
+    "y": 3653.68,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "江城大道": {
+    "x": 1270.38,
+    "y": 2516.74,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "天阳大道": {
+    "x": 1642.0,
+    "y": 837.35,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汤云海路": {
+    "x": 1465.24,
+    "y": 1255.62,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "江夏客厅": {
+    "x": 1923.86,
+    "y": 3209.68,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "汉口北": {
+    "x": 1945.75,
+    "y": 1170.38,
+    "anchor": "end",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "黄金口": {
+    "x": 948.76,
+    "y": 2127.24,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "裕福路": {
+    "x": 1686.76,
+    "y": 714.24,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "新路村": {
+    "x": 1905.75,
+    "y": 2869.75,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "大花岭": {
+    "x": 1915.0,
+    "y": 3068.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "长岭山": {
+    "x": 3234.0,
+    "y": 2614.0,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "小军山": {
+    "x": 1030.75,
+    "y": 3124.75,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "桂子湖": {
+    "x": 675.65,
+    "y": 3419.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "周家河": {
+    "x": 357.84,
+    "y": 3741.84,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "鼓架山": {
+    "x": 2714.0,
+    "y": 2162.0,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "空轨:龙泉山": {
+    "x": 2904,
+    "y": 3036,
+    "anchor": "end",
+    "fontSize": 11,
+    "englishLineLength": 26
+  },
+  "横店": {
+    "x": 1749.41,
+    "y": 599.88,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "沌口": {
+    "x": 1286.5,
+    "y": 2765.8,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武东": {
+    "x": 2652.5,
+    "y": 2036.27,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "青龙": {
+    "x": 2298.12,
+    "y": 1212.59,
+    "anchor": "start",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "高车": {
+    "x": 2392.0,
+    "y": 1183.5,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "武湖": {
+    "x": 2507.11,
+    "y": 1225.28,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  },
+  "沙口": {
+    "x": 2764.28,
+    "y": 1206.11,
+    "anchor": "middle",
+    "fontSize": 14,
+    "englishLineLength": 26
+  }
+}

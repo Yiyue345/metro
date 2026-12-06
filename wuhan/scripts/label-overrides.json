@@ -1,0 +1,15 @@
+{
+  "武汉火车站": { "x": 2471, "y": 1811, "anchor": "end", "fontSize": 14, "englishLineLength": 34 },
+  "武汉站东广场": { "x": 2501, "y": 1843, "anchor": "start", "fontSize": 14, "englishLineLength": 26 },
+  "武汉站西广场": { "x": 2490, "y": 1886, "anchor": "start", "fontSize": 14, "englishLineLength": 26 },
+  "杨春湖": { "x": 2430, "y": 1868, "anchor": "middle", "fontSize": 14, "englishLineLength": 26 },
+  "园林路": { "x": 2226, "y": 1889, "anchor": "start", "fontSize": 14, "englishLineLength": 26 },
+  "梅苑小区": { "x": 1947, "y": 2328, "anchor": "start", "fontSize": 13, "englishLineLength": 26 },
+  "洪山广场": { "x": 2026, "y": 2245.5, "anchor": "middle", "fontSize": 14, "englishLineLength": 26 },
+  "光谷:华中大": { "x": 2417, "y": 2433, "anchor": "end", "fontSize": 11, "englishLineLength": 26 },
+  "武昌火车站": { "x": 1855, "y": 2284, "anchor": "start", "fontSize": 12, "englishLineLength": 26 },
+  "十五中": { "x": 1952, "y": 2241, "anchor": "end", "fontSize": 13, "englishLineLength": 18 },
+  "汉口火车站": { "x": 1564.5, "y": 1793.5, "anchor": "start", "fontSize": 14, "englishLineLength": 26 },
+  "唐家墩": { "x": 1605, "y": 1764, "anchor": "middle", "fontSize": 14, "englishLineLength": 26 },
+  "利济北路": { "x": 1642.72, "y": 2030.89, "anchor": "start", "fontSize": 13, "englishLineLength": 26 }
+}

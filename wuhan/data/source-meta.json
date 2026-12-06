@@ -1,0 +1,21 @@
+{
+  "edition": "2026.11",
+  "sourceDimensions": [
+    5740,
+    4100
+  ],
+  "crop": [
+    980,
+    45,
+    4860,
+    4050
+  ],
+  "width": 3880,
+  "height": 4005,
+  "reference": "01.公开版-武汉地铁线路3.0-a运营版（至2026年11月）.jpg",
+  "geometryReference": "01.公开版-武汉地铁线路3.0-a运营版（至2026年11月）纯色底.jpg",
+  "sourceSHA256": {
+    "reference": "94eb7f1454bf4955db5703fc5998bb9c2472834dab3b801495222004542927ba",
+    "geometry": "024d0bd3a51a5a4abdeb84dc143c14ffc6bfac0a9ee059f059066cc8f7df7bb3"
+  }
+}

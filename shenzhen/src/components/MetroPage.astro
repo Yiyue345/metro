@@ -1,6 +1,7 @@
 ---
 import MetroMap from './MetroMap.astro';
 import CityMenu from './CityMenu.astro';
+import ThemeToggle from './ThemeToggle.astro';
 import type { MetroCityDataset } from '../data/metro-city';
 import { validateVisitedStations } from '../data/validate-visited.mjs';
 import '../styles/tokens.css';
@@ -9,7 +10,7 @@ interface Props { dataset: MetroCityDataset }
 const { dataset } = Astro.props;
 const { city, stations, visitedStations } = dataset;
 const visitedCount = validateVisitedStations(visitedStations, new Set(stations.map(station => station.id))).length;
-const visitedPercent = (visitedCount / stations.length * 100).toFixed(1);
+const visitedPercent = (stations.length ? visitedCount / stations.length * 100 : 0).toFixed(1);
 ---
 <!doctype html>
 <html lang="zh-CN">
@@ -19,15 +20,52 @@ const visitedPercent = (visitedCount / stations.length * 100).toFixed(1);
     <meta name="theme-color" content="#ffffff" />
     <meta name="description" content={`${city.name}地铁线路地图，搜索和查看每个地铁站。`} />
     <title>{city.name} / 地铁足迹</title>
+    <script is:inline>
+      (() => {
+        try {
+          const saved = localStorage.getItem('metro-theme');
+          const theme = saved === 'light' || saved === 'dark'
+            ? saved
+            : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+          const meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#111716' : '#ffffff');
+        } catch {}
+      })();
+    </script>
   </head>
   <body>
     <header class="masthead">
       <div class="brand">
         <CityMenu currentCity={city.id} />
-        <span class="brand-city">{city.name}</span><span class="brand-slash">/</span><span class="brand-title">地铁足迹</span>
+        <h1 class="brand-heading"><span class="brand-city">{city.name}</span><span class="brand-slash">/</span><span class="brand-title">地铁足迹</span></h1>
       </div>
-      <span class="visit-summary">已去过 <span>（{visitedCount} / {stations.length}）{visitedPercent}%</span> 的地铁站</span>
+      <div class="masthead-actions">
+        <div class="visit-summary" aria-label={`已去过 ${visitedCount} / ${stations.length} 站（${visitedPercent}%）`}>
+          <span class="visit-numbers">
+            <span class="visit-count">{visitedCount} / {stations.length}</span>
+            <span class="visit-sep" aria-hidden="true">·</span>
+            <span class="visit-percent">{visitedPercent}%</span>
+          </span>
+          <span class="visit-progress" aria-hidden="true">
+            <span class="visit-progress-fill" style={`width: ${visitedPercent}%`}></span>
+          </span>
+        </div>
+        <div class="masthead-buttons">
+          <button id="map-only-enter" class="masthead-action-button" type="button" aria-label="隐藏界面，仅显示地图" aria-pressed="false" title="仅显示地图">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8 4H4v4M16 4h4v4M20 16v4h-4M8 20H4v-4" />
+            </svg>
+          </button>
+          <ThemeToggle />
+        </div>
+      </div>
     </header>
     <main><MetroMap dataset={dataset} /></main>
+    <button id="map-only-exit" class="map-only-exit" type="button" aria-label="恢复显示界面" aria-hidden="true" tabindex="-1" title="恢复界面">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 9h5V4M20 9h-5V4M15 20v-5h5M9 20v-5H4" />
+      </svg>
+    </button>
   </body>
 </html>

@@ -1,0 +1,9 @@
+{
+  "operators": [
+    { "id": "wuhan-metro", "name": "武汉地铁", "company": "武汉地铁运营有限公司", "url": "https://www.wuhanrt.com/", "logo": "/wuhan/operators/metro.png" },
+    { "id": "wuhan-line-12", "name": "武汉地铁12号线", "company": "武汉轨道交通十二号线建设运营有限公司", "url": "https://3g.wuhan.gov.cn/hdjl/rdhy/202610/t20261028_2869806.shtml", "logo": "/wuhan/operators/metro.png" },
+    { "id": "wuhan-chedu", "name": "车都有轨电车", "company": "武汉车都现代有轨电车运营有限公司", "url": "https://www.wuhanbus.com/", "logo": "/wuhan/operators/chedu.png" },
+    { "id": "wuhan-optics", "name": "光谷交通运营", "company": "武汉光谷交通运营有限公司", "url": "https://www.whggjtjs.com/", "logo": "/wuhan/operators/optics.png" }
+  ],
+  "lines": { "12": "wuhan-line-12", "chedu": "wuhan-chedu", "l1": "wuhan-optics", "l2": "wuhan-optics", "l3": "wuhan-optics", "skyrail": "wuhan-optics" }
+}

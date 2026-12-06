@@ -264,5 +264,79 @@
       "color": "#293d86",
       "sha256": "6c3913b2db3c3d6e4b48dce3583d49a1d77b429c2751166439fecbe53d6d7811"
     }
+  },
+  "wuhan": {
+    "1": {
+      "color": "#00509a",
+      "sha256": "db7c2760e9c5ad5776b3ff21a2ad909b7d8c840f86774c06950ed21657490536"
+    },
+    "2": {
+      "color": "#ca2e86",
+      "sha256": "824367bf339c9da787431d7db52d7c8c9e98df2d218436a1f88c377e287649a1"
+    },
+    "3": {
+      "color": "#b19048",
+      "sha256": "f80bd1f2fb0d22d3b2ef0f24c87edbd11b2448af8396f98a0efb9989d0da0748"
+    },
+    "4": {
+      "color": "#68ad20",
+      "sha256": "26fea08d28979d16f7e5e21e564c49898958d5d8e823c84e07a906409eeb7539"
+    },
+    "5": {
+      "color": "#943635",
+      "sha256": "de5c4fd0cc229becb3d95ef3f25ce43faeb59e4965f82f734a80b17d1cec53cf"
+    },
+    "6": {
+      "color": "#00653e",
+      "sha256": "81d71f3cb26c8b8ce1357d8b29fa32d86ee3de3f6efc9b8f0638d4dfae85aad8"
+    },
+    "7": {
+      "color": "#d84d25",
+      "sha256": "45bdc8e113e94219a3071e79ce3c6506ad7318f0eb39b1f1801b02e759895969"
+    },
+    "8": {
+      "color": "#607d90",
+      "sha256": "79c7b615556aaaab4fbd51b3119dceb0939667d11e4b4eb6d155a86a547e83cf"
+    },
+    "11": {
+      "color": "#bb8c18",
+      "sha256": "cd91a4e75297b09f12bfd62376c8067ad642dcb46adfd0a2e1daf4d70707738a"
+    },
+    "12": {
+      "color": "#0068cf",
+      "sha256": "8333feb379a29b9d6156374751cc740d28682e4a14747b2c81b44fb0edf4901b"
+    },
+    "16": {
+      "color": "#a42d48",
+      "sha256": "95c9a9287d91edcd2212e6fd37b158d8176ee8b7877560bc6b4b73ec735cafbb"
+    },
+    "19": {
+      "color": "#00836f",
+      "sha256": "d20ff2d37c21a16c5873fd167015af1d878094ed6b0ae484f3cea0b45dd09fae"
+    },
+    "21": {
+      "color": "#9e145a",
+      "sha256": "5e2ec1711210e8c8b43ff71d9aeeaa728d538b282e702e216f9e9d1e1f055dc3"
+    },
+    "chedu": {
+      "color": "#c9581a",
+      "sha256": "c44a34b82475fb087b2de4ee9c7b75dcf6f6b399301907a9184a3c9eb1b77bf9"
+    },
+    "l1": {
+      "color": "#766085",
+      "sha256": "bf5d90e889f3a195a1fa1043f07639f9c8e8c2000d8816b1f75153dd1901778d"
+    },
+    "l2": {
+      "color": "#2f886e",
+      "sha256": "c9d35d40453a7af26db8c891a1a3c6bbaf031a30545a516ba05c6c51b9088397"
+    },
+    "l3": {
+      "color": "#2477a7",
+      "sha256": "728034c58d4bd7406be7ccf7d94b3ae929c05dce660fc234b0037eb4a7634c2c"
+    },
+    "skyrail": {
+      "color": "#087f9f",
+      "sha256": "66c41ea3d3647d198b16f30a887055fea8646daab362c6e58a10529265334bfc"
+    }
   }
 }
