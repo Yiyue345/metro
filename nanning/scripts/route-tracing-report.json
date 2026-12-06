@@ -5,8 +5,38 @@
       "kind": "globally tangent-continuous cubic Bezier",
       "cubicCount": 203,
       "rawPointCount": 969,
-      "maxTracedCorridorDeviation": 1.65,
-      "p95TracedCorridorDeviation": 1.14
+      "maxTracedCorridorDeviation": 3.17,
+      "p95TracedCorridorDeviation": 1.32,
+      "bendCentering": [
+        {
+          "from": "白苍岭",
+          "to": "火车站",
+          "crossSections": 59,
+          "beforeP95Px": 2.51,
+          "afterP95Px": 0.2,
+          "beforeMaxPx": 2.63,
+          "afterMaxPx": 0.32
+        },
+        {
+          "from": "朝阳广场",
+          "to": "新民路",
+          "crossSections": 44,
+          "beforeP95Px": 2.82,
+          "afterP95Px": 0.96,
+          "beforeMaxPx": 2.97,
+          "afterMaxPx": 1.18
+        },
+        {
+          "from": "埌东客运站",
+          "to": "百花岭",
+          "crossSections": 65,
+          "beforeP95Px": 3.25,
+          "afterP95Px": 0.39,
+          "beforeMaxPx": 3.34,
+          "afterMaxPx": 0.57
+        }
+      ],
+      "maxSvgJoinAngleDeg": 0.239
     },
     "traceSource": "user supplied white-background 2026.01 operating reference",
     "stationCount": 25,
@@ -789,8 +819,29 @@
       "kind": "globally tangent-continuous cubic Bezier",
       "cubicCount": 176,
       "rawPointCount": 825,
-      "maxTracedCorridorDeviation": 1.88,
-      "p95TracedCorridorDeviation": 1.15
+      "maxTracedCorridorDeviation": 2.81,
+      "p95TracedCorridorDeviation": 1.2,
+      "bendCentering": [
+        {
+          "from": "滨湖路",
+          "to": "金湖广场",
+          "crossSections": 87,
+          "beforeP95Px": 3.31,
+          "afterP95Px": 0.77,
+          "beforeMaxPx": 3.46,
+          "afterMaxPx": 1.39
+        },
+        {
+          "from": "埌西",
+          "to": "青竹立交",
+          "crossSections": 71,
+          "beforeP95Px": 2.55,
+          "afterP95Px": 0.81,
+          "beforeMaxPx": 2.67,
+          "afterMaxPx": 0.99
+        }
+      ],
+      "maxSvgJoinAngleDeg": 0.245
     },
     "traceSource": "user supplied white-background 2026.01 operating reference",
     "stationCount": 23,

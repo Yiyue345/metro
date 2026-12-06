@@ -77,7 +77,47 @@
     "shouldPreserve": true,
     "stationSequence": ["天府站", "三岔", "福田", "天府机场1号2号航站楼", "天府机场北"],
     "sourceAppearance": "A light-purple 19 band stays on the upper/northeastern side of the dark-teal 18 band and continues diagonally southeast beyond the Tianfu capsule. Gold/light inner decorations belong to the reference's track style and are not extra route branches.",
-    "drawingRecommendation": "Keep both existing parallel 18 and 19 through-service bands on the source main bundle, anchored at the corrected Tianfu capsule. Add the downward purple tail as another non-roster path for 19. Do not replace the airport common section with the tail or connect it to a depot."
+    "drawingRecommendation": "Keep the parallel through-service colors on independently fitted contact points inside the corrected Tianfu capsule.",
+    "capsuleBridge": {
+      "coordinateSpace": "Cropped native source pixels",
+      "method": "Sample the inner decorations at the midpoint of each colored band on both visible sides. Fit each side independently, then interpolate the gray occlusion with the two slopes and sample each line at the capsule center x. Keep the physical interchange symbol at the measured outline center.",
+      "limbs": {
+        "18": {
+          "west": [
+            [2376, 3107.7],
+            [2380, 3109.5],
+            [2384, 3111.4],
+            [2388, 3113],
+            [2392, 3114.7],
+            [2396, 3116.3]
+          ],
+          "east": [
+            [2416, 3124],
+            [2420, 3126],
+            [2424, 3127.5],
+            [2428, 3129],
+            [2432, 3131]
+          ]
+        },
+        "19": {
+          "west": [
+            [2376, 3099.5],
+            [2380, 3101.4],
+            [2384, 3103],
+            [2388, 3105],
+            [2392, 3106.5],
+            [2396, 3108]
+          ],
+          "east": [
+            [2416, 3116.5],
+            [2420, 3118],
+            [2424, 3120],
+            [2428, 3122],
+            [2432, 3124.4]
+          ]
+        }
+      }
+    }
   },
   "line18DepotBranch": {
     "passengerRoute": false,

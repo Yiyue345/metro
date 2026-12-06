@@ -4,6 +4,7 @@ The reference JPG is sampled at half size. A* costs favor the actual line-color
 pixels and penalize distance away from them; this preserves bends between
 stations and crosses small occlusions at station rings/interchanges. Ground
 and underground track decorations are reduced to one colored center stroke.
+Reviewed native-pixel corridors replace local A* spans before the cubic fit.
 """
 from pathlib import Path
 import sys,json,math,heapq,time,hashlib
@@ -13,7 +14,8 @@ import cv2
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 sys.path.insert(0,str(ROOT.parent/'hangzhou/scripts'))
-from route_curves import make_curve
+from route_curves import make_curve, resample
+from route_corridors import reviewed_centering_weight, splice_corridors, tianfu_bridge
 
 SCALE=2
 source=Image.open(ROOT/'public/maps/chengdu-reference.jpg').convert('RGB')
@@ -30,8 +32,17 @@ symbols=json.loads((ROOT/'data/station-symbols.json').read_text(encoding='utf-8'
 text=(ROOT/'data/stations.ts').read_text(encoding='utf-8')
 stations=json.loads(text.split('export const stations: Station[] = ')[1].rstrip(';\n'))
 byname={s['id']:s for s in stations}
+route_review=json.loads((ROOT/'scripts/route-corridor-review.json').read_text(encoding='utf-8'))
+assert route_review['geometrySHA256']==source_meta['sourceSHA256']['geometry'], 'Review route corridors against the current reference'
+tianfu=json.loads((ROOT/'scripts/tianfu-geometry-review.json').read_text(encoding='utf-8'))
+tianfu_name='天府站'
+tianfu_center_x=tianfu['tianfuStation']['centerCropped'][0]
+tianfu_bridges={line_id:tianfu_bridge(limbs,tianfu_center_x)
+                for line_id,limbs in tianfu['airportCommonSection']['capsuleBridge']['limbs'].items()}
 
 def position(name,line_id):
+    if name==tianfu_name and line_id in tianfu_bridges:
+        return tianfu_bridges[line_id]['anchor']
     parts=[p for p in symbols[name]['parts'] if line_id in p['lines']]
     if not parts:
         s=byname[name];return (s['x'],s['y'])
@@ -123,7 +134,19 @@ for sequence_index,line in enumerate(sequences):
         polylines[f'{line_id}-{sequence_index}']=polyline
         continue
     ordered=[position(name,line_id) for name in names]
-    fingerprint=hashlib.sha256(json.dumps([source_meta['sourceSHA256']['geometry'],color,ordered,inactive,'closed-tangent-tram-mask-v3',line_id=='r2' and 'tram-sharp-corners']).encode()).hexdigest()
+    corridors=[review for review in route_review['corridors'].get(line_id,[])
+               if not inactive and all(name in names for name in review['stations'])]
+    if line_id in tianfu_bridges and tianfu_name in names and not inactive:
+        index=names.index(tianfu_name)
+        west_to_east=names[index+1]=='三岔'
+        guide=tianfu_bridges[line_id]['points']
+        corridors.append({'stations':[names[index-1],names[index+1]],
+                          'points':guide if west_to_east else guide[::-1]})
+    cache_inputs=[source_meta['sourceSHA256']['geometry'],color,ordered,inactive,
+                  'closed-tangent-tram-mask-v3',line_id=='r2' and 'tram-sharp-corners']
+    if corridors:
+        cache_inputs.extend(['native-center-corridors-v1',corridors])
+    fingerprint=hashlib.sha256(json.dumps(cache_inputs).encode()).hexdigest()
     cache_path=cache_directory/f'{sequence_index}-{fingerprint}.json'
     if cache_path.exists():
         cached=json.loads(cache_path.read_text(encoding='utf-8'))
@@ -144,14 +167,19 @@ for sequence_index,line in enumerate(sequences):
     mask=((delta<40)&(saturation<25) if inactive else (delta<(115 if line_id=='r2' else 65))&(saturation>(25 if line_id=='r2' else 20))).astype(np.uint8)
     outside=cv2.distanceTransform(1-mask,cv2.DIST_L2,5)
     inside=cv2.distanceTransform(mask,cv2.DIST_L2,5)
-    points=[];segments=[]
+    points=[];segments=[];station_indices=[0]
     for index,(a,b) in enumerate(zip(ordered,ordered[1:])):
         path,info=trace(a,b,outside,inside)
         points+=path if not points else path[1:]
+        station_indices.append(len(points)-1)
         info.update({'from':names[index],'to':names[index+1]})
         info['suspicious']=info['offBandFraction']>.15 or info['maxColorDistance']>22 or info['length']>info['directLength']*2.2
         segments.append(info)
-    curve,drawpoints,curve_stats=make_curve(points,full_image,color,ordered,**({'smoothing':2,'knot_spacing':6} if line_id=='r2' else {}))
+    fit_options={'smoothing':2,'knot_spacing':6} if line_id=='r2' else {}
+    if corridors:
+        points=splice_corridors(points,names,station_indices,corridors)
+        fit_options['centering_weight']=reviewed_centering_weight(ordered,[review['points'] for review in corridors],resample)
+    curve,drawpoints,curve_stats=make_curve(points,full_image,color,ordered,**fit_options)
     route=next((r for r in routes if r['id']==line_id),None)
     if not route:route={'id':line_id,'color':colors[line_id],'width':3.5 if line_id=='r2' else 8,'paths':[]};routes.append(route)
     route.setdefault('inactivePaths' if inactive else 'paths',[]).append(curve)
@@ -163,17 +191,18 @@ for sequence_index,line in enumerate(sequences):
         assert error<4.5 or '--review' in sys.argv,(line_id,name,error)
         coverage.append({'name':name,'x':point[0],'y':point[1],'curveDistance':round(error,4)})
     reviewed={'id':line_id,'curveStats':curve_stats,'traceSource':'user supplied white-background 2026.11 operating reference','stationCount':len(names),'segmentCount':len(segments),'stationCoverage':coverage,'suspiciousSegments':[s for s in segments if s['suspicious']],'segments':segments}
+    if corridors:
+        reviewed['reviewedCorridors']=[{k:v for k,v in review.items() if k!='points'} for review in corridors]
     (inactive_reports if inactive else report).append(reviewed)
     cache_path.write_text(json.dumps({'curve':curve,'points':drawpoints,'report':reviewed},ensure_ascii=False),encoding='utf-8')
     print(f'Line {line_id}: {len(names)} stops, {sum(s["suspicious"] for s in segments)} review segments; elapsed {time.time()-starttime:.1f}s',flush=True)
 
-tianfu=json.loads((ROOT/'scripts/tianfu-geometry-review.json').read_text(encoding='utf-8'))
 branch_points=[tianfu['tianfuStation']['centerCropped'],*tianfu['line19TerminalTail']['visibleTailCenterlineCropped']]
 branch,branch_polyline,branch_stats=make_curve(branch_points,full_image,colors['19'],[branch_points[0],branch_points[-1]],smoothing=2,knot_spacing=6)
 line19=next(route for route in routes if route['id']=='19')
 line19['branchPaths']=[branch]
 line19['terminalMarkers']=[{'x':branch_points[-1][0],'y':branch_points[-1][1],'radius':5.5}]
-(ROOT/'scripts/tianfu-route-review.json').write_text(json.dumps({'branchPoints':branch_points,'branchPolyline':branch_polyline,'curveStats':branch_stats,'passengerStationAdded':False},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+(ROOT/'scripts/tianfu-route-review.json').write_text(json.dumps({'throughService':tianfu_bridges,'branchPoints':branch_points,'branchPolyline':branch_polyline,'curveStats':branch_stats,'passengerStationAdded':False},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (ROOT/'data/route-paths.json').write_text(json.dumps(routes,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (ROOT/'scripts/route-tracing-report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (ROOT/'scripts/route-polylines.json').write_text(json.dumps(polylines,ensure_ascii=False)+'\n',encoding='utf-8')

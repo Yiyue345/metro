@@ -96,6 +96,71 @@ def trace(start,end,distance,inside):
     info={'length':round(length,1),'directLength':round(math.dist(start,end),1),'maxColorDistance':round(max(departures),1),'offBandFraction':round(sum(d>6 for d in departures)/len(departures),3),'expanded':expanded}
     return points,info
 
+def refine_huanglong_bend(controls, rgb):
+    # Audit #1 uses cropped-image pixels from the 2026.05 pure reference.
+    # The two column windows retain enough yellow to measure each visible limb.
+    left = np.arange(2546, 2556)
+    right = np.arange(2570, 2589)
+    rows = np.arange(1633, 1668)
+    columns = np.r_[left, right]
+    pixels = full_image[rows[:, None], columns]
+    delta = np.linalg.norm(pixels - rgb, axis=2)
+    weights = np.maximum(0, 1 - delta / 40)**2
+    confidence = weights.sum(axis=0)
+    assert np.all(confidence > 1.5), 'Review the visible Line 3 bands at audit #1'
+    left_y, right_y = np.split(rows @ weights / confidence, [len(left)])
+
+    # Estimate the position and slope of each limb from five visible columns.
+    # A Hermite bridge carries both slopes through the text-covered interval.
+    start, end = left[-1], right[0]
+    start_slope, start_y = np.polyfit(left[-5:] - start, left_y[-5:], 1)
+    end_slope, end_y = np.polyfit(right[:5] - end, right_y[:5], 1)
+    span = end - start
+    t = np.linspace(0, 1, span + 1)
+    bridge = (
+        (1 - t)**2 * ((1 + 2*t)*start_y + t*span*start_slope)
+        + t**2 * ((3 - 2*t)*end_y + (t - 1)*span*end_slope)
+    )
+    guide_x = np.arange(left[0], right[-1] + 1)
+    guide_y = np.r_[left_y[:-1], bridge, right_y[1:]]
+
+    affected = [
+        i for i, (a, _, _, b) in enumerate(controls)
+        if min(a[0], b[0]) < guide_x[-1] and max(a[0], b[0]) > guide_x[0]
+        and rows[0] <= min(a[1], b[1]) <= max(a[1], b[1]) <= rows[-1]
+    ]
+    assert len(affected) > 1, 'Missing Line 3 curve span at audit #1'
+    assert affected == list(range(affected[0], affected[-1] + 1)), 'Disjoint Line 3 curve span at audit #1'
+    first, stop = affected[0], affected[-1] + 1
+    local = np.array(controls[first:stop])
+    reverse = local[0, 0, 0] > local[-1, -1, 0]
+    if reverse:
+        local = local[::-1, ::-1]
+    assert local[0, 0, 0] <= guide_x[0] < guide_x[-1] <= local[-1, -1, 0]
+
+    # Each interior joint gets one vertical shift and one handle adjustment.
+    # Adjacent handles move by opposite amounts relative to their joint, so
+    # their derivatives stay equal. The outer endpoints and handles are fixed.
+    influence = np.zeros((len(local), 4, 2*(len(local) - 1)))
+    for joint in range(len(local) - 1):
+        shift = 2*joint
+        influence[joint, 2:, shift] = influence[joint + 1, :2, shift] = 1
+        influence[joint, 2, shift + 1] = -1
+        influence[joint + 1, 1, shift + 1] = 1
+    t = np.linspace(0, 1, 33)
+    basis = np.column_stack([(1 - t)**3, 3*t*(1 - t)**2, 3*t**2*(1 - t), t**3])
+    sample_x, sample_y = np.moveaxis(basis @ local, -1, 0)
+    in_guide = (sample_x >= guide_x[0]) & (sample_x <= guide_x[-1])
+    design = (basis @ influence)[in_guide]
+    residual = np.interp(sample_x[in_guide], guide_x, guide_y) - sample_y[in_guide]
+    adjustment, _, rank, _ = np.linalg.lstsq(design, residual, rcond=None)
+    assert rank == design.shape[1], 'Insufficient samples for Line 3 at audit #1'
+    assert np.max(np.abs(design @ adjustment - residual)) < 1, 'Review the Line 3 centerline fit at audit #1'
+    local[:, :, 1] += influence @ adjustment
+    if reverse:
+        local = local[::-1, ::-1]
+    return [*controls[:first], *local, *controls[stop:]]
+
 routes=[];report=[];polylines={};starttime=time.time()
 sequences=[{**line,'stations':path} for line in roster['lines'] for path in line.get('paths',[line['stations']])]
 for sequence_index,line in enumerate(sequences):
@@ -116,7 +181,10 @@ for sequence_index,line in enumerate(sequences):
         info.update({'from':names[index],'to':names[index+1]})
         info['suspicious']=info['offBandFraction']>.15 or info['maxColorDistance']>22 or info['length']>info['directLength']*2.2
         segments.append(info)
-    curve,drawpoints,curve_stats=make_curve(points,full_image,color,ordered)
+    refine_controls = None
+    if line_id == '3' and any({a, b} == {'黄龙体育中心', '黄龙洞'} for a, b in zip(names, names[1:])):
+        refine_controls = lambda controls: refine_huanglong_bend(controls, rgb)
+    curve,drawpoints,curve_stats=make_curve(points,full_image,color,ordered,refine_controls=refine_controls)
     route=next((r for r in routes if r['id']==line_id),None)
     if route:route['paths'].append(curve)
     else:routes.append({'id':line_id,'color':color,'width':8,'paths':[curve]})

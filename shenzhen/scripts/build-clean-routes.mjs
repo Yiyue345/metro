@@ -1,5 +1,13 @@
-import { readFileSync, writeFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { parseArgs } from 'node:util';
 import { closestPoint, simplify, roundedSegments, svgPath } from './route-geometry.mjs';
+
+const { values: options } = parseArgs({
+  options: { check: { type: 'boolean' }, 'review-dir': { type: 'string' } },
+});
 
 // The traced samples remain the immutable input; do not repeatedly simplify outputs.
 const samples = JSON.parse(readFileSync(new URL('./route-polylines.json', import.meta.url), 'utf8'));
@@ -17,7 +25,42 @@ for (const section of sections) {
   }).sort((a, b) => a.index + a.t - b.index - b.t);
   corridors[section.lineId] = [...points.slice(0, ends[0].index + 1), ends[0].point, ends[1].point, ...points.slice(ends[1].index + 1)];
 }
-for (const route of routes) route.paths = [svgPath(roundedSegments(corridors[route.id], 10))];
-writeFileSync(routesUrl, `${JSON.stringify(routes, null, 2)}\n`);
-writeFileSync(new URL('../src/data/route-corridors.json', import.meta.url), `${JSON.stringify(corridors)}\n`);
-console.log(`Cleaned ${routes.length} routes: exact straight spans with tangent-continuous rounded joins.`);
+const segments = Object.fromEntries(routes.map(({ id }) => [id, roundedSegments(corridors[id], 10)]));
+const reviewedStations = [['10', '岗厦北'], ['13', '深大'], ['2', '后海']];
+const inputs = Object.fromEntries(reviewedStations.map(([id, name]) => {
+  const { x, y } = coverage.find(route => route.id === id).stationCoverage.find(station => station.name === name);
+  const { color } = routes.find(route => route.id === id);
+  return [id, { id, anchor: [x, y], color, segments: segments[id], samples: samples[id] }];
+}));
+// Fit on the rounded curves so simplification and corner trimming cannot
+// discard the independently measured centerline on either side of a capsule.
+const args = ['-B', '-X', 'utf8', fileURLToPath(new URL('./center-route-bands.py', import.meta.url))];
+if (options['review-dir']) args.push('--review-dir', options['review-dir']);
+const fit = spawnSync(process.env.SHENZHEN_ROUTE_PYTHON ?? 'python', args, {
+  input: JSON.stringify(inputs),
+  encoding: 'utf8',
+});
+if (fit.error) throw fit.error;
+if (fit.status !== 0) throw new Error(fit.stderr.trim() || `Centerline fitting exited with ${fit.status ?? fit.signal}`);
+const refined = JSON.parse(fit.stdout);
+for (const [id, name] of reviewedStations) {
+  segments[id] = refined[id].segments;
+  for (const { rows, p90 } of refined[id].stats) {
+    console.log(`L${id}/${name} at y=${rows.join('–')}: held-out centerline p90 ${p90.join(' → ')} px`);
+  }
+}
+
+for (const route of routes) route.paths = [svgPath(segments[route.id])];
+const outputs = [
+  [routesUrl, `${JSON.stringify(routes, null, 2)}\n`],
+  [new URL('../src/data/route-corridors.json', import.meta.url), `${JSON.stringify(corridors)}\n`],
+];
+for (const [file, content] of outputs) {
+  const unchanged = existsSync(file) && readFileSync(file, 'utf8').replace(/\r\n/g, '\n') === content;
+  if (options.check) {
+    assert(unchanged, `Stale route data: ${fileURLToPath(file)}`);
+  } else if (!unchanged) {
+    writeFileSync(file, content);
+  }
+}
+console.log(`${options.check ? 'Verified' : 'Cleaned'} ${routes.length} routes with local reference centerlines.`);

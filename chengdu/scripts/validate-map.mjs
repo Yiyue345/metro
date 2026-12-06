@@ -299,6 +299,76 @@ if (!rosterOnly) {
     }
   });
 
+  check('Reviewed terminal circles, tram centerlines and Tianfu through-service', () => {
+    const review = json('route-corridor-review.json');
+    const symbols = read('station-symbols.json'), labels = read('station-labels.json');
+    const stations = JSON.parse(bytes('../data/stations.ts').toString('utf8')
+      .split('export const stations: Station[] = ')[1].replace(/;\s*$/, ''));
+    const routes = read('route-paths.json'), polylines = json('route-polylines.json');
+    const traces = json('route-tracing-report.json');
+    const sequences = roster.lines.flatMap(line => line.paths.map(stops => ({ id: line.id, stops })));
+    assert.equal(review.geometrySHA256, read('source-meta.json').sourceSHA256.geometry);
+    const distance = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+    const minDistance = (points, p) => Math.min(...points.map(q => distance(q, p)));
+    const labelOffsets = json('label-symbol-layout-review.json').offsets;
+    for (const [name, terminal] of Object.entries(review.terminals)) {
+      const station = stations.find(s => s.id === name), [part] = symbols[name].parts;
+      const line = routes.find(route => route.id === terminal.line);
+      assert.deepEqual([station.x, station.y], terminal.center, `${name}: stale station center`);
+      assert.deepEqual([part.x, part.y], terminal.center, `${name}: stale symbol center`);
+      assert.deepEqual(curveValues(line.paths[0]).slice(-2), terminal.center, `${name}: stale SVG endpoint`);
+      const [dx, dy] = labelOffsets[name];
+      assert.deepEqual([labels[name].x, labels[name].y], [terminal.labelBox[0] + dx, terminal.labelBox[1] + 13 + dy]);
+    }
+    for (const [id, corridors] of Object.entries(review.corridors)) {
+      for (const corridor of corridors) {
+        const index = sequences.findIndex(s => s.id === id && corridor.stations.every(n => s.stops.includes(n)));
+        const name = corridor.hotspot ? `#${corridor.hotspot}` : corridor.stations.join('–');
+        assert(index >= 0 && traces[index].reviewedCorridors?.some(c => c.stations.join() === corridor.stations.join()), name);
+        const points = polylines[`${id}-${index}`];
+        const maxOffset = Math.max(...corridor.points.map(p => minDistance(points, p)));
+        assert(maxOffset <= (id === 'r2' ? 2.5 : 3), `${name}: ${maxOffset.toFixed(2)} px from reviewed centerline`);
+      }
+    }
+    const capsule = symbols['天府站'].parts[0];
+    const source = json('tianfu-geometry-review.json');
+    const { limbs } = source.airportCommonSection.capsuleBridge;
+    const { throughService } = json('tianfu-route-review.json');
+    assert.deepEqual([capsule.x, capsule.y], source.tianfuStation.centerCropped);
+    assert(throughService, 'Missing regenerated Tianfu through-service review');
+    const angle = capsule.angle * Math.PI / 180;
+    const localLines = {};
+    for (const id of ['18', '19']) {
+      const index = sequences.findIndex(s => s.id === id);
+      const points = polylines[`${id}-${index}`];
+      const fitted = throughService[id];
+      const coverage = traces[index].stationCoverage.find(s => s.name === '天府站');
+      assert.deepEqual([coverage.x, coverage.y], fitted.anchor);
+      const [dx, dy] = [coverage.x - capsule.x, coverage.y - capsule.y];
+      const u = dx * Math.cos(angle) + dy * Math.sin(angle);
+      const v = -dx * Math.sin(angle) + dy * Math.cos(angle);
+      const radius = capsule.height / 2;
+      assert(Math.hypot(Math.max(0, Math.abs(u) - (capsule.width / 2 - radius)), v) <= radius);
+      for (const p of [...limbs[id].west, ...limbs[id].east, ...fitted.points]) {
+        assert(minDistance(points, p) <= 2, `Tianfu line ${id}: left the band at ${p.join(', ')}`);
+      }
+      localLines[id] = x => {
+        const i = points.findIndex(([px, y], j) => j > 0 && Math.abs(y - capsule.y) < 40 &&
+          (points[j - 1][0] - x) * (px - x) <= 0 && points[j - 1][0] !== px);
+        assert(i > 0, `Missing Tianfu transect for line ${id} at x=${x}`);
+        const [ax, ay] = points[i - 1], [bx, by] = points[i];
+        return ay + (by - ay) * (x - ax) / (bx - ax);
+      };
+      const slope = (localLines[id](capsule.x + 4) - localLines[id](capsule.x - 4)) / 8;
+      assert(Math.abs(slope - fitted.dyDx) <= .15, `Tianfu line ${id}: incorrect through tangent`);
+    }
+    for (const x of [capsule.x - 8, capsule.x, capsule.x + 8]) {
+      const spacing = localLines['18'](x) - localLines['19'](x);
+      // The reviewed perpendicular gap is about 7.4 px (8.2 px in vertical transects).
+      assert(spacing >= 6.5 && spacing <= 9.5, `Tianfu tracks converge or diverge at x=${x}`);
+    }
+  });
+
   check('No stale suspended-route trace', () => {
     const traces = existsSync(file('inactive-route-tracing-report.json')) ? json('inactive-route-tracing-report.json') : [];
     const polylines = existsSync(file('inactive-route-polylines.json')) ? json('inactive-route-polylines.json') : {};

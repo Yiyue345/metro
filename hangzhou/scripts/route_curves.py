@@ -17,7 +17,7 @@ def gaussian(points,sigma):
     padded=np.pad(points,((half,half),(0,0)),mode='reflect')
     return np.column_stack([np.convolve(padded[:,axis],weights,mode='valid') for axis in [0,1]])
 
-def make_curve(rawpoints,fullimage,color,stationanchors,*,smoothing=4,knot_spacing=10,centering_weight=None):
+def make_curve(rawpoints,fullimage,color,stationanchors,*,smoothing=4,knot_spacing=10,centering_weight=None,refine_controls=None):
     raw=resample(rawpoints,2)
     center=raw.copy()
     target=np.array([int(color[i:i+2],16) for i in [1,3,5]])
@@ -63,12 +63,16 @@ def make_curve(rawpoints,fullimage,color,stationanchors,*,smoothing=4,knot_spaci
     tangents[0]=knots[1]-knots[0];tangents[-1]=knots[-1]-knots[-2]
     if np.linalg.norm(knots[0]-knots[-1])<1e-5:
         tangents[0]=tangents[-1]=(knots[1]-knots[-2])/2
-    controls=[];drawpoints=[]
+    controls=[]
     for i in range(len(knots)-1):
         p0,p3=knots[i],knots[i+1]
         p1=p0+tangents[i]/3;p2=p3-tangents[i+1]/3
         controls.append((p0,p1,p2,p3))
-        ts=np.linspace(0,1,9)[:,None]
+    if refine_controls is not None:
+        controls=refine_controls(controls)
+    drawpoints=[]
+    ts=np.linspace(0,1,9)[:,None]
+    for p0,p1,p2,p3 in controls:
         values=(1-ts)**3*p0+3*(1-ts)**2*ts*p1+3*(1-ts)*ts**2*p2+ts**3*p3
         drawpoints.extend(values[:-1].tolist())
     drawpoints.append(knots[-1].tolist())

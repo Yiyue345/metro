@@ -69,6 +69,11 @@ for name,review in transfer_audit.items():overrides[name]={**overrides.get(name,
 s3_review=json.loads((SCRIPTS/'s3-geometry-review.json').read_text(encoding='utf-8'))
 for review in s3_review['stations']:
  overrides[review['id']]={**overrides.get(review['id'],{}),'anchor':review['anchor'],'labelBox':review['labelBox']}
+route_review=json.loads((SCRIPTS/'route-corridor-review.json').read_text(encoding='utf-8'))
+meta=json.loads((DATA/'source-meta.json').read_text(encoding='utf-8'))
+assert route_review['geometrySHA256']==meta['sourceSHA256']['geometry'], 'Review terminal anchors against the current reference'
+for name,review in route_review['terminals'].items():
+ overrides[name]={**overrides.get(name,{}),'anchor':review['center'],'labelBox':review['labelBox']}
 draft=[];missing=[]
 for station in [*roster['stations'],*roster.get('plannedStations',[])]:
  name=station['id'];lineids=station.get('lines') or [line for line,paths in roster['linePaths'].items() if any(name in p for p in paths)]
@@ -99,7 +104,9 @@ write(SCRIPTS/'geometry-match-report.json',{'matched':len(draft),'missing':missi
 pure=Image.fromarray(image);draw=ImageDraw.Draw(pure);font=ImageFont.truetype('C:/Windows/Fonts/msyh.ttc',16)
 for s in draft:
  x,y=s['x'],s['y'];draw.ellipse((x-10,y-10,x+10,y+10),outline='#ff00ff',width=2);draw.text((x+12,y+12),s['name'],fill='#8d008d',font=font)
-pure.resize((2400,2015)).save(ROOT.parent/'output/playwright/chengdu-station-overlay.jpg',quality=96)
+review_dir=SCRIPTS/'review'
+review_dir.mkdir(exist_ok=True)
+pure.resize((2400,2015)).save(review_dir/'chengdu-station-overlay.jpg',quality=96)
 if (missing or len(duplicates)!=len(draft)) and '--review' not in sys.argv:sys.exit(1)
 symbols={s['id']:{'parts':[{'x':s['x'],'y':s['y'],'width':20 if len(s['lines'])>1 else 11,'height':11,'angle':0,'transfer':len(s['lines'])>1 and set(s['lines'])!=set(['18','19']),'lines':s['lines'],**({'planned':True} if s.get('status') else {})}]} for s in draft}
 # Measure the black outer ring rather than the nearest nested white hole.
@@ -138,7 +145,6 @@ for name,value in [('station-symbols.json',symbols),('station-labels.json',label
 for name,value in [('visited-stations.json',[]),('station-notes.json',{}),('basemap.json',{'base':'https://tiles.versatiles.org','tileset':'https://tiles.versatiles.org/tiles/osm/tiles.json','theme':'muted','attribution':'<a href="https://versatiles.org/">© VersaTiles</a>','maxZoom':14})]:
  if not(DATA/name).exists():write(DATA/name,value)
 canvas=s3_review['recommendedCanvas']
-meta=json.loads((DATA/'source-meta.json').read_text(encoding='utf-8'))
 meta.update({'cropWidth':4800,'cropHeight':4030,'width':canvas['width'],'height':canvas['height'],'extendedGeometry':'S3 reference inset scaled uniformly and translated into the main source space; see scripts/s3-geometry-review.json.'})
 write(DATA/'source-meta.json',meta)
 header="export interface Station { id: string; name: string; x: number; y: number; lines: string[]; aliases?: string[]; status?: 'planned' | 'suspended' }\nimport planned from './planned-stations.json';\nexport const plannedStations: Station[] = planned as Station[];\nexport interface MetroLine { id: string; name: string; color: string }\n"

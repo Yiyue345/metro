@@ -1,4 +1,5 @@
 """Generate the Wuhan map from the reviewed station anchors and local reference."""
+import argparse
 from collections import defaultdict
 import csv
 import heapq
@@ -19,6 +20,7 @@ import numpy as np
 from PIL import Image
 from route_curves import make_curve
 from station_routes import centering_weight, repair_stations
+from tram_refinements import fit_refinements, refine_curve
 import json
 
 inverse = import_module("fetch-roster-coordinates").inverse
@@ -198,7 +200,7 @@ def trace(a, b, outside, inside):
     return [a, *raw[1:-1], b], round(off_band, 3), round(length, 1)
 
 
-def build_routes(paths, symbols, image, route_anchors):
+def build_routes(paths, symbols, image, route_anchors, *, save_preview=True):
     half = cv2.resize(image, None, fx=.5, fy=.5, interpolation=cv2.INTER_AREA)
     saturation = half.max(2) - half.min(2)
     mask_options = {
@@ -213,6 +215,7 @@ def build_routes(paths, symbols, image, route_anchors):
     from PIL import ImageDraw
     draw = ImageDraw.Draw(route_image)
     manuals = read(SCRIPTS / "route-waypoints.json")
+    tram_refinements = fit_refinements(read(SCRIPTS / "route-refinements.json"))
     shared_tram_intervals = {}
     for line, sequences in paths.items():
         colors = mask_options.get(line, [COLORS[line]])
@@ -273,6 +276,8 @@ def build_routes(paths, symbols, image, route_anchors):
                                                      smoothing=3.2 if auxiliary else 4,
                                                      knot_spacing=6 if auxiliary else 9,
                                                      centering_weight=center_weights)
+            if line in {"l1", "l3"}:
+                curve, curve_points, stats = refine_curve(curve, polyline, image.shape[:2], stats, tram_refinements)
             draw.line([tuple(p) for p in curve_points], fill=COLORS[line], width=round(width))
             coverage = [round(float(np.linalg.norm(np.asarray(curve_points) - station, axis=1).min()), 2)
                         for station in stations]
@@ -293,12 +298,17 @@ def build_routes(paths, symbols, image, route_anchors):
             draw.line([tuple(p) for p in points], fill=COLORS[line], width=round(width))
         routes.append(route)
         print(line, max(path["maxStationDistance"] for path in report[line]), flush=True)
-    route_image.save(WORK / "traced-routes.png")
+    if save_preview:
+        route_image.save(WORK / "traced-routes.png")
     write(SCRIPTS / "route-review.json", report)
     return routes
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--routes-only", action="store_true",
+                        help="Rebuild route paths and the route review from the current reference and anchors")
+    args = parser.parse_args()
     records, paths, coordinates = load_stations()
     source = read(DATA / "source-meta.json")
     geometry = read(SCRIPTS / "anchor-overrides.json")
@@ -321,7 +331,10 @@ export const plannedStations: Station[] = planned;
     ts += "export const stations: Station[] = " + json.dumps(stations, ensure_ascii=False, indent=2) + ";\n"
     image = np.asarray(Image.open(WORK / "reference.png").convert("RGB")).astype(np.float32)
     assert image.shape[:2] == (source["height"], source["width"])
-    routes = build_routes(paths, symbols, image, route_anchors)
+    routes = build_routes(paths, symbols, image, route_anchors, save_preview=not args.routes_only)
+    if args.routes_only:
+        write(DATA / "route-paths.json", routes)
+        return
 
     (DATA / "stations.ts").write_text(ts, encoding="utf-8")
     write(DATA / "station-symbols.json", symbols)

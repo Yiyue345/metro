@@ -5,14 +5,22 @@ pixels and penalize distance away from them; this preserves bends between
 stations and crosses small occlusions at station rings/interchanges. Ground
 and underground track decorations are reduced to one colored center stroke.
 """
+from argparse import ArgumentParser
 from pathlib import Path
 import sys,json,math,heapq,time
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT.parent/'shenzhen/.ocr-deps'))
 import cv2
 import numpy as np
-from PIL import Image,ImageDraw,ImageFont
+from PIL import Image
+from bend_centering import BENDS
 from route_curves import make_curve
+
+parser=ArgumentParser(description=__doc__)
+parser.add_argument('--bend-audit-dir',type=Path,help='write the five source/before/after overlays here')
+audit_dir=parser.parse_args().bend_audit_dir
+if audit_dir is not None:
+    audit_dir.mkdir(parents=True,exist_ok=True)
 
 SCALE=2
 source=Image.open(ROOT/'public/maps/nanning-reference.jpg').convert('RGB')
@@ -114,7 +122,9 @@ for line in roster['lines']:
         info.update({'from':names[index],'to':names[index+1]})
         info['suspicious']=info['offBandFraction']>.15 or info['maxColorDistance']>22 or info['length']>info['directLength']*2.2
         segments.append(info)
-    curve,drawpoints,curve_stats=make_curve(points,full_image,color,ordered)
+    curve,drawpoints,curve_stats=make_curve(
+        points,full_image,color,ordered,line_id=line_id,bends=BENDS.get(line_id,()),audit_dir=audit_dir
+    )
     routes.append({'id':line_id,'color':color,'width':8,'paths':[curve]})
     polylines[line_id]=drawpoints
     coverage=[]

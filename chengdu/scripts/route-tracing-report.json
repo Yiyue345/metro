@@ -3219,10 +3219,10 @@
     "id": "6",
     "curveStats": {
       "kind": "globally tangent-continuous cubic Bezier",
-      "cubicCount": 421,
-      "rawPointCount": 1875,
-      "maxTracedCorridorDeviation": 2.2,
-      "p95TracedCorridorDeviation": 1.28
+      "cubicCount": 423,
+      "rawPointCount": 1852,
+      "maxTracedCorridorDeviation": 2.24,
+      "p95TracedCorridorDeviation": 1.27
     },
     "traceSource": "user supplied white-background 2026.11 operating reference",
     "stationCount": 56,
@@ -3238,330 +3238,330 @@
         "name": "和平街",
         "x": 828.24,
         "y": 288.38,
-        "curveDistance": 0.5416
+        "curveDistance": 0.6244
       },
       {
         "name": "郫筒",
         "x": 870.76,
         "y": 317.62,
-        "curveDistance": 0.1999
+        "curveDistance": 0.3062
       },
       {
         "name": "蜀新大道",
         "x": 925.0,
         "y": 351.0,
-        "curveDistance": 0.8182
+        "curveDistance": 0.871
       },
       {
         "name": "檬梓",
         "x": 987.0,
         "y": 393.0,
-        "curveDistance": 0.7851
+        "curveDistance": 0.8059
       },
       {
         "name": "尚锦路",
         "x": 1041.68,
         "y": 444.86,
-        "curveDistance": 0.8565
+        "curveDistance": 0.6327
       },
       {
         "name": "红高路",
         "x": 1124.68,
         "y": 500.86,
-        "curveDistance": 0.2973
+        "curveDistance": 0.5143
       },
       {
         "name": "天宇路",
         "x": 1230.24,
         "y": 608.62,
-        "curveDistance": 0.9026
+        "curveDistance": 0.6506
       },
       {
         "name": "犀浦",
         "x": 1323.5,
         "y": 583.0,
-        "curveDistance": 0.632
+        "curveDistance": 0.766
       },
       {
         "name": "兴业北街",
         "x": 1401.75,
         "y": 578.25,
-        "curveDistance": 0.4087
+        "curveDistance": 0.1515
       },
       {
         "name": "梓潼宫",
         "x": 1463.0,
         "y": 654.0,
-        "curveDistance": 0.419
+        "curveDistance": 0.383
       },
       {
         "name": "侯家桥",
         "x": 1534.09,
         "y": 733.09,
-        "curveDistance": 0.4466
+        "curveDistance": 0.4931
       },
       {
         "name": "兴盛",
         "x": 1628.64,
         "y": 768.36,
-        "curveDistance": 0.2715
+        "curveDistance": 0.3203
       },
       {
         "name": "青杠",
         "x": 1656.14,
         "y": 805.68,
-        "curveDistance": 0.2191
+        "curveDistance": 0.201
       },
       {
         "name": "西华大道",
         "x": 1689.43,
         "y": 849.9,
-        "curveDistance": 0.5145
+        "curveDistance": 0.3362
       },
       {
         "name": "金府",
         "x": 1718.0,
         "y": 900.0,
-        "curveDistance": 1.9148
+        "curveDistance": 1.9922
       },
       {
         "name": "星河",
         "x": 1762.76,
         "y": 963.38,
-        "curveDistance": 0.8177
+        "curveDistance": 0.9718
       },
       {
         "name": "西南交大",
         "x": 1800.0,
         "y": 1019.0,
-        "curveDistance": 1.7536
+        "curveDistance": 1.7685
       },
       {
         "name": "沙湾",
         "x": 1807.0,
         "y": 1055.0,
-        "curveDistance": 0.6781
+        "curveDistance": 0.3914
       },
       {
         "name": "西北桥",
         "x": 1846.0,
         "y": 1088.0,
-        "curveDistance": 0.1785
+        "curveDistance": 0.3827
       },
       {
         "name": "人民北路",
         "x": 1936.0,
         "y": 1081.5,
-        "curveDistance": 0.3954
+        "curveDistance": 0.379
       },
       {
         "name": "梁家巷",
         "x": 1998.38,
         "y": 1105.76,
-        "curveDistance": 0.6144
+        "curveDistance": 0.3648
       },
       {
         "name": "前锋路",
         "x": 2051.5,
         "y": 1135.5,
-        "curveDistance": 0.5053
+        "curveDistance": 0.384
       },
       {
         "name": "建设北路",
         "x": 2087.5,
         "y": 1178.0,
-        "curveDistance": 1.6903
+        "curveDistance": 1.6393
       },
       {
         "name": "新鸿路",
         "x": 2111.76,
         "y": 1240.62,
-        "curveDistance": 0.673
+        "curveDistance": 0.4833
       },
       {
         "name": "玉双路",
         "x": 2089.0,
         "y": 1302.0,
-        "curveDistance": 0.994
+        "curveDistance": 1.0585
       },
       {
         "name": "牛王庙",
         "x": 2058.0,
         "y": 1360.0,
-        "curveDistance": 1.5411
+        "curveDistance": 1.5341
       },
       {
         "name": "顺江路",
         "x": 2057.2,
         "y": 1431.5,
-        "curveDistance": 0.37
+        "curveDistance": 0.4247
       },
       {
         "name": "三官堂",
         "x": 2069.0,
         "y": 1480.0,
-        "curveDistance": 1.3219
+        "curveDistance": 1.3632
       },
       {
         "name": "东光",
         "x": 2093.0,
         "y": 1539.0,
-        "curveDistance": 1.5926
+        "curveDistance": 1.5881
       },
       {
         "name": "琉璃场",
         "x": 2091.0,
         "y": 1622.5,
-        "curveDistance": 0.9946
+        "curveDistance": 0.8946
       },
       {
         "name": "琉三路",
         "x": 2088.24,
         "y": 1671.62,
-        "curveDistance": 0.2455
+        "curveDistance": 0.448
       },
       {
         "name": "金石路",
         "x": 2037.0,
         "y": 1743.0,
-        "curveDistance": 1.7339
+        "curveDistance": 1.702
       },
       {
         "name": "金融城东",
         "x": 2004.0,
         "y": 1818.0,
-        "curveDistance": 0.3263
+        "curveDistance": 0.1596
       },
       {
         "name": "中和",
         "x": 2078.0,
         "y": 1964.86,
-        "curveDistance": 0.3544
+        "curveDistance": 0.3984
       },
       {
         "name": "张家寺",
         "x": 2089.76,
         "y": 2020.38,
-        "curveDistance": 0.3218
+        "curveDistance": 0.5922
       },
       {
         "name": "陆肖",
         "x": 2089.8,
         "y": 2104.5,
-        "curveDistance": 0.5826
+        "curveDistance": 0.2427
       },
       {
         "name": "观东",
         "x": 2089.76,
         "y": 2154.62,
-        "curveDistance": 0.4283
+        "curveDistance": 0.2149
       },
       {
         "name": "新通大道",
         "x": 2090.1,
         "y": 2215.57,
-        "curveDistance": 0.6034
+        "curveDistance": 0.3436
       },
       {
         "name": "新川路",
         "x": 2103.38,
         "y": 2259.24,
-        "curveDistance": 0.2828
+        "curveDistance": 0.4223
       },
       {
         "name": "龙灯山",
         "x": 2106.86,
         "y": 2304.0,
-        "curveDistance": 1.6607
+        "curveDistance": 1.6373
       },
       {
         "name": "蒲草塘",
         "x": 2090.76,
         "y": 2354.38,
-        "curveDistance": 0.6655
+        "curveDistance": 0.6586
       },
       {
         "name": "万安",
         "x": 2096.24,
         "y": 2402.62,
-        "curveDistance": 0.2378
+        "curveDistance": 0.2453
       },
       {
         "name": "麓山大道",
         "x": 2118.09,
         "y": 2478.91,
-        "curveDistance": 0.2933
+        "curveDistance": 0.4127
       },
       {
         "name": "沈阳路",
         "x": 2107.76,
         "y": 2590.62,
-        "curveDistance": 0.3801
+        "curveDistance": 0.6238
       },
       {
         "name": "青岛路",
         "x": 2111.0,
         "y": 2650.0,
-        "curveDistance": 0.5935
+        "curveDistance": 0.2851
       },
       {
         "name": "昌公堰",
         "x": 2066.25,
         "y": 2720.75,
-        "curveDistance": 0.5486
+        "curveDistance": 0.4493
       },
       {
         "name": "杭州路",
         "x": 2036.0,
         "y": 2782.14,
-        "curveDistance": 0.3773
+        "curveDistance": 0.4039
       },
       {
         "name": "天府商务区",
         "x": 2016.0,
         "y": 2847.0,
-        "curveDistance": 0.5167
+        "curveDistance": 0.4439
       },
       {
         "name": "西博城",
         "x": 1954.0,
         "y": 2883.0,
-        "curveDistance": 0.8457
+        "curveDistance": 0.8833
       },
       {
         "name": "秦皇寺",
         "x": 1870.14,
         "y": 2885.0,
-        "curveDistance": 1.0719
+        "curveDistance": 0.9099
       },
       {
         "name": "松林",
         "x": 1779.24,
         "y": 2875.62,
-        "curveDistance": 0.2708
+        "curveDistance": 0.5805
       },
       {
         "name": "芦角",
         "x": 1729.2,
         "y": 2839.5,
-        "curveDistance": 0.111
+        "curveDistance": 0.2448
       },
       {
         "name": "钓鱼嘴",
         "x": 1695.14,
         "y": 2801.32,
-        "curveDistance": 0.5024
+        "curveDistance": 0.6031
       },
       {
         "name": "回龙",
         "x": 1574.5,
         "y": 2748.5,
-        "curveDistance": 0.9532
+        "curveDistance": 0.8656
       },
       {
         "name": "兰家沟",
-        "x": 1502.18,
-        "y": 2733.29,
+        "x": 1476.76,
+        "y": 2754.62,
         "curveDistance": 0.0
       }
     ],
@@ -4108,14 +4108,23 @@
         "suspicious": false
       },
       {
-        "length": 84.0,
-        "directLength": 73.9,
+        "length": 108.7,
+        "directLength": 97.9,
         "maxColorDistance": 4.0,
         "offBandFraction": 0.0,
-        "expanded": 413,
+        "expanded": 521,
         "from": "回龙",
         "to": "兰家沟",
         "suspicious": false
+      }
+    ],
+    "reviewedCorridors": [
+      {
+        "hotspot": 12,
+        "stations": [
+          "回龙",
+          "兰家沟"
+        ]
       }
     ]
   },
@@ -5691,10 +5700,10 @@
     "id": "13",
     "curveStats": {
       "kind": "globally tangent-continuous cubic Bezier",
-      "cubicCount": 182,
-      "rawPointCount": 808,
-      "maxTracedCorridorDeviation": 2.6,
-      "p95TracedCorridorDeviation": 1.3
+      "cubicCount": 176,
+      "rawPointCount": 750,
+      "maxTracedCorridorDeviation": 2.04,
+      "p95TracedCorridorDeviation": 1.26
     },
     "traceSource": "user supplied white-background 2026.11 operating reference",
     "stationCount": 21,
@@ -5710,120 +5719,120 @@
         "name": "万家湾",
         "x": 1279.5,
         "y": 1241.5,
-        "curveDistance": 0.4655
+        "curveDistance": 0.2939
       },
       {
         "name": "培风",
         "x": 1363.0,
         "y": 1247.0,
-        "curveDistance": 0.6814
+        "curveDistance": 0.784
       },
       {
         "name": "万寿桥",
         "x": 1457.6,
         "y": 1251.4,
-        "curveDistance": 0.1849
+        "curveDistance": 0.4844
       },
       {
         "name": "东坡路",
         "x": 1546.0,
         "y": 1252.0,
-        "curveDistance": 0.3211
+        "curveDistance": 0.664
       },
       {
         "name": "光华村",
         "x": 1630.0,
         "y": 1242.65,
-        "curveDistance": 0.5637
+        "curveDistance": 0.601
       },
       {
         "name": "杜甫草堂",
         "x": 1673.5,
         "y": 1240.0,
-        "curveDistance": 0.3623
+        "curveDistance": 0.478
       },
       {
         "name": "青羊宫",
         "x": 1739.0,
         "y": 1261.0,
-        "curveDistance": 0.9732
+        "curveDistance": 0.9571
       },
       {
         "name": "小南街",
         "x": 1807.0,
         "y": 1307.0,
-        "curveDistance": 0.7991
+        "curveDistance": 0.7944
       },
       {
         "name": "文翁石室",
         "x": 1841.88,
         "y": 1335.41,
-        "curveDistance": 0.2791
+        "curveDistance": 0.2052
       },
       {
         "name": "华西坝",
         "x": 1899.0,
         "y": 1374.5,
-        "curveDistance": 1.4245
+        "curveDistance": 1.4721
       },
       {
         "name": "新南门",
         "x": 1953.0,
         "y": 1370.0,
-        "curveDistance": 0.8172
+        "curveDistance": 0.8153
       },
       {
         "name": "九眼桥",
         "x": 2029.59,
         "y": 1403.12,
-        "curveDistance": 0.8021
+        "curveDistance": 0.8722
       },
       {
         "name": "三官堂",
         "x": 2074.0,
         "y": 1478.0,
-        "curveDistance": 0.3563
+        "curveDistance": 0.5274
       },
       {
         "name": "净居寺",
         "x": 2127.0,
         "y": 1515.0,
-        "curveDistance": 0.6531
+        "curveDistance": 0.8857
       },
       {
         "name": "四川师大",
         "x": 2187.5,
         "y": 1611.5,
-        "curveDistance": 2.2632
+        "curveDistance": 2.3336
       },
       {
         "name": "娇子立交",
         "x": 2263.0,
         "y": 1679.0,
-        "curveDistance": 0.6147
+        "curveDistance": 0.2314
       },
       {
         "name": "幸福梅林",
         "x": 2337.75,
         "y": 1729.62,
-        "curveDistance": 0.1408
+        "curveDistance": 0.3468
       },
       {
         "name": "三圣花乡",
         "x": 2410.05,
         "y": 1781.9,
-        "curveDistance": 0.374
+        "curveDistance": 0.2861
       },
       {
         "name": "龙华寺",
         "x": 2578.0,
         "y": 1876.5,
-        "curveDistance": 0.574
+        "curveDistance": 0.365
       },
       {
         "name": "龙安",
-        "x": 2693.33,
-        "y": 1902.33,
+        "x": 2655.86,
+        "y": 1918.68,
         "curveDistance": 0.0
       }
     ],
@@ -6031,14 +6040,22 @@
         "suspicious": false
       },
       {
-        "length": 158.8,
-        "directLength": 118.2,
-        "maxColorDistance": 8.8,
-        "offBandFraction": 0.045,
-        "expanded": 1972,
+        "length": 95.0,
+        "directLength": 88.6,
+        "maxColorDistance": 2.0,
+        "offBandFraction": 0.0,
+        "expanded": 332,
         "from": "龙华寺",
         "to": "龙安",
         "suspicious": false
+      }
+    ],
+    "reviewedCorridors": [
+      {
+        "stations": [
+          "龙华寺",
+          "龙安"
+        ]
       }
     ]
   },
@@ -6391,9 +6408,9 @@
     "curveStats": {
       "kind": "globally tangent-continuous cubic Bezier",
       "cubicCount": 423,
-      "rawPointCount": 1986,
-      "maxTracedCorridorDeviation": 3.57,
-      "p95TracedCorridorDeviation": 2.58
+      "rawPointCount": 1981,
+      "maxTracedCorridorDeviation": 3.44,
+      "p95TracedCorridorDeviation": 2.46
     },
     "traceSource": "user supplied white-background 2026.11 operating reference",
     "stationCount": 12,
@@ -6409,61 +6426,61 @@
         "name": "孵化园",
         "x": 1905.0,
         "y": 1842.0,
-        "curveDistance": 0.6972
+        "curveDistance": 0.7535
       },
       {
         "name": "锦城广场东",
         "x": 1915.76,
         "y": 1892.38,
-        "curveDistance": 0.9255
+        "curveDistance": 0.9572
       },
       {
         "name": "世纪城",
         "x": 1918.0,
         "y": 1987.0,
-        "curveDistance": 1.1443
+        "curveDistance": 1.1915
       },
       {
         "name": "海昌路",
         "x": 1929.0,
         "y": 2414.0,
-        "curveDistance": 1.6877
+        "curveDistance": 1.6614
       },
       {
         "name": "西博城",
         "x": 1948.0,
         "y": 2882.0,
-        "curveDistance": 0.1815
+        "curveDistance": 0.4672
       },
       {
         "name": "兴隆",
         "x": 2106.38,
         "y": 2986.24,
-        "curveDistance": 0.5608
+        "curveDistance": 0.5644
       },
       {
         "name": "天府站",
-        "x": 2406.0,
-        "y": 3118.0,
-        "curveDistance": 1.1098
+        "x": 2406.2,
+        "y": 3120.3352467,
+        "curveDistance": 0.4789
       },
       {
         "name": "三岔",
         "x": 3396.81,
         "y": 3665.16,
-        "curveDistance": 2.3506
+        "curveDistance": 2.3367
       },
       {
         "name": "福田",
         "x": 3815.0,
         "y": 3893.0,
-        "curveDistance": 0.6549
+        "curveDistance": 0.854
       },
       {
         "name": "天府机场1号2号航站楼",
         "x": 4158.87,
         "y": 3663.83,
-        "curveDistance": 0.5626
+        "curveDistance": 0.5727
       },
       {
         "name": "天府机场北",
@@ -6535,21 +6552,21 @@
         "suspicious": false
       },
       {
-        "length": 359.3,
-        "directLength": 327.3,
-        "maxColorDistance": 6.4,
-        "offBandFraction": 0.013,
-        "expanded": 2451,
+        "length": 360.5,
+        "directLength": 328.4,
+        "maxColorDistance": 7.2,
+        "offBandFraction": 0.007,
+        "expanded": 2459,
         "from": "兴隆",
         "to": "天府站",
         "suspicious": false
       },
       {
-        "length": 1273.4,
-        "directLength": 1131.9,
-        "maxColorDistance": 6.4,
-        "offBandFraction": 0.002,
-        "expanded": 15444,
+        "length": 1272.4,
+        "directLength": 1130.5,
+        "maxColorDistance": 5.6,
+        "offBandFraction": 0.0,
+        "expanded": 15429,
         "from": "天府站",
         "to": "三岔",
         "suspicious": false
@@ -6584,16 +6601,24 @@
         "to": "天府机场北",
         "suspicious": false
       }
+    ],
+    "reviewedCorridors": [
+      {
+        "stations": [
+          "兴隆",
+          "三岔"
+        ]
+      }
     ]
   },
   {
     "id": "19",
     "curveStats": {
       "kind": "globally tangent-continuous cubic Bezier",
-      "cubicCount": 614,
-      "rawPointCount": 2723,
-      "maxTracedCorridorDeviation": 3.19,
-      "p95TracedCorridorDeviation": 2.41
+      "cubicCount": 613,
+      "rawPointCount": 2718,
+      "maxTracedCorridorDeviation": 3.15,
+      "p95TracedCorridorDeviation": 1.54
     },
     "traceSource": "user supplied white-background 2026.11 operating reference",
     "stationCount": 22,
@@ -6609,121 +6634,121 @@
         "name": "天府机场1号2号航站楼",
         "x": 4153.53,
         "y": 3662.0,
-        "curveDistance": 1.0319
+        "curveDistance": 1.0452
       },
       {
         "name": "福田",
         "x": 3818.0,
         "y": 3889.0,
-        "curveDistance": 2.2026
+        "curveDistance": 2.1748
       },
       {
         "name": "三岔",
         "x": 3402.77,
         "y": 3663.69,
-        "curveDistance": 0.7035
+        "curveDistance": 0.6278
       },
       {
         "name": "天府站",
-        "x": 2406.0,
-        "y": 3117.0,
-        "curveDistance": 3.5513
+        "x": 2406.2,
+        "y": 3112.1007630600006,
+        "curveDistance": 0.3779
       },
       {
         "name": "蓝家店",
         "x": 2157.0,
         "y": 2937.83,
-        "curveDistance": 0.6091
+        "curveDistance": 0.3267
       },
       {
         "name": "天府商务区",
         "x": 2021.0,
         "y": 2849.0,
-        "curveDistance": 0.4477
+        "curveDistance": 0.5848
       },
       {
         "name": "红莲",
         "x": 1870.6,
         "y": 2827.04,
-        "curveDistance": 0.2767
+        "curveDistance": 0.4385
       },
       {
         "name": "正兴湾",
         "x": 1746.6,
         "y": 2691.96,
-        "curveDistance": 0.6205
+        "curveDistance": 0.2975
       },
       {
         "name": "怡心湖",
         "x": 1659.0,
         "y": 2566.0,
-        "curveDistance": 0.7787
+        "curveDistance": 0.7264
       },
       {
         "name": "牧华路",
         "x": 1567.4,
         "y": 2466.96,
-        "curveDistance": 2.4009
+        "curveDistance": 2.324
       },
       {
         "name": "温家山",
         "x": 1557.04,
         "y": 2389.4,
-        "curveDistance": 0.5823
+        "curveDistance": 0.6747
       },
       {
         "name": "龙港",
         "x": 1344.0,
         "y": 2120.0,
-        "curveDistance": 0.3628
+        "curveDistance": 0.3229
       },
       {
         "name": "双流机场2航站楼东",
         "x": 1250.5,
         "y": 1887.0,
-        "curveDistance": 0.1708
+        "curveDistance": 0.5325
       },
       {
         "name": "龙桥路",
         "x": 1176.0,
         "y": 1635.0,
-        "curveDistance": 0.7038
+        "curveDistance": 0.4117
       },
       {
         "name": "九江北",
         "x": 1032.0,
         "y": 1432.0,
-        "curveDistance": 0.3767
+        "curveDistance": 0.375
       },
       {
         "name": "明光",
         "x": 713.65,
         "y": 1270.35,
-        "curveDistance": 0.6064
+        "curveDistance": 0.3432
       },
       {
         "name": "温泉大道",
         "x": 638.4,
         "y": 1176.04,
-        "curveDistance": 0.3496
+        "curveDistance": 0.5873
       },
       {
         "name": "凤溪河",
         "x": 571.0,
         "y": 1073.0,
-        "curveDistance": 0.7681
+        "curveDistance": 0.8317
       },
       {
         "name": "市五医院",
         "x": 479.0,
         "y": 987.17,
-        "curveDistance": 0.6425
+        "curveDistance": 0.4715
       },
       {
         "name": "黄石",
         "x": 389.0,
         "y": 832.0,
-        "curveDistance": 0.8564
+        "curveDistance": 0.8009
       },
       {
         "name": "金星",
@@ -6765,21 +6790,21 @@
         "suspicious": false
       },
       {
-        "length": 1281.0,
-        "directLength": 1136.8,
-        "maxColorDistance": 6.4,
-        "offBandFraction": 0.002,
-        "expanded": 16183,
+        "length": 1280.5,
+        "directLength": 1139.0,
+        "maxColorDistance": 6.0,
+        "offBandFraction": 0.0,
+        "expanded": 15994,
         "from": "三岔",
         "to": "天府站",
         "suspicious": false
       },
       {
-        "length": 325.9,
-        "directLength": 306.8,
-        "maxColorDistance": 6.4,
-        "offBandFraction": 0.016,
-        "expanded": 2472,
+        "length": 321.3,
+        "directLength": 304.1,
+        "maxColorDistance": 5.6,
+        "offBandFraction": 0.0,
+        "expanded": 2443,
         "from": "天府站",
         "to": "蓝家店",
         "suspicious": false
@@ -6943,6 +6968,14 @@
         "from": "黄石",
         "to": "金星",
         "suspicious": false
+      }
+    ],
+    "reviewedCorridors": [
+      {
+        "stations": [
+          "三岔",
+          "蓝家店"
+        ]
       }
     ]
   },
@@ -7750,10 +7783,10 @@
     "id": "r2",
     "curveStats": {
       "kind": "globally tangent-continuous cubic Bezier",
-      "cubicCount": 276,
-      "rawPointCount": 691,
+      "cubicCount": 278,
+      "rawPointCount": 560,
       "maxTracedCorridorDeviation": 1.94,
-      "p95TracedCorridorDeviation": 0.9
+      "p95TracedCorridorDeviation": 0.87
     },
     "traceSource": "user supplied white-background 2026.11 operating reference",
     "stationCount": 22,
@@ -7769,121 +7802,121 @@
         "name": "联工",
         "x": 1371.5,
         "y": 1024.5,
-        "curveDistance": 0.8669
+        "curveDistance": 0.2406
       },
       {
         "name": "土龙路",
         "x": 1315.0,
         "y": 889.0,
-        "curveDistance": 1.0929
+        "curveDistance": 1.107
       },
       {
         "name": "新业路",
         "x": 1241.75,
         "y": 811.0,
-        "curveDistance": 0.5209
+        "curveDistance": 0.4732
       },
       {
         "name": "锦城学院",
         "x": 1205.0,
         "y": 778.5,
-        "curveDistance": 0.6876
+        "curveDistance": 0.6359
       },
       {
         "name": "电子科大",
         "x": 1074.0,
         "y": 690.0,
-        "curveDistance": 0.1141
+        "curveDistance": 0.0919
       },
       {
         "name": "合信路",
         "x": 1032.5,
         "y": 633.5,
-        "curveDistance": 0.0994
+        "curveDistance": 0.0874
       },
       {
         "name": "合作路",
         "x": 1052.5,
         "y": 605.0,
-        "curveDistance": 1.5366
+        "curveDistance": 1.6227
       },
       {
         "name": "天欣路",
         "x": 1028.5,
         "y": 583.5,
-        "curveDistance": 0.0988
+        "curveDistance": 0.0992
       },
       {
         "name": "安埠",
         "x": 992.0,
         "y": 535.5,
-        "curveDistance": 1.6758
+        "curveDistance": 1.6875
       },
       {
         "name": "天映路",
         "x": 925.0,
         "y": 578.0,
-        "curveDistance": 1.2012
+        "curveDistance": 0.4646
       },
       {
         "name": "天源路",
         "x": 882.5,
         "y": 527.5,
-        "curveDistance": 1.1689
+        "curveDistance": 1.2498
       },
       {
         "name": "德富大道",
         "x": 669.5,
         "y": 461.5,
-        "curveDistance": 1.0041
+        "curveDistance": 1.6953
       },
       {
         "name": "红旗大道",
         "x": 638.0,
         "y": 469.5,
-        "curveDistance": 0.536
+        "curveDistance": 0.2003
       },
       {
         "name": "红展东路",
         "x": 615.5,
         "y": 445.5,
-        "curveDistance": 3.0356
+        "curveDistance": 2.7901
       },
       {
         "name": "大禹东路",
         "x": 653.5,
         "y": 403.5,
-        "curveDistance": 0.6668
+        "curveDistance": 0.6362
       },
       {
         "name": "花石",
         "x": 682.0,
         "y": 365.0,
-        "curveDistance": 0.8626
+        "curveDistance": 0.8888
       },
       {
         "name": "晨光",
         "x": 722.5,
         "y": 306.5,
-        "curveDistance": 0.0306
+        "curveDistance": 0.2625
       },
       {
         "name": "何公路",
         "x": 768.5,
         "y": 270.5,
-        "curveDistance": 0.6133
+        "curveDistance": 0.0706
       },
       {
         "name": "望丛祠",
         "x": 766.0,
         "y": 244.5,
-        "curveDistance": 0.6582
+        "curveDistance": 0.3248
       },
       {
         "name": "梨园路",
         "x": 783.0,
         "y": 183.5,
-        "curveDistance": 0.9502
+        "curveDistance": 0.9992
       },
       {
         "name": "郫县西站",
@@ -8104,16 +8137,46 @@
         "to": "郫县西站",
         "suspicious": false
       }
+    ],
+    "reviewedCorridors": [
+      {
+        "hotspot": 1,
+        "stations": [
+          "天源路",
+          "红展东路"
+        ]
+      },
+      {
+        "hotspot": 2,
+        "stations": [
+          "安埠",
+          "天源路"
+        ]
+      },
+      {
+        "hotspot": 4,
+        "stations": [
+          "晨光",
+          "梨园路"
+        ]
+      },
+      {
+        "hotspot": 7,
+        "stations": [
+          "成都西站",
+          "土龙路"
+        ]
+      }
     ]
   },
   {
     "id": "r2",
     "curveStats": {
       "kind": "globally tangent-continuous cubic Bezier",
-      "cubicCount": 120,
-      "rawPointCount": 312,
-      "maxTracedCorridorDeviation": 1.77,
-      "p95TracedCorridorDeviation": 0.99
+      "cubicCount": 122,
+      "rawPointCount": 195,
+      "maxTracedCorridorDeviation": 1.63,
+      "p95TracedCorridorDeviation": 0.98
     },
     "traceSource": "user supplied white-background 2026.11 operating reference",
     "stationCount": 14,
@@ -8129,73 +8192,73 @@
         "name": "百叶路",
         "x": 1279.5,
         "y": 759.5,
-        "curveDistance": 0.7028
+        "curveDistance": 0.6586
       },
       {
         "name": "晨风",
         "x": 1331.5,
         "y": 706.5,
-        "curveDistance": 0.2084
+        "curveDistance": 0.5216
       },
       {
         "name": "天河路",
         "x": 1354.0,
         "y": 664.5,
-        "curveDistance": 1.1337
+        "curveDistance": 0.2076
       },
       {
         "name": "龙吟",
         "x": 1414.5,
         "y": 604.5,
-        "curveDistance": 1.7038
+        "curveDistance": 0.2709
       },
       {
         "name": "交大犀浦校区",
         "x": 1392.0,
         "y": 556.0,
-        "curveDistance": 1.3987
+        "curveDistance": 0.3212
       },
       {
         "name": "犀方路",
         "x": 1362.5,
         "y": 520.5,
-        "curveDistance": 0.2755
+        "curveDistance": 0.1703
       },
       {
         "name": "国宁",
         "x": 1313.5,
         "y": 525.0,
-        "curveDistance": 1.3683
+        "curveDistance": 1.2398
       },
       {
         "name": "大田",
         "x": 1290.5,
         "y": 464.5,
-        "curveDistance": 0.0998
+        "curveDistance": 0.289
       },
       {
         "name": "西华大学",
         "x": 1285.0,
         "y": 415.0,
-        "curveDistance": 0.7749
+        "curveDistance": 0.8509
       },
       {
         "name": "双林村",
         "x": 1291.5,
         "y": 383.0,
-        "curveDistance": 1.3485
+        "curveDistance": 1.304
       },
       {
         "name": "金土",
         "x": 1249.0,
         "y": 368.5,
-        "curveDistance": 1.8566
+        "curveDistance": 2.172
       },
       {
         "name": "技师学院",
         "x": 1265.0,
         "y": 322.0,
-        "curveDistance": 0.8064
+        "curveDistance": 0.0895
       },
       {
         "name": "仁和",
@@ -8335,6 +8398,36 @@
         "from": "技师学院",
         "to": "仁和",
         "suspicious": false
+      }
+    ],
+    "reviewedCorridors": [
+      {
+        "hotspot": 3,
+        "stations": [
+          "金土",
+          "仁和"
+        ]
+      },
+      {
+        "hotspot": 5,
+        "stations": [
+          "天河路",
+          "犀方路"
+        ]
+      },
+      {
+        "hotspot": 6,
+        "stations": [
+          "百叶路",
+          "龙吟"
+        ]
+      },
+      {
+        "hotspot": 10,
+        "stations": [
+          "国宁",
+          "西华大学"
+        ]
       }
     ]
   }

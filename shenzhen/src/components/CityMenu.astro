@@ -33,10 +33,7 @@ const groups = [...new Set(sortedCities.map(city => city.initial))].map(initial 
       <div class="city-group-items">{group.cities.map(city => {
         const progress = cityProgressById[city.id];
         return <a class="city-choice" href={city.href} aria-current={currentCity === city.id ? 'page' : undefined}>
-          <span class="city-choice-main">
-            <span class="city-choice-name">{city.name}</span>
-            {currentCity === city.id && <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>}
-          </span>
+          <span class="city-choice-name">{city.name}</span>
           {progress && <span class="city-choice-progress" aria-label={`已去过 ${progress.visited} / ${progress.total} 站`}>
             <span class="city-choice-count">{progress.visited} / {progress.total}</span>
             <span class="city-choice-bar" aria-hidden="true"><span class="city-choice-bar-fill" style={`width: ${progress.percent}%`}></span></span>

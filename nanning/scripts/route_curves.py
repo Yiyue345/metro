@@ -2,6 +2,7 @@
 import math
 import numpy as np
 import cv2
+from bend_centering import center_bends
 
 def resample(points,spacing):
     points=np.asarray(points,dtype=float)
@@ -17,7 +18,7 @@ def gaussian(points,sigma):
     padded=np.pad(points,((half,half),(0,0)),mode='reflect')
     return np.column_stack([np.convolve(padded[:,axis],weights,mode='valid') for axis in [0,1]])
 
-def make_curve(rawpoints,fullimage,color,stationanchors):
+def make_curve(rawpoints,fullimage,color,stationanchors,*,line_id=None,bends=(),audit_dir=None):
     raw=resample(rawpoints,2)
     center=raw.copy()
     target=np.array([int(color[i:i+2],16) for i in [1,3,5]])
@@ -53,11 +54,18 @@ def make_curve(rawpoints,fullimage,color,stationanchors):
     tangents=np.empty_like(knots)
     tangents[1:-1]=(knots[2:]-knots[:-2])/2
     tangents[0]=knots[1]-knots[0];tangents[-1]=knots[-1]-knots[-2]
-    controls=[];drawpoints=[]
+    controls=[]
     for i in range(len(knots)-1):
         p0,p3=knots[i],knots[i+1]
         p1=p0+tangents[i]/3;p2=p3-tangents[i+1]/3
         controls.append((p0,p1,p2,p3))
+    bend_stats={}
+    if bends:
+        controls,bend_stats=center_bends(
+            controls,fullimage,target,np.asarray(stationanchors),bends,audit_dir,line_id
+        )
+    drawpoints=[]
+    for p0,p1,p2,p3 in controls:
         ts=np.linspace(0,1,9)[:,None]
         values=(1-ts)**3*p0+3*(1-ts)**2*ts*p1+3*(1-ts)*ts**2*p2+ts**3*p3
         drawpoints.extend(values[:-1].tolist())
@@ -70,6 +78,6 @@ def make_curve(rawpoints,fullimage,color,stationanchors):
     cv2.polylines(raster,[np.rint(raw).astype(np.int32)],False,0,1)
     distance=cv2.distanceTransform(raster,cv2.DIST_L2,5)
     values=cv2.remap(distance,np.asarray(drawpoints)[:,0].astype(np.float32),np.asarray(drawpoints)[:,1].astype(np.float32),cv2.INTER_LINEAR).ravel()
-    stats={'kind':'globally tangent-continuous cubic Bezier','cubicCount':len(controls),'rawPointCount':len(rawpoints),'maxTracedCorridorDeviation':round(float(values.max()),2),'p95TracedCorridorDeviation':round(float(np.percentile(values,95)),2)}
+    stats={'kind':'globally tangent-continuous cubic Bezier','cubicCount':len(controls),'rawPointCount':len(rawpoints),'maxTracedCorridorDeviation':round(float(values.max()),2),'p95TracedCorridorDeviation':round(float(np.percentile(values,95)),2),**bend_stats}
     assert values.max()<4.5,stats
     return d,drawpoints,stats

@@ -22,6 +22,8 @@
 
 2026-12-06 按 2026.11 纯色底复核站圈附近的曲线。现有符号中有 43 座宽大于高的换乘胶囊（含 13 × 12 像素的江汉路），共 91 个分线接点，其中 26 个接点有人工覆盖。生成器在外圈之外量测可见色带的中轴和切线，延伸到胶囊主轴。近似沿主轴的色带取胶囊内最贴合的位置。胶囊与圆站都用色带切线桥接遮挡短段，剔除 A* 在站圈空洞里的绕行点，并按外圈净距渐变恢复居中修正。人工覆盖仍优先，国博中心南 12 号线接点校至 `[1449.5, 2483.5]`。校验器逐线检查全部胶囊接点、人工覆盖和 3.5 像素的最大站距。全量重建并复核通过：18 条线、366 个站位、419 个区间、43 座胶囊站与 91 个分线接点全部通过校验，最大站距由 3.31 像素降至 2.77 像素；前后叠图对比老关村、国博中心南、瑞安街东、八铺街、中南路、香港路、循礼门与岳家嘴，站圈附近的伪弯曲均已消除。
 
+独立复核随后确认了光谷有轨电车两处局部几何问题。#6 光谷天地至软件园路在站圈遮挡处出现回摆。L1／L3 原先共用 A* 追踪点，仍分别桥接站圈并拟合整条曲线。#7 华中大折返环的去程在常青藤路前被平滑内切。新的 `route-refinements.json` 记录两处按 3880 × 4005 裁切空间量测的中轴导点，以及局部拟合与既有曲线的接合位置。#6 以站圈两侧可见的双描边中轴跨过遮挡，#7 在线芯由南向东的紧弯连续取点。两处各拟合一次，L1／L3 直接共用这些三次 Bézier 段。两端沿原曲线切线接合，保留局部范围以外的曲线、东侧折返支路及其他线路。复核时用各线在换乘胶囊内的接点计算站距，有轨电车与空轨用参考图的线芯和描边判断走廊位置。
+
 18 个线路标识为本地 SVG。地铁采用武汉市开通线网图的短色条式标牌，阳逻线使用现行命名，有轨电车及空轨按 11 月参考图的名称和色系重建。逐线记录在 `line-sign-research.json`。运营商分别取 [武汉地铁官网](https://www.wuhanrt.com/images/icon/favicon.ico)、[武汉公交官网](https://www.wuhanbus.com/favicon.ico) 和 [光谷交通官网](https://www.whggjtjs.com/favicon.ico) 的纯图形图标；12 号线保留实际运营公司名称及武汉地铁线网品牌图形。
 
 从项目根目录重建。已复核锚点和坐标快照可离线使用。`read-reference.py --ocr` 可重新提取参考图文字候选，生成的候选供复核使用。
@@ -40,6 +42,27 @@ node shenzhen/scripts/validate-transport-transfers.mjs
 npm --prefix shenzhen run check
 npm --prefix shenzhen run build
 ```
+
+### 光谷有轨电车局部几何复核
+
+使用已有的 `output/playwright/wuhan/reference.png`，即 2026.11 纯色底裁图。重建前先保存旧路径，供逐段对比。在项目根目录执行以下命令。
+
+```powershell
+$python = 'C:/Users/MR/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe'
+$auditDir = Join-Path ([IO.Path]::GetTempPath()) ("wuhan-tram-audit-" + [guid]::NewGuid())
+New-Item -ItemType Directory -Path $auditDir | Out-Null
+$before = Join-Path $auditDir 'route-paths-before.json'
+Copy-Item -LiteralPath 'wuhan/data/route-paths.json' -Destination $before
+& $python -B wuhan/scripts/build-map.py --routes-only
+if ($LASTEXITCODE -ne 0) { throw '武汉线路重建失败' }
+node wuhan/scripts/validate-map.mjs
+if ($LASTEXITCODE -ne 0) { throw '武汉地图数据校验失败' }
+& $python -B wuhan/scripts/review-tram-refinements.py $before $auditDir
+if ($LASTEXITCODE -ne 0) { throw '光谷有轨电车几何复核失败' }
+Get-ChildItem -LiteralPath $auditDir -Filter 'hotspot-*.png'
+```
+
+`--routes-only` 更新 `route-paths.json` 和 `route-review.json`。专项复核检查两处共用曲线的控制点完全一致、接合切线夹角小于 0.5°、#6 控制点沿去程单调前进，并逐段对比范围之外的曲线和东侧折返支路。人工查看 `hotspot-6.png` 中的进出站跨接和 `hotspot-7.png` 中向东转入常青藤路前的弯道，确认贴合纯色底色带。上述重建、校验与修复后叠图待在可启动 Python 和 Node 的环境执行。
 
 ## 浏览器复核
 

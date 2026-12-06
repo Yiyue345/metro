@@ -3930,17 +3930,17 @@
         "光谷:高新五路",
         "光谷:佛祖岭"
       ],
-      "maxStationDistance": 2.34,
+      "maxStationDistance": 1.72,
       "stationDistances": {
         "光谷:华中大": 0.0,
-        "光谷:步行街省中医院": 2.34,
-        "光谷:常青藤路": 0.26,
+        "光谷:步行街省中医院": 1.72,
+        "光谷:常青藤路": 0.27,
         "光谷:创业街": 0.58,
         "光谷:雄楚大道": 0.73,
         "光谷:新竹路": 1.67,
         "光谷:武汉职院": 0.4,
-        "光谷:光谷天地": 1.29,
-        "光谷:软件园路": 1.68,
+        "光谷:光谷天地": 0.5,
+        "光谷:软件园路": 0.5,
         "光谷:华夏学院": 0.16,
         "光谷:当代国际花园": 0.33,
         "光谷:光谷大道": 0.38,
@@ -4067,10 +4067,10 @@
       ],
       "curve": {
         "kind": "globally tangent-continuous cubic Bezier",
-        "cubicCount": 105,
+        "cubicCount": 99,
         "rawPointCount": 666,
-        "maxTracedCorridorDeviation": 2.88,
-        "p95TracedCorridorDeviation": 1.9
+        "maxTracedCorridorDeviation": 3.6,
+        "p95TracedCorridorDeviation": 2.02
       }
     }
   ],
@@ -4333,14 +4333,14 @@
       "maxStationDistance": 2.37,
       "stationDistances": {
         "光谷:华中大": 0.0,
-        "光谷:步行街省中医院": 2.34,
-        "光谷:常青藤路": 0.24,
+        "光谷:步行街省中医院": 1.73,
+        "光谷:常青藤路": 0.26,
         "光谷:创业街": 0.57,
         "光谷:雄楚大道": 0.8,
         "光谷:新竹路": 1.49,
         "光谷:武汉职院": 0.22,
-        "光谷:光谷天地": 0.25,
-        "光谷:软件园路": 1.7,
+        "光谷:光谷天地": 0.5,
+        "光谷:软件园路": 0.5,
         "光谷:华夏学院": 1.09,
         "光谷:万科城市花园": 0.23,
         "光谷:武大园": 0.99,
@@ -4451,10 +4451,10 @@
       ],
       "curve": {
         "kind": "globally tangent-continuous cubic Bezier",
-        "cubicCount": 84,
+        "cubicCount": 78,
         "rawPointCount": 535,
-        "maxTracedCorridorDeviation": 2.88,
-        "p95TracedCorridorDeviation": 1.73
+        "maxTracedCorridorDeviation": 3.6,
+        "p95TracedCorridorDeviation": 1.97
       }
     }
   ],

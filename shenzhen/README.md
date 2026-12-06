@@ -63,6 +63,29 @@ npm run preview
 
 地图数据位于 `src/data/`：`stations.ts` 为运营名录，`planned-stations.json` 为未开通站点，`station-coordinates.json` 为真实经纬度，`visited-stations.json` 为去过的站点，`station-symbols.json` 为站点符号，`route-paths.json` 为线路路径，`station-labels.json` 为站名位置。历史静态背景 `vector-basemap.json`、提取轮廓 `map-geography.json` 及其生成脚本仍保留，页面不再加载。参考图位于 `public/maps/shenzhen-reference.jpg`。来源、提取方法和覆盖范围见 [DATA_NOTES.md](./DATA_NOTES.md)。
 
+## 2026.09 参考图局部色带复核
+
+独立复核发现 10 号线岗厦北（#7）胶囊南北两侧各偏心约 2–3 px，13 号线深大（#11）胶囊北侧偏心约 2–3 px，2 号线后海（#1）进出胶囊附近有小段偏心约 2 px。三个位置均使用追踪报告中的分线接点定位局部窗口。
+
+`scripts/center-route-bands.py` 从仓库内的 5950 × 4250 原图读取可见色带的两条边缘，取其中点作为约束。岗厦北的两侧样点在简化和圆角化之后参与拟合，深大用北侧橙色色带补足偏心样点，后海从交叠区两侧的棕色色带重新取样。窗口之间及色带被胶囊遮挡处由曲线平滑衔接。修正量及其导数在窗口两端归零，最终路径沿原切线接回既有线路。保留的追踪折线用于辨别相邻色带。
+
+在 `shenzhen/` 内从现存的追踪样本重建。需要带 NumPy 和 Pillow 的 Python。可通过 `SHENZHEN_ROUTE_PYTHON` 环境变量指定解释器可执行文件路径。
+
+```powershell
+python -B scripts/center-route-bands.py --help
+node --check scripts/build-clean-routes.mjs
+node --check scripts/validate-route-geometry.mjs
+$review = Join-Path $env:TEMP 'shenzhen-route-p2-review'
+node scripts/build-clean-routes.mjs --review-dir "$review"
+node scripts/build-clean-routes.mjs --check
+node scripts/validate-route-geometry.mjs
+node scripts/validate-map.mjs
+node scripts/validate-map-registration.mjs
+git diff --check -- README.md scripts/center-route-bands.py scripts/build-clean-routes.mjs scripts/validate-route-geometry.mjs src/data/route-paths.json src/data/route-corridors.json
+```
+
+重建输出各段留出截面的修复前后中轴误差 P90，修复后的目标上限为 1.5 个原图像素。查看 `$review` 中的 `line-10.png`、`line-13.png`、`line-2.png`，在 4 倍原图裁片上分别检查色带居中、胶囊过渡和修正段接缝。几何校验直接读取发布路径，检查站点的分线接点距离、三次曲线接缝切线和已复核的直线区段。
+
 重建历史静态矢量背景（不影响当前页面）：
 
 ```powershell
