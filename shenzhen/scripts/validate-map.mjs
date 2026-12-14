@@ -77,5 +77,6 @@ for (const station of plannedStations) {
 }
 const chegongmiao = symbols['车公庙'].parts[0];
 assert.equal(chegongmiao.width, chegongmiao.height, 'Chegongmiao must be square');
+assert(Math.abs(chegongmiao.angle + 11.3) < .5, 'Chegongmiao square rotation differs from reference');
 assert(chegongmiao.cornerRadius > 1.8 && chegongmiao.cornerRadius < chegongmiao.width / 2, 'Chegongmiao must have rounded corners');
 console.log(`Validated ${routes.length} routes, ${stations.length} stations and labels, ${geography.reduce((n, layer) => n + layer.paths.length, 0)} geography paths.`);

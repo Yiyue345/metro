@@ -3,7 +3,7 @@ import badgeColors from './line-badge-colors.json' with { type: 'json' };
 
 // Reserve the asset's own proportions before loading, for both menus and cards.
 export function lineBadgeSize(cityId, lineId) {
-  if (!['shenzhen', 'chengdu', 'dongguan', 'hangzhou', 'kunming', 'nanning', 'shaoxing', 'wuhan'].includes(cityId)
+  if (!['shenzhen', 'beijing', 'chengdu', 'dalian', 'dongguan', 'guiyang', 'hangzhou', 'kunming', 'nanning', 'shaoxing', 'shenyang', 'tianjin', 'wuhan'].includes(cityId)
     || !/^[a-z0-9-]+$/i.test(lineId)) throw new Error('Invalid line badge asset');
   const source = readFileSync(new URL(`../../../${cityId}/public/lines/${lineId}.svg`, import.meta.url), 'utf8');
   const root = source.match(/<svg\b[^>]*>/s)?.[0] ?? '';

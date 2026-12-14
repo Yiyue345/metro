@@ -31,9 +31,7 @@
   --station-label-planned: #9ca39f;
   --station-halo: #fafbf8;
 
-  --visited-bg: #fff6db;
-  --visited-border: #efc45c;
-  --visited-ink: #7a5200;
+  --visited-ring: #e0a314;
   --visited-bar: #e3a718;
   --progress-track: rgb(24 42 38 / 9%);
   --pill-bg: rgb(24 42 38 / 6%);
@@ -80,9 +78,7 @@
   --station-label-planned: #7c8a84;
   --station-halo: #111716;
 
-  --visited-bg: rgb(255 197 46 / 14%);
-  --visited-border: rgb(255 197 46 / 42%);
-  --visited-ink: #ffd466;
+  --visited-ring: #ffc52e;
   --visited-bar: #f5bc2d;
   --progress-track: rgb(232 239 235 / 11%);
   --pill-bg: rgb(232 239 235 / 8%);
@@ -125,9 +121,7 @@
     --station-label-planned: #7c8a84;
     --station-halo: #111716;
 
-    --visited-bg: rgb(255 197 46 / 14%);
-    --visited-border: rgb(255 197 46 / 42%);
-    --visited-ink: #ffd466;
+    --visited-ring: #ffc52e;
     --visited-bar: #f5bc2d;
     --progress-track: rgb(232 239 235 / 11%);
     --pill-bg: rgb(232 239 235 / 8%);

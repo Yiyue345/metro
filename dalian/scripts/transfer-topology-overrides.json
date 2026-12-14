@@ -1,0 +1,76 @@
+{
+  "后盐": {
+    "joined": true,
+    "parts": [
+      {
+        "x": 2816,
+        "y": 2444,
+        "width": 9.6,
+        "height": 9.6,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": true
+      },
+      {
+        "x": 2821.5,
+        "y": 2438.5,
+        "width": 9.6,
+        "height": 9.6,
+        "angle": 0,
+        "lines": [
+          "5"
+        ],
+        "transfer": true
+      }
+    ],
+    "gradient": {
+      "x1": 2816,
+      "y1": 2444,
+      "x2": 2821.5,
+      "y2": 2438.5,
+      "lines": [
+        "3",
+        "5"
+      ]
+    }
+  },
+  "大连站": {
+    "joined": true,
+    "parts": [
+      {
+        "x": 2786,
+        "y": 2986.75,
+        "width": 9.6,
+        "height": 9.6,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": true
+      },
+      {
+        "x": 2780,
+        "y": 2991.75,
+        "width": 9.6,
+        "height": 9.6,
+        "angle": 0,
+        "lines": [
+          "5"
+        ],
+        "transfer": true
+      }
+    ],
+    "gradient": {
+      "x1": 2786,
+      "y1": 2986.75,
+      "x2": 2780,
+      "y2": 2991.75,
+      "lines": [
+        "3",
+        "5"
+      ]
+    }
+  }
+}

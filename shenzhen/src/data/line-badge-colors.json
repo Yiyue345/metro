@@ -69,6 +69,120 @@
       "sha256": "279fccdd6a2420df2e6770f8d4678ab755d5c8afa8bb7722ddce6dd4854a44fd"
     }
   },
+  "beijing": {
+    "1": {
+      "color": "#c23931",
+      "sha256": "93ffaa0322d719924dd53a2b725607e29b9e9677f16148a2566c757ffe25eb19"
+    },
+    "2": {
+      "color": "#006198",
+      "sha256": "65956e6d259416a122c95453a959ec437f3961f6c8750d3dd78473521085d7ff"
+    },
+    "3": {
+      "color": "#e70034",
+      "sha256": "399d81197423359b40e8c103dcc97987eb3ff78bd3dc1555d346abfd6c6c7ee3"
+    },
+    "4": {
+      "color": "#008d9e",
+      "sha256": "b146b1f32bf99c7323a22151e0a130c3139f8e30d4cd22fcabe5f5f16c716b15"
+    },
+    "5": {
+      "color": "#a72180",
+      "sha256": "382d0ed4c08d77aef48391f599eae2793dfbea69debdf488d5ede1f27e94d571"
+    },
+    "6": {
+      "color": "#d29600",
+      "sha256": "cbf0abc3cf0808c4ebcab50dcb6b9e6ef4dd76b174c45e5d75f1fbd528ea027f"
+    },
+    "7": {
+      "color": "#fac670",
+      "sha256": "495d0239773a429a4b7fe97283cee8cabe9af9defffb5f595d459e056c7396e4"
+    },
+    "8": {
+      "color": "#019a6b",
+      "sha256": "ebdbf600f325125d2757de3b6d9f3c854ded3fb8d94fbb703b7618f6f4a2d0d8"
+    },
+    "9": {
+      "color": "#8ec21f",
+      "sha256": "dbd07d882f5c0dd58f6080ec015d1f5585728453d503540eff8b5636cafd2cb3"
+    },
+    "10": {
+      "color": "#009bc1",
+      "sha256": "a40f1d3e91f7b910d9eba2d5171ae8c4927fc1ac623ffaf71a6283c5192f0942"
+    },
+    "11": {
+      "color": "#ed7769",
+      "sha256": "28fedb9459868c6c3be929b2e574c2b4519e383075dbc7704968c7a97cbe20a7"
+    },
+    "12": {
+      "color": "#c66b00",
+      "sha256": "2abf4b4c0cec1077951350aacf27f0e28ef7f94864c05d0ecd08e92cc3c28c29"
+    },
+    "13": {
+      "color": "#f9e701",
+      "sha256": "9e7f6b86d1d1689803e4bfa1b9b76694ee441a75daee0a90bd7eb85f1f563dd7"
+    },
+    "14": {
+      "color": "#d7a8a2",
+      "sha256": "74eef937209a0c99ba417265a48d0ea82a4ed8fea3254620d1c4cf6dcad8c91a"
+    },
+    "15": {
+      "color": "#69357d",
+      "sha256": "3d3482ecf408a32eba656903af1c78c86c2f19c538307ca228641950d3ecb70a"
+    },
+    "16": {
+      "color": "#77a22c",
+      "sha256": "8c97a7ac5a401c5a4462e499c95ec8ca57dc98c5ea5e0fa574bf876b567d0d6a"
+    },
+    "17": {
+      "color": "#00a8a9",
+      "sha256": "1903e05e7147ac7c9979832fbfbe833323e0d463d905ccbd128a64a46a67d937"
+    },
+    "18": {
+      "color": "#5754a3",
+      "sha256": "7573b8b4882853ab92787bbd7d47829295a7896bc6a26918ef7d170381370c61"
+    },
+    "19": {
+      "color": "#d6abbf",
+      "sha256": "35805fe07d53751e24a9c3f09e05aeeae5b726bf7f2d53e93c525c4afa838493"
+    },
+    "s1": {
+      "color": "#b35a20",
+      "sha256": "c0db5280249b26eb7b33f63e2c3fe9bb5863d369e3bf4c30d9e415581b109308"
+    },
+    "changping": {
+      "color": "#df80b3",
+      "sha256": "092ac3c39b9700b5807a817b1861bccdc5eba17c9c67074f6d78a029ee57c8db"
+    },
+    "fangshan": {
+      "color": "#e96020",
+      "sha256": "c4b900edc838e83a87a876aee6262c508803dc25c5d87da49f5e9319e1cd4456"
+    },
+    "yanfang": {
+      "color": "#e96020",
+      "sha256": "b0548eb737f68d1095e6124fc2b2dc12998692d7f06539cb9f57d2ff2bb58637"
+    },
+    "yizhuang": {
+      "color": "#ea0078",
+      "sha256": "30ed63bd87890157d0139fc317b3a12704955c18e9593b09ada941208ee149a5"
+    },
+    "xijiao": {
+      "color": "#e80038",
+      "sha256": "9b8ab4fd27453f42063d1397be4f17ffa8d4e090ef6cac78e6598761a07eeb3e"
+    },
+    "capital-airport": {
+      "color": "#a49cbb",
+      "sha256": "f3abd876962a04dfbde8037dbff9088b74bedea02ac81049a71689b3195acb5b"
+    },
+    "daxing-airport": {
+      "color": "#0048a0",
+      "sha256": "eba59ee64ac0566886ccc079c1e4a8c95489f729ac39354922a87ca72e0ade73"
+    },
+    "t1": {
+      "color": "#eb002a",
+      "sha256": "08fd6e28342ddfc92c2693ad47569860fcfc9ed3027959e09cf748646126012f"
+    }
+  },
   "chengdu": {
     "1": {
       "color": "#0f0f96",
@@ -141,6 +255,32 @@
     "r2": {
       "color": "#7ebb28",
       "sha256": "4e795676406c23607dc21806a28dba8d68b4e121b53b8eec9db00e82c7d52e3d"
+    }
+  },
+  "dalian": {
+    "1": {
+      "color": "#008549",
+      "sha256": "5b58fd2b4083588e823a72452cb3c030ff5d5397b9a77429141c6c097929a2e1"
+    },
+    "2": {
+      "color": "#0066ac",
+      "sha256": "2abe237d3029bd88a01f2e345f0b6d0e2180b6512121d4ee81d2077d6217a3dd"
+    },
+    "3": {
+      "color": "#de0079",
+      "sha256": "21a5384b72500c5e8e418bd9e58bb7d3984071d068fc112646de21b04b9870a3"
+    },
+    "5": {
+      "color": "#da291c",
+      "sha256": "7a5a751b8a8824eb6645f0933888276ea0260fc86a01859207e0f479357ec6b6"
+    },
+    "12": {
+      "color": "#4d4498",
+      "sha256": "a3906f3aa4068d54f1a02228c3063f82228f5a57d632b2abfe5ee54acfca5b67"
+    },
+    "13": {
+      "color": "#ffe400",
+      "sha256": "734186eac8b8416d67082b7f0393e23ff6dfe6ba8e0c219fc32bd36a5e0d279d"
     }
   },
   "dongguan": {
@@ -265,6 +405,86 @@
       "sha256": "6c3913b2db3c3d6e4b48dce3583d49a1d77b429c2751166439fecbe53d6d7811"
     }
   },
+  "shenyang": {
+    "1": {
+      "color": "#cd3524",
+      "sha256": "282677f9a4f4f97e87a400bec6204f524e142ce30e28684105d676960ec95896"
+    },
+    "2": {
+      "color": "#da6d3b",
+      "sha256": "aac57fa945352c18b90a766aee3542b26be3c755828a50d4c899a8289d3a9b6a"
+    },
+    "3": {
+      "color": "#e86ba2",
+      "sha256": "b34c0763135259eaae734812f0ea61119dd44f7331796183dfa20202ce5d4dcc"
+    },
+    "4": {
+      "color": "#6e3e94",
+      "sha256": "879e227ee66ff52c0e48ea9ec8490c52f995bbdd21fd3240c02ba90fa7c81546"
+    },
+    "9": {
+      "color": "#1075b2",
+      "sha256": "85d5dcf25c24ba5129767522075f7dc13517a4618692901b905700aa0d033c2f"
+    },
+    "10": {
+      "color": "#60a33c",
+      "sha256": "be57ce3aa6d6e568ed172f848e4599ec067d824c2601683340765b8722b45c4c"
+    }
+  },
+  "tianjin": {
+    "1": {
+      "color": "#c62026",
+      "sha256": "f93f2157baad3c6a6d55368dbecaf16a1e9b78400a4ae12c2f867137209060d8"
+    },
+    "2": {
+      "color": "#eadd39",
+      "sha256": "df7855a402f6de66d5fb4311a838fab729be09b8fe717eacad223cb0a6525f43"
+    },
+    "3": {
+      "color": "#00abcd",
+      "sha256": "477adb823abd750e80e6420a7f1fd0b8bc2cb9164f76140e0baa73d03d36f61c"
+    },
+    "4": {
+      "color": "#007e46",
+      "sha256": "c98e0f93424033a55cb23ef06353204e8ae20fbf88a938085016395bc4b19557"
+    },
+    "5": {
+      "color": "#e76e25",
+      "sha256": "ebdc99656eff43085d5a0d7d3a901e68b1d69bf7c88391be4fa5e33f1424862e"
+    },
+    "6": {
+      "color": "#ad3f88",
+      "sha256": "11dce189a15be922c26a92cc8c849472fdfee7075afe51a1a90c172f4f8698bb"
+    },
+    "7": {
+      "color": "#b9864f",
+      "sha256": "8e0a010365a0c189d77c039ac176ac418af627a17b1ae0dc5422cbdf1989d56a"
+    },
+    "8": {
+      "color": "#714993",
+      "sha256": "1cc4541513944d473cfd9c9b63310b26a0ebdbf5ad4219822742d1d2f3deafc3"
+    },
+    "9": {
+      "color": "#005aab",
+      "sha256": "059eda7cade1aaf6af3df60df2b7eec66e5ba5544a6d123a944577b4e14cebad"
+    },
+    "10": {
+      "color": "#bed631",
+      "sha256": "48dca5a36ccc676781521a26a78e950de4ba96cb247804747d0ab0c42a888016"
+    },
+    "11": {
+      "color": "#004584",
+      "sha256": "6cddc3840b9c78442028750a1db5dee20c54bf0f5db01a8bc354c176c8a63027"
+    },
+    "z4": {
+      "color": "#a57fb2",
+      "sha256": "d1f6eaa1155701b1d8d771f4bd339394a3af2863255c3602f13d5fa51e01dd27"
+    },
+    "jinjing": {
+      "color": "#f8bfc4",
+      "sha256": "819a33f35d998f9dc74933478a11476c2cf2a4ceeece2326f46cdc642a9f095a"
+    }
+  },
   "wuhan": {
     "1": {
       "color": "#00509a",
@@ -337,6 +557,24 @@
     "skyrail": {
       "color": "#087f9f",
       "sha256": "66c41ea3d3647d198b16f30a887055fea8646daab362c6e58a10529265334bfc"
+    }
+  },
+  "guiyang": {
+    "1": {
+      "color": "#6d9f3e",
+      "sha256": "40f9ff1be3e57008e906adc26cc3cef385f41e96f376a98e55229d47881f1b51"
+    },
+    "2": {
+      "color": "#044cd8",
+      "sha256": "83d6c4991c8d15bb3b8ef167920245dcd428dae70beb621fc32ade8e32ca4eb1"
+    },
+    "3": {
+      "color": "#ec5144",
+      "sha256": "637bb0263d464f32672008eea88412e5cb89d92112655a1e819b4c5883adbe3e"
+    },
+    "S1": {
+      "color": "#b050df",
+      "sha256": "e62217593a7787aaad000bc5e193c193e3ce34f3c9e42140766212ca94cf683c"
     }
   }
 }

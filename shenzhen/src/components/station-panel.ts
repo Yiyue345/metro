@@ -53,6 +53,10 @@ export function createStationPanel(
     return traditional ? `${title.replace(/^(\d+)号线/, '$1 号线')} / ${traditional}` : title;
   }
   function closeCard() {
+    const selection = document.getSelection();
+    if (selection?.rangeCount && selection.getRangeAt(0).intersectsNode(card)) {
+      selection.removeAllRanges();
+    }
     card.hidden = true;
     workspace.classList.remove('card-open');
     selected = null;
@@ -135,10 +139,14 @@ export function createStationPanel(
       link.title = operator.company;
       link.setAttribute('aria-label', operator.company);
       link.dataset.operator = operator.id;
-      const image = document.createElement('img');
-      image.src = operator.logo;
-      image.alt = operator.name;
-      link.append(image);
+      if (operator.logo) {
+        const image = document.createElement('img');
+        image.src = operator.logo;
+        image.alt = operator.name;
+        link.append(image);
+      } else {
+        link.textContent = operator.name;
+      }
       return link;
     }));
 

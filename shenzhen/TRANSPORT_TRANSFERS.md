@@ -1,6 +1,6 @@
 # 对外交通换乘标志
 
-站名旁采用透明方框 SVG，方框内部、图形开口及曲线之间均不填白。国铁采用参考图中的红色路徽，高铁采用蓝色 CRH 五条曲线图形，广东城际采用最新参考图中的绿色三条弧带图形，航空与轮渡为黑色。图形按用户参考图用矢量路径重绘，不含位图或参考图中的文字。
+站名旁采用透明方框 SVG，方框内部、图形开口及曲线之间均不填白。国铁采用参考图中的红色路徽，高铁采用蓝色 CRH 五条曲线图形，广东城际采用黑色流线型动车侧面车头图形，航空与轮渡为黑色。图形均以矢量路径绘制，不含位图或参考图中的文字。
 
 `src/data/transport-transfers.json`、`../dongguan/data/transport-transfers.json`、`../kunming/data/transport-transfers.json`、`../nanning/data/transport-transfers.json` 分别维护各城配置：
 
@@ -48,3 +48,7 @@
 - 南宁两处接驳与本地 2026.01 参考图对照；[港铁南宁高铁出行指引](https://www.highspeed.mtr.com.hk/res/pdf/Attraction-Guide-Nanning_sc.pdf)载有南宁东站与地铁 1 号线接驳。太子湾及福海西的出入口邻接关系另与站点地图核对，均以出站步行标注。
 - [广西政协：南凭高铁南崇段开通，南宁站为既有接入车站](https://www.gxzx.gov.cn/index.php?a=show&c=index&catid=22&id=44352&m=content)、[广西自然资源厅：湘桂、南昆、南防为普速铁路](https://dnr.gxzf.gov.cn/xwzx/zrzx/t16081219.shtml)、[国资委：南珠高铁南玉段从南宁东站引出](https://wap.sasac.gov.cn/n2588025/n2588129/c32497172/content.html)。
 - [人民网：南宁车站 2025 年暑运运行图，南宁东站同时办理普速与动车组列车](https://gx.people.com.cn/n2/2025/0701/c179464-41277686-5.html)。
+
+沈阳按[四处接驳记录](../docs/cities/shenyang.md)配置。沈阳站、沈阳北站同时标注国铁和高铁，沈阳南站标注高铁，桃仙机场标注航空。详见 [transport-transfers.json](../shenyang/data/transport-transfers.json)。
+
+大连在大连北站标注国铁和高铁，大连站标注国铁，周水子机场标注航空，港湾广场和旅顺新港标注轮渡。见[接驳配置](../dalian/data/transport-transfers.json)和[大连复核](../docs/cities/dalian.md)。

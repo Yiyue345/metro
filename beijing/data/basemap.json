@@ -1,0 +1,24 @@
+{
+  "base": "https://tiles.versatiles.org",
+  "tileset": "https://tiles.versatiles.org/tiles/osm/tiles.json",
+  "theme": "muted",
+  "attribution": "<a href=\"https://versatiles.org/\">© VersaTiles</a>",
+  "maxZoom": 14,
+  "virtualTransferConnections": {
+    "复兴门": {
+      "x1": 1950.7,
+      "y1": 2196.1,
+      "x2": 1981,
+      "y2": 2180,
+      "kind": "out-of-station"
+    },
+    "广安门内": {
+      "x1": 1958,
+      "y1": 2307,
+      "x2": 1983,
+      "y2": 2298,
+      "kind": "out-of-station",
+      "points": "1958,2307 1961,2302.5 1980,2302.5 1983,2298"
+    }
+  }
+}

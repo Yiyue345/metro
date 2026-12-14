@@ -1,0 +1,63 @@
+{
+  "metro": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/TianjinMetro.svg",
+    "kind": "network-brand-vector",
+    "sourceSHA256": "c115560c2989baa610a91c0bb15f84624fda6d26191fceef9d7572d3c3eef956"
+  },
+  "cscec": {
+    "source": "https://www.cscec.com.cn/images/P020201228373005410587.png",
+    "kind": "related-group-mark",
+    "sourceCrop": [
+      0,
+      0,
+      58,
+      56
+    ],
+    "sourceSHA256": "5c98efcd1c0306cd1e96c0e65145cfe723183c1c55553ae81d5be61ba885d0ba",
+    "note": "Blue square is intrinsic to the CSCEC symbol; transparent 1px padding added."
+  },
+  "crec": {
+    "source": "https://www.crecg.com/uiFramework/commonResource/image/2021053021542376908.png",
+    "kind": "related-group-mark",
+    "sourceCrop": [
+      0,
+      0,
+      57,
+      44
+    ],
+    "sourceSHA256": "4bc28d338bc17ebbfa90f00280ba6a21f76d61e09c1fee8e506c5b954a295489"
+  },
+  "crcc": {
+    "source": "https://upload.wikimedia.org/wikipedia/en/9/94/Crcc_china_logo.png",
+    "kind": "related-group-mark",
+    "sourceCrop": [
+      0,
+      0,
+      290,
+      172
+    ],
+    "sourceSHA256": "b87ff1a950ec0998d9b13acb384870c7699dd2d2120d240f7571ca1c27c5eeb3"
+  },
+  "shenzhou": {
+    "source": "https://www.shenzhou-gaotie.com/gtszgt/lib/newstemplate/static/images/logo.png?v=1.1",
+    "kind": "related-group-mark",
+    "sourceCrop": [
+      0,
+      0,
+      438,
+      286
+    ],
+    "sourceSHA256": "4a33934bc7ecf72bbdde9812f01c712cf8e766b7bffc5a11674bbb63c8b90f93"
+  },
+  "cccc": {
+    "source": "https://en.ccccltd.cn/images/ZJJTlogo.svg",
+    "kind": "related-group-mark",
+    "sourceCrop": [
+      0,
+      0,
+      53,
+      55
+    ],
+    "sourceSHA256": "488b2eff7ab932c11a5815975539d8b47b44bbeb4a68d89839e3451d804a59b9"
+  }
+}

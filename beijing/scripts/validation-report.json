@@ -1,0 +1,156 @@
+{
+  "lines": 28,
+  "operatingStations": 423,
+  "sourceStations": 424,
+  "coordinates": 424,
+  "operatingStationCalls": 540,
+  "suspended": 1,
+  "intervalCount": 516,
+  "paths": 31,
+  "bezierCurves": 2419,
+  "capsuleContactOccurrences": 193,
+  "measuredStems": 1003,
+  "stemCount": 1032,
+  "maxStationDistance": 0,
+  "maxCenterDistance": 12.4584,
+  "maxTangentAngle": 0.0316,
+  "geographicResidualMeters": {
+    "median": 47.037,
+    "p95": 142.127,
+    "max": 277.445
+  },
+  "inset": {
+    "mainEdge": [
+      2745,
+      3999
+    ],
+    "insetEdge": [
+      348.5,
+      1648
+    ],
+    "terminal": [
+      386.9,
+      1792.1
+    ],
+    "airportTarget": [
+      2897.263429007271,
+      4653.79125472356
+    ],
+    "target": [
+      2897.263429007271,
+      4653.79125472356
+    ],
+    "transform": {
+      "scale": 3.865,
+      "offset": [
+        1401.894929007271,
+        -2272.6752452764404
+      ]
+    },
+    "fitRows": 41,
+    "insetFitRmse": 0.717,
+    "insetStart": [
+      2748.847429007271,
+      4096.84475472356
+    ],
+    "seamResiduals": [
+      0.815,
+      2.866
+    ],
+    "bridgeNodes": 11,
+    "validation": "Inset scale fitted to the bend in OSM relation 10136949. Seam residuals are horizontal distances to that track in main-map pixels."
+  },
+  "daxingMaxTrackOffset": 3.705,
+  "minimumLabelGap": 5.2,
+  "sharpTurns": [
+    {
+      "id": "capital-airport",
+      "path": 0,
+      "arc": 104,
+      "point": [
+        2334.308,
+        1979.547
+      ],
+      "angle": 34.388
+    },
+    {
+      "id": "6",
+      "path": 0,
+      "arc": 62,
+      "point": [
+        3877.176,
+        2239.397
+      ],
+      "angle": 31.056
+    },
+    {
+      "id": "6",
+      "path": 0,
+      "arc": 1830,
+      "point": [
+        2195.364,
+        2083.489
+      ],
+      "angle": 28.972
+    }
+  ],
+  "labelConflicts": [],
+  "labelDistanceP95": 16.76,
+  "geometry": {
+    "stations": 236,
+    "windows": 1501,
+    "maxStationDeviation": 1.224,
+    "maxStraightJitter": 1.8,
+    "stationWarnings": [],
+    "jitterWarnings": []
+  },
+  "visibleBandCoverage": 0.993,
+  "weakIntervals": [
+    {
+      "line": "6",
+      "from": "东四",
+      "to": "南锣鼓巷",
+      "supported": 50,
+      "total": 57,
+      "longest": 7,
+      "miss": [
+        2866,
+        2086
+      ]
+    },
+    {
+      "line": "6",
+      "from": "苹果园",
+      "to": "金安桥",
+      "supported": 31,
+      "total": 38,
+      "longest": 7,
+      "miss": [
+        1713,
+        2093
+      ]
+    },
+    {
+      "line": "changping",
+      "from": "西二旗",
+      "to": "清河站",
+      "supported": 36,
+      "total": 43,
+      "longest": 7,
+      "miss": [
+        2398,
+        1337
+      ]
+    }
+  ],
+  "virtualTransfers": 2,
+  "operatorsWithLogo": [
+    "beijing-subway",
+    "mtr-beijing",
+    "beijing-rail",
+    "beijing-tram"
+  ],
+  "operatorsWithoutLogo": [
+    "capital-metro"
+  ]
+}

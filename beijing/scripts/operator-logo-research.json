@@ -1,0 +1,23 @@
+{
+  "beijing-subway": {
+    "source": "https://www.bjsubway.com/favicon.ico",
+    "treatment": "BSD logo from transparent PNG supplied as favicon"
+  },
+  "mtr-beijing": {
+    "source": "https://www.mtr.bj.cn/mtr-logo.png",
+    "treatment": "Official 128×128 transparent MTR emblem"
+  },
+  "beijing-tram": {
+    "source": "https://www.bjbus.com/home/images/logo.jpg?20170713102916",
+    "treatment": "Beijing Public Transport parent brand. Cropped isolated glyph and removed white JPEG matte."
+  },
+  "beijing-rail": {
+    "source": "https://www.bii.com.cn/file/2024/08/01/1722479674696.png",
+    "sourcePage": "https://www.bjmoa.cn/",
+    "treatment": "Pure 京投 BII mark used on its subsidiary website, isolated and tinted dark blue for clarity."
+  },
+  "capital-metro": {
+    "source": "https://gzw.beijing.gov.cn/gzdj/sgzwdwxcgz2/202112/t20211231_2579906.html",
+    "treatment": "Operator identified. A separately attributable company glyph has not been verified."
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "edition": "2026.12",
+  "reference": "https://finance.sina.com.cn/jjxw/2026-11-26/doc-inkaappc3638777.shtml",
+  "image": "https://n.sinaimg.cn/spider20261126/110/w1080h1430/20261126/e786-bc5670360683fb315b02884d7cc1464e.png",
+  "method": "按天津交通运输 11 月 26 日线网图端点牌复绘；底色取各标牌内部众数。2、10、津静线白字加深色描边。字形用 Noto Sans SC Bold 等比例排版。",
+  "lines": [
+    {
+      "id": "1",
+      "name": "1号线",
+      "background": "#c62026",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        98,
+        318
+      ]
+    },
+    {
+      "id": "2",
+      "name": "2号线",
+      "background": "#eadd39",
+      "foreground": "#ffffff",
+      "outline": true,
+      "sampleOrigin": [
+        37,
+        581
+      ]
+    },
+    {
+      "id": "3",
+      "name": "3号线",
+      "background": "#00abcd",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        629,
+        239
+      ]
+    },
+    {
+      "id": "4",
+      "name": "4号线",
+      "background": "#007e46",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        134,
+        202
+      ]
+    },
+    {
+      "id": "5",
+      "name": "5号线",
+      "background": "#e76e25",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        318,
+        204
+      ]
+    },
+    {
+      "id": "6",
+      "name": "6号线",
+      "background": "#ad3f88",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        827,
+        440
+      ]
+    },
+    {
+      "id": "7",
+      "name": "7号线",
+      "background": "#b9864f",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        302,
+        564
+      ]
+    },
+    {
+      "id": "8",
+      "name": "8号线",
+      "background": "#714993",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        51,
+        703
+      ]
+    },
+    {
+      "id": "9",
+      "name": "9号线",
+      "background": "#005aab",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        993,
+        677
+      ]
+    },
+    {
+      "id": "10",
+      "name": "10号线",
+      "background": "#bed631",
+      "foreground": "#ffffff",
+      "outline": true,
+      "sampleOrigin": [
+        637,
+        564
+      ]
+    },
+    {
+      "id": "11",
+      "name": "11号线",
+      "background": "#004584",
+      "foreground": "#ffffff",
+      "outline": false,
+      "sampleOrigin": [
+        243,
+        824
+      ]
+    },
+    {
+      "id": "jinjing",
+      "name": "津静线",
+      "background": "#f8bfc4",
+      "foreground": "#ffffff",
+      "outline": true,
+      "sampleOrigin": [
+        154,
+        1245
+      ]
+    },
+    {
+      "id": "z4",
+      "name": "Z4线",
+      "background": "#a57fb2",
+      "foreground": "#ffffff",
+      "source": "source-plain.jpg",
+      "note": "编号沿用项目参考图；线路资料记载 Pantone 521 C，采用屏幕近似色。11 月线网图注 7 未收录 Z4，尚未取得可量测的实物线徽。",
+      "colorSource": "https://zh.wikipedia.org/wiki/天津轨道交通Z4线",
+      "colorConversion": "https://columbiaomnistudio.com/pages/graphicscolors2"
+    }
+  ]
+}

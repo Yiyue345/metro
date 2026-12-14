@@ -1,7 +1,9 @@
 import { shenzhenDataset, type MetroCityDataset, type Coordinate } from './metro-city';
+import { beijingDataset } from './beijing-city';
 import { dongguanDataset } from './dongguan-city';
 import { hangzhouDataset } from './hangzhou-city';
 import { shaoxingDataset } from './shaoxing-city';
+import { tianjinDataset } from './tianjin-city';
 import { hongkongContext } from './hongkong-context';
 import { registerDiagram } from './map-registration.mjs';
 import { networkBounds } from './neighbor-navigation.mjs';
@@ -17,6 +19,8 @@ export interface NeighborCity {
 
 // Only maintained city pages supply navigable neighbors.
 export function neighboringDatasets(id: string): MetroCityDataset[] {
+  if (id === 'beijing') return [tianjinDataset];
+  if (id === 'tianjin') return [beijingDataset];
   if (id === 'shenzhen') return [dongguanDataset];
   if (id === 'dongguan') return [shenzhenDataset];
   if (id === 'hangzhou') return [shaoxingDataset];

@@ -1,0 +1,69 @@
+{
+  "operators": [
+    {
+      "id": "beijing-subway",
+      "name": "北京地铁",
+      "company": "北京市地铁运营有限公司",
+      "url": "https://www.bjsubway.com/",
+      "logo": "/beijing/operators/beijing-subway.png"
+    },
+    {
+      "id": "mtr-beijing",
+      "name": "京港地铁",
+      "company": "北京京港地铁有限公司",
+      "url": "https://www.mtr.bj.cn/",
+      "logo": "/beijing/operators/mtr-beijing.png"
+    },
+    {
+      "id": "beijing-rail",
+      "name": "北京轨道运营",
+      "company": "北京市轨道交通运营管理有限公司",
+      "url": "https://www.bjmoa.cn/",
+      "logo": "/beijing/operators/beijing-rail.png"
+    },
+    {
+      "id": "capital-metro",
+      "name": "京城地铁",
+      "company": "北京京城地铁有限公司",
+      "url": "https://www.bse.cn/disclosure/2026/2026-03-19/634634e452d141b9b8fc8d292920411f.pdf",
+      "logo": ""
+    },
+    {
+      "id": "beijing-tram",
+      "name": "北京公交有轨电车",
+      "company": "北京公交有轨电车有限公司",
+      "url": "https://www.bjbus.com/",
+      "logo": "/beijing/operators/beijing-tram.png"
+    }
+  ],
+  "lines": {
+    "1": "beijing-subway",
+    "2": "beijing-subway",
+    "3": "beijing-subway",
+    "4": "mtr-beijing",
+    "5": "beijing-subway",
+    "6": "beijing-subway",
+    "7": "beijing-subway",
+    "8": "beijing-subway",
+    "9": "beijing-subway",
+    "10": "beijing-subway",
+    "11": "beijing-subway",
+    "12": "beijing-subway",
+    "13": "beijing-subway",
+    "14": "mtr-beijing",
+    "15": "beijing-subway",
+    "16": "mtr-beijing",
+    "17": "mtr-beijing",
+    "18": "beijing-subway",
+    "19": "beijing-rail",
+    "s1": "beijing-subway",
+    "changping": "beijing-subway",
+    "fangshan": "beijing-subway",
+    "yanfang": "beijing-rail",
+    "yizhuang": "beijing-subway",
+    "xijiao": "beijing-tram",
+    "t1": "beijing-tram",
+    "daxing-airport": "beijing-rail",
+    "capital-airport": "capital-metro"
+  }
+}

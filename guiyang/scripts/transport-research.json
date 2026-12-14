@@ -1,0 +1,100 @@
+{
+  "asOf": "2026-12-14",
+  "scope": "仅绘地铁 1、2、3、S1。国铁和机场仅作为站名旁接驳信息，不纳入地铁拓扑、里程和到访统计；铁路按实际接入线分类，不按车次分类。",
+  "operators": {
+    "metro": {
+      "lines": [
+        "1",
+        "2"
+      ],
+      "note": "贵阳地铁公开声明明确负责 1、2 号线。原图为透明 PNG，不含公司字样。",
+      "sources": [
+        "https://movement.gzstv.com/news/detail/R82m6/",
+        "https://movement.gzstv.com/news/detail/JJLKP/"
+      ],
+      "logo": "https://upload.wikimedia.org/wikipedia/zh/c/ce/GuiyangMetro.png"
+    },
+    "three": {
+      "lines": [
+        "3"
+      ],
+      "note": "中国中铁牵头、中铁开投建设运营，项目公司下设运营分公司。采用中国中铁 CREC 标志。",
+      "sources": [
+        "https://www.crecg.com/web/xwzx61/zfgsdt39/2025021110093074943/index.html",
+        "https://jy.tfswufe.edu.cn/home/index/employDetail/mcit/MDAwMDAwMDAwMJG6n3_Ed6imi4qQsMOen5iK0NS6s3bRoslkzdGLeKKvjqaBh8WefduOpIyww6Bs1ZC6mdOzhtGnsnOeow.html",
+        "https://cscl.cbpt.cnki.net/portal/journal/portal/client/paper/132833a28be27fff86b87b068d7b377f"
+      ],
+      "logo": "dalian/public/operators/crec.png"
+    },
+    "s1": {
+      "lines": [
+        "S1"
+      ],
+      "note": "PPP 项目公司为贵阳畅达轨道交通建设有限责任公司，铁建交运集团负责实际运营管理。与天津 8 号线为同一运营主体，复用 CRCC 标志。",
+      "sources": [
+        "https://school.gxjy.sdei.edu.cn/sdjtu/jiuye/zhaopingg/detail/6810",
+        "https://szb.eyesnews.cn/pc/cont/202502/27/content_146793.html",
+        "https://szb.eyesnews.cn/pc/cont/202502/20/content_146329.html"
+      ],
+      "logo": "tianjin/public/operators/crcc.png"
+    }
+  },
+  "transfers": [
+    {
+      "stations": [
+        "老湾塘",
+        "花溪南站"
+      ],
+      "note": "金阳站距老湾塘 B 口约 100 米，国铁花溪南站距地铁花溪南站约 800 米；两处均须出站步行。",
+      "sources": [
+        "https://www.gzstv.com/a/8aa585328aed43dd85a307245e0d4cc3",
+        "https://gz.people.com.cn/n2/2021/0820/c194849-34876034.html"
+      ]
+    },
+    {
+      "stations": [
+        "贵阳北站"
+      ],
+      "note": "站内通道换乘。贵开铁路为设计时速 160 公里的国铁一级铁路，另接入沪昆、贵广高铁。",
+      "sources": [
+        "https://www.gzstv.com/a/bf34e5a269ae4076b8673ca9fc5369b8",
+        "https://www.crecg.com/web/xwzx61/zfgsdt39/2025021110085255268/index.html",
+        "https://china-emu.cn/RailRoads/Station/?Station=贵阳北"
+      ]
+    },
+    {
+      "stations": [
+        "贵阳火车站"
+      ],
+      "note": "经 B 口站前广场步行至贵阳站，除既有沪昆铁路外贵广铁路亦经此站。",
+      "sources": [
+        "https://www.gzstv.com/a/bf34e5a269ae4076b8673ca9fc5369b8",
+        "https://www.crsc.com.cn/g1274.aspx",
+        "https://ggzy.qingdao.gov.cn/PortalQDManage/ShareResources/DowloadFile?keyvalue=838eb51b-c6fd-4d8f-97a0-641f8210a374#page=2"
+      ]
+    },
+    {
+      "stations": [
+        "龙洞堡机场"
+      ],
+      "note": "地铁站可经通道抵达机场航站楼及贵广高铁龙洞堡站。",
+      "sources": [
+        "https://www.gzstv.com/a/bf34e5a269ae4076b8673ca9fc5369b8",
+        "https://china-emu.cn/RailRoads/Station/?Station=龙洞堡",
+        "https://www.ctdsb.net/c1666_202404/2106824.html"
+      ]
+    },
+    {
+      "stations": [
+        "贵安"
+      ],
+      "note": "换乘通道通往国铁贵安站，含西南环线与沪昆高铁；2023 年已有沪昆高铁列车停靠，2025 年高架候车厅扩建工程投用。",
+      "sources": [
+        "https://www.gzstv.com/a/e7bdaa0cc42548cbb6017e3d4fa28534",
+        "https://gz.people.com.cn/n2/2021/0820/c194849-34876034.html",
+        "https://gz.people.com.cn/n2/2025/0106/c371796-41098979.html",
+        "https://www.gzstv.com/a/f959a12f4f914873a0e71df908624448"
+      ]
+    }
+  ]
+}

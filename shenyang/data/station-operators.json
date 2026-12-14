@@ -1,0 +1,9 @@
+{
+  "operators": [{
+    "id": "shenyang-metro",
+    "name": "沈阳地铁",
+    "company": "沈阳地铁集团有限公司运营分公司",
+    "url": "https://www.symtc.com/",
+    "logo": "/shenyang/operators/metro.png"
+  }]
+}

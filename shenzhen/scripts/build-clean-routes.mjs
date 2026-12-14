@@ -13,10 +13,26 @@ const { values: options } = parseArgs({
 const samples = JSON.parse(readFileSync(new URL('./route-polylines.json', import.meta.url), 'utf8'));
 const routesUrl = new URL('../src/data/route-paths.json', import.meta.url);
 const routes = JSON.parse(readFileSync(routesUrl, 'utf8'));
-const corridors = Object.fromEntries(Object.entries(samples).map(([id, points]) => [id, simplify(points)]));
+function fitBands(input, reviewDirectory) {
+  const args = ['-B', '-X', 'utf8', fileURLToPath(new URL('./center-route-bands.py', import.meta.url))];
+  if (reviewDirectory) args.push('--review-dir', reviewDirectory);
+  const fit = spawnSync(process.env.SHENZHEN_ROUTE_PYTHON ?? 'python', args, {
+    input: JSON.stringify(input), encoding: 'utf8', maxBuffer: 8 * 1024 * 1024,
+  });
+  if (fit.error) throw fit.error;
+  if (fit.status !== 0) throw new Error(fit.stderr.trim() || 'Centerline fitting failed');
+  return JSON.parse(fit.stdout);
+}
+
 const sections = JSON.parse(readFileSync(new URL('../src/data/route-straight-sections.json', import.meta.url), 'utf8'));
 const coverage = JSON.parse(readFileSync(new URL('./route-tracing-report.json', import.meta.url), 'utf8'));
+const lines = coverage.map(({ id, stationCoverage }) => ({
+  id, stationCoverage, color: routes.find(route => route.id === id).color,
+}));
+const centered = fitBands({ traces: samples, lines });
+const corridors = Object.fromEntries(Object.entries(centered).map(([id, points]) => [id, simplify(points, 1.25)]));
 for (const section of sections) {
+  if (section.followReferenceBends) continue;
   const anchors = coverage.find(route => route.id === section.lineId).stationCoverage;
   const points = corridors[section.lineId];
   const ends = [section.from, section.to].map(name => {
@@ -34,15 +50,7 @@ const inputs = Object.fromEntries(reviewedStations.map(([id, name]) => {
 }));
 // Fit on the rounded curves so simplification and corner trimming cannot
 // discard the independently measured centerline on either side of a capsule.
-const args = ['-B', '-X', 'utf8', fileURLToPath(new URL('./center-route-bands.py', import.meta.url))];
-if (options['review-dir']) args.push('--review-dir', options['review-dir']);
-const fit = spawnSync(process.env.SHENZHEN_ROUTE_PYTHON ?? 'python', args, {
-  input: JSON.stringify(inputs),
-  encoding: 'utf8',
-});
-if (fit.error) throw fit.error;
-if (fit.status !== 0) throw new Error(fit.stderr.trim() || `Centerline fitting exited with ${fit.status ?? fit.signal}`);
-const refined = JSON.parse(fit.stdout);
+const refined = fitBands(inputs, options['review-dir']);
 for (const [id, name] of reviewedStations) {
   segments[id] = refined[id].segments;
   for (const { rows, p90 } of refined[id].stats) {

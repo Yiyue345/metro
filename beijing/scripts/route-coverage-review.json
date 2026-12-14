@@ -1,0 +1,4316 @@
+{
+  "sample": "1.7 px, transverse color search ±5 px, station outer edge +7 px omitted",
+  "weak": [
+    {
+      "line": "6",
+      "from": "东四",
+      "to": "南锣鼓巷",
+      "supported": 50,
+      "total": 57,
+      "longest": 7,
+      "miss": [
+        2866,
+        2086
+      ]
+    },
+    {
+      "line": "6",
+      "from": "苹果园",
+      "to": "金安桥",
+      "supported": 31,
+      "total": 38,
+      "longest": 7,
+      "miss": [
+        1713,
+        2093
+      ]
+    },
+    {
+      "line": "changping",
+      "from": "西二旗",
+      "to": "清河站",
+      "supported": 36,
+      "total": 43,
+      "longest": 7,
+      "miss": [
+        2398,
+        1337
+      ]
+    }
+  ],
+  "intervals": [
+    {
+      "line": "1",
+      "from": "苹果园",
+      "to": "古城",
+      "supported": 69,
+      "total": 69,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "古城",
+      "to": "八角游乐园",
+      "supported": 57,
+      "total": 57,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "八角游乐园",
+      "to": "八宝山",
+      "supported": 53,
+      "total": 53,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "八宝山",
+      "to": "玉泉路",
+      "supported": 37,
+      "total": 37,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "玉泉路",
+      "to": "五棵松",
+      "supported": 48,
+      "total": 48,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "五棵松",
+      "to": "万寿路",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "万寿路",
+      "to": "公主坟",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "公主坟",
+      "to": "军事博物馆",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "军事博物馆",
+      "to": "木樨地",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "木樨地",
+      "to": "南礼士路",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "南礼士路",
+      "to": "复兴门",
+      "supported": 0,
+      "total": 0,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "复兴门",
+      "to": "西单",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "西单",
+      "to": "天安门西",
+      "supported": 38,
+      "total": 38,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "天安门西",
+      "to": "天安门东",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "天安门东",
+      "to": "王府井",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "王府井",
+      "to": "东单",
+      "supported": 3,
+      "total": 3,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "东单",
+      "to": "建国门",
+      "supported": 37,
+      "total": 37,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "建国门",
+      "to": "永安里",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "永安里",
+      "to": "国贸",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "国贸",
+      "to": "大望路",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "大望路",
+      "to": "四惠",
+      "supported": 40,
+      "total": 40,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "四惠",
+      "to": "四惠东",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "四惠东",
+      "to": "高碑店",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "高碑店",
+      "to": "传媒大学",
+      "supported": 51,
+      "total": 51,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "传媒大学",
+      "to": "双桥",
+      "supported": 53,
+      "total": 53,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "双桥",
+      "to": "管庄",
+      "supported": 58,
+      "total": 58,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "管庄",
+      "to": "八里桥",
+      "supported": 50,
+      "total": 50,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "八里桥",
+      "to": "通州北苑",
+      "supported": 46,
+      "total": 46,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "通州北苑",
+      "to": "果园",
+      "supported": 36,
+      "total": 36,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "果园",
+      "to": "九棵树",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "九棵树",
+      "to": "梨园",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "梨园",
+      "to": "临河里",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "临河里",
+      "to": "土桥",
+      "supported": 14,
+      "total": 14,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "土桥",
+      "to": "花庄",
+      "supported": 71,
+      "total": 71,
+      "longest": 0
+    },
+    {
+      "line": "1",
+      "from": "花庄",
+      "to": "环球度假区",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "积水潭",
+      "to": "鼓楼大街",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "鼓楼大街",
+      "to": "安定门",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "安定门",
+      "to": "雍和宫",
+      "supported": 9,
+      "total": 9,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "雍和宫",
+      "to": "东直门",
+      "supported": 61,
+      "total": 61,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "东直门",
+      "to": "东四十条",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "东四十条",
+      "to": "朝阳门",
+      "supported": 22,
+      "total": 22,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "朝阳门",
+      "to": "建国门",
+      "supported": 49,
+      "total": 49,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "建国门",
+      "to": "北京站",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "北京站",
+      "to": "崇文门",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "崇文门",
+      "to": "前门",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "前门",
+      "to": "和平门",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "和平门",
+      "to": "宣武门",
+      "supported": 14,
+      "total": 14,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "宣武门",
+      "to": "长椿街",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "长椿街",
+      "to": "复兴门",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "复兴门",
+      "to": "阜成门",
+      "supported": 48,
+      "total": 48,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "阜成门",
+      "to": "车公庄",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "车公庄",
+      "to": "西直门",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "2",
+      "from": "西直门",
+      "to": "积水潭",
+      "supported": 49,
+      "total": 49,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "东四十条",
+      "to": "工人体育场",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "工人体育场",
+      "to": "团结湖",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "团结湖",
+      "to": "朝阳公园",
+      "supported": 34,
+      "total": 34,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "朝阳公园",
+      "to": "石佛营",
+      "supported": 49,
+      "total": 49,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "石佛营",
+      "to": "朝阳站",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "朝阳站",
+      "to": "姚家园",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "姚家园",
+      "to": "东坝南",
+      "supported": 70,
+      "total": 70,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "东坝南",
+      "to": "东坝",
+      "supported": 36,
+      "total": 36,
+      "longest": 0
+    },
+    {
+      "line": "3",
+      "from": "东坝",
+      "to": "东坝北",
+      "supported": 42,
+      "total": 42,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "天宫院",
+      "to": "生物医药基地",
+      "supported": 53,
+      "total": 53,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "生物医药基地",
+      "to": "义和庄",
+      "supported": 92,
+      "total": 92,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "义和庄",
+      "to": "黄村火车站",
+      "supported": 55,
+      "total": 55,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "黄村火车站",
+      "to": "黄村西大街",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "黄村西大街",
+      "to": "清源路",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "清源路",
+      "to": "枣园",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "枣园",
+      "to": "高米店南",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "高米店南",
+      "to": "高米店北",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "高米店北",
+      "to": "西红门",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "西红门",
+      "to": "新宫",
+      "supported": 165,
+      "total": 165,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "新宫",
+      "to": "公益西桥",
+      "supported": 84,
+      "total": 84,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "公益西桥",
+      "to": "角门西",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "角门西",
+      "to": "马家堡",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "马家堡",
+      "to": "北京南站",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "北京南站",
+      "to": "陶然亭",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "陶然亭",
+      "to": "菜市口",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "菜市口",
+      "to": "宣武门",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "宣武门",
+      "to": "西单",
+      "supported": 15,
+      "total": 15,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "西单",
+      "to": "灵境胡同",
+      "supported": 21,
+      "total": 21,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "灵境胡同",
+      "to": "西四",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "西四",
+      "to": "平安里",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "平安里",
+      "to": "新街口",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "新街口",
+      "to": "西直门",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "西直门",
+      "to": "动物园",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "动物园",
+      "to": "国家图书馆",
+      "supported": 34,
+      "total": 34,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "国家图书馆",
+      "to": "魏公村",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "魏公村",
+      "to": "人民大学",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "人民大学",
+      "to": "海淀黄庄",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "海淀黄庄",
+      "to": "中关村",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "中关村",
+      "to": "北京大学东门",
+      "supported": 14,
+      "total": 14,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "北京大学东门",
+      "to": "圆明园",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "圆明园",
+      "to": "西苑",
+      "supported": 50,
+      "total": 50,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "西苑",
+      "to": "北宫门",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "4",
+      "from": "北宫门",
+      "to": "安河桥北",
+      "supported": 38,
+      "total": 38,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "宋家庄",
+      "to": "刘家窑",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "刘家窑",
+      "to": "蒲黄榆",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "蒲黄榆",
+      "to": "天坛东门",
+      "supported": 51,
+      "total": 51,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "天坛东门",
+      "to": "磁器口",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "磁器口",
+      "to": "崇文门",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "崇文门",
+      "to": "东单",
+      "supported": 13,
+      "total": 13,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "东单",
+      "to": "灯市口",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "灯市口",
+      "to": "东四",
+      "supported": 14,
+      "total": 14,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "东四",
+      "to": "张自忠路",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "张自忠路",
+      "to": "北新桥",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "北新桥",
+      "to": "雍和宫",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "雍和宫",
+      "to": "和平里北街",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "和平里北街",
+      "to": "和平西桥",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "和平西桥",
+      "to": "惠新西街南口",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "惠新西街南口",
+      "to": "惠新西街北口",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "惠新西街北口",
+      "to": "大屯路东",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "大屯路东",
+      "to": "北苑路北",
+      "supported": 97,
+      "total": 97,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "北苑路北",
+      "to": "立水桥南",
+      "supported": 34,
+      "total": 34,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "立水桥南",
+      "to": "立水桥",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "立水桥",
+      "to": "天通苑南",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "天通苑南",
+      "to": "天通苑",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "5",
+      "from": "天通苑",
+      "to": "天通苑北",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "潞阳",
+      "to": "潞城",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "潞城",
+      "to": "东夏园",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "东夏园",
+      "to": "郝家府",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "郝家府",
+      "to": "北运河东",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "北运河东",
+      "to": "北运河西",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "北运河西",
+      "to": "通运门",
+      "supported": 40,
+      "total": 40,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "通运门",
+      "to": "通州北关",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "通州北关",
+      "to": "物资学院路",
+      "supported": 83,
+      "total": 83,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "物资学院路",
+      "to": "草房",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "草房",
+      "to": "常营",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "常营",
+      "to": "黄渠",
+      "supported": 49,
+      "total": 49,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "黄渠",
+      "to": "褡裢坡",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "褡裢坡",
+      "to": "青年路",
+      "supported": 122,
+      "total": 122,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "青年路",
+      "to": "十里堡",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "十里堡",
+      "to": "金台路",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "金台路",
+      "to": "呼家楼",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "呼家楼",
+      "to": "东大桥",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "东大桥",
+      "to": "朝阳门",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "朝阳门",
+      "to": "东四",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "东四",
+      "to": "南锣鼓巷",
+      "supported": 50,
+      "total": 57,
+      "longest": 7,
+      "miss": [
+        2866,
+        2086
+      ]
+    },
+    {
+      "line": "6",
+      "from": "南锣鼓巷",
+      "to": "北海北",
+      "supported": 34,
+      "total": 34,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "北海北",
+      "to": "平安里",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "平安里",
+      "to": "车公庄",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "车公庄",
+      "to": "车公庄西",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "车公庄西",
+      "to": "二里沟",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "二里沟",
+      "to": "白石桥南",
+      "supported": 8,
+      "total": 8,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "白石桥南",
+      "to": "花园桥",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "花园桥",
+      "to": "慈寿寺",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "慈寿寺",
+      "to": "海淀五路居",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "海淀五路居",
+      "to": "田村",
+      "supported": 65,
+      "total": 65,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "田村",
+      "to": "廖公庄",
+      "supported": 69,
+      "total": 69,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "廖公庄",
+      "to": "西黄村",
+      "supported": 45,
+      "total": 45,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "西黄村",
+      "to": "杨庄",
+      "supported": 49,
+      "total": 49,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "杨庄",
+      "to": "苹果园",
+      "supported": 14,
+      "total": 14,
+      "longest": 0
+    },
+    {
+      "line": "6",
+      "from": "苹果园",
+      "to": "金安桥",
+      "supported": 31,
+      "total": 38,
+      "longest": 7,
+      "miss": [
+        1713,
+        2093
+      ]
+    },
+    {
+      "line": "s1",
+      "from": "苹果园",
+      "to": "金安桥",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "s1",
+      "from": "金安桥",
+      "to": "四道桥",
+      "supported": 85,
+      "total": 85,
+      "longest": 0
+    },
+    {
+      "line": "s1",
+      "from": "四道桥",
+      "to": "桥户营",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "s1",
+      "from": "桥户营",
+      "to": "上岸",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "s1",
+      "from": "上岸",
+      "to": "栗园庄",
+      "supported": 22,
+      "total": 22,
+      "longest": 0
+    },
+    {
+      "line": "s1",
+      "from": "栗园庄",
+      "to": "小园",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "s1",
+      "from": "小园",
+      "to": "石厂",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "环球度假区",
+      "to": "花庄",
+      "supported": 49,
+      "total": 49,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "花庄",
+      "to": "高楼金",
+      "supported": 36,
+      "total": 36,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "高楼金",
+      "to": "群芳",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "群芳",
+      "to": "万盛东",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "万盛东",
+      "to": "万盛西",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "万盛西",
+      "to": "黑庄户",
+      "supported": 92,
+      "total": 92,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "黑庄户",
+      "to": "郎辛庄",
+      "supported": 70,
+      "total": 70,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "郎辛庄",
+      "to": "黄厂",
+      "supported": 46,
+      "total": 46,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "黄厂",
+      "to": "焦化厂",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "焦化厂",
+      "to": "双合",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "双合",
+      "to": "垡头",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "垡头",
+      "to": "欢乐谷景区",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "欢乐谷景区",
+      "to": "南楼梓庄",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "南楼梓庄",
+      "to": "化工",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "化工",
+      "to": "百子湾",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "百子湾",
+      "to": "大郊亭",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "大郊亭",
+      "to": "九龙山",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "九龙山",
+      "to": "双井",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "双井",
+      "to": "广渠门外",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "广渠门外",
+      "to": "广渠门内",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "广渠门内",
+      "to": "磁器口",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "磁器口",
+      "to": "桥湾",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "桥湾",
+      "to": "珠市口",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "珠市口",
+      "to": "虎坊桥",
+      "supported": 22,
+      "total": 27,
+      "longest": 3,
+      "miss": [
+        2775,
+        2300
+      ]
+    },
+    {
+      "line": "7",
+      "from": "虎坊桥",
+      "to": "菜市口",
+      "supported": 13,
+      "total": 13,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "菜市口",
+      "to": "广安门内",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "广安门内",
+      "to": "达官营",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "达官营",
+      "to": "湾子",
+      "supported": 3,
+      "total": 3,
+      "longest": 0
+    },
+    {
+      "line": "7",
+      "from": "湾子",
+      "to": "北京西站",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "瀛海",
+      "to": "德茂",
+      "supported": 37,
+      "total": 37,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "德茂",
+      "to": "五福堂",
+      "supported": 59,
+      "total": 59,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "五福堂",
+      "to": "火箭万源",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "火箭万源",
+      "to": "东高地",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "东高地",
+      "to": "和义",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "和义",
+      "to": "大红门南",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "大红门南",
+      "to": "大红门",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "大红门",
+      "to": "海户屯",
+      "supported": 10,
+      "total": 10,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "海户屯",
+      "to": "木樨园",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "木樨园",
+      "to": "永定门外",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "永定门外",
+      "to": "天桥",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "天桥",
+      "to": "珠市口",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "珠市口",
+      "to": "前门",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "前门",
+      "to": "王府井",
+      "supported": 41,
+      "total": 45,
+      "longest": 4,
+      "miss": [
+        2828,
+        2235
+      ]
+    },
+    {
+      "line": "8",
+      "from": "王府井",
+      "to": "金鱼胡同",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "金鱼胡同",
+      "to": "中国美术馆",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "中国美术馆",
+      "to": "南锣鼓巷",
+      "supported": 38,
+      "total": 38,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "南锣鼓巷",
+      "to": "什刹海",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "什刹海",
+      "to": "鼓楼大街",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "鼓楼大街",
+      "to": "安德里北街",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "安德里北街",
+      "to": "安华桥",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "安华桥",
+      "to": "北土城",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "北土城",
+      "to": "奥体中心",
+      "supported": 22,
+      "total": 22,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "奥体中心",
+      "to": "奥林匹克公园",
+      "supported": 48,
+      "total": 48,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "奥林匹克公园",
+      "to": "森林公园南门",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "森林公园南门",
+      "to": "林萃桥",
+      "supported": 85,
+      "total": 85,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "林萃桥",
+      "to": "永泰庄",
+      "supported": 79,
+      "total": 79,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "永泰庄",
+      "to": "西小口",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "西小口",
+      "to": "育新",
+      "supported": 37,
+      "total": 37,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "育新",
+      "to": "霍营",
+      "supported": 47,
+      "total": 51,
+      "longest": 4,
+      "miss": [
+        2612,
+        1174
+      ]
+    },
+    {
+      "line": "8",
+      "from": "霍营",
+      "to": "回龙观东大街",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "回龙观东大街",
+      "to": "平西府",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "平西府",
+      "to": "育知路",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "8",
+      "from": "育知路",
+      "to": "朱辛庄",
+      "supported": 71,
+      "total": 71,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "郭公庄",
+      "to": "丰台科技园",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "丰台科技园",
+      "to": "科怡路",
+      "supported": 13,
+      "total": 13,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "科怡路",
+      "to": "丰台南路",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "丰台南路",
+      "to": "丰台东大街",
+      "supported": 46,
+      "total": 46,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "丰台东大街",
+      "to": "七里庄",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "七里庄",
+      "to": "六里桥",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "六里桥",
+      "to": "六里桥东",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "六里桥东",
+      "to": "北京西站",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "北京西站",
+      "to": "军事博物馆",
+      "supported": 30,
+      "total": 33,
+      "longest": 3,
+      "miss": [
+        2441,
+        2207
+      ]
+    },
+    {
+      "line": "9",
+      "from": "军事博物馆",
+      "to": "白堆子",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "白堆子",
+      "to": "白石桥南",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "9",
+      "from": "白石桥南",
+      "to": "国家图书馆",
+      "supported": 28,
+      "total": 31,
+      "longest": 3,
+      "miss": [
+        2466,
+        1993
+      ]
+    },
+    {
+      "line": "10",
+      "from": "巴沟",
+      "to": "苏州街",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "苏州街",
+      "to": "海淀黄庄",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "海淀黄庄",
+      "to": "知春里",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "知春里",
+      "to": "知春路",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "知春路",
+      "to": "西土城",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "西土城",
+      "to": "牡丹园",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "牡丹园",
+      "to": "健德门",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "健德门",
+      "to": "北土城",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "北土城",
+      "to": "安贞门",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "安贞门",
+      "to": "惠新西街南口",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "惠新西街南口",
+      "to": "芍药居",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "芍药居",
+      "to": "太阳宫",
+      "supported": 21,
+      "total": 21,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "太阳宫",
+      "to": "三元桥",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "三元桥",
+      "to": "亮马桥",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "亮马桥",
+      "to": "农业展览馆",
+      "supported": 15,
+      "total": 15,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "农业展览馆",
+      "to": "团结湖",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "团结湖",
+      "to": "呼家楼",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "呼家楼",
+      "to": "金台夕照",
+      "supported": 11,
+      "total": 11,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "金台夕照",
+      "to": "国贸",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "国贸",
+      "to": "双井",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "双井",
+      "to": "劲松",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "劲松",
+      "to": "潘家园",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "潘家园",
+      "to": "十里河",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "十里河",
+      "to": "分钟寺",
+      "supported": 50,
+      "total": 50,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "分钟寺",
+      "to": "成寿寺",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "成寿寺",
+      "to": "宋家庄",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "宋家庄",
+      "to": "石榴庄",
+      "supported": 26,
+      "total": 30,
+      "longest": 4,
+      "miss": [
+        2921,
+        2576
+      ]
+    },
+    {
+      "line": "10",
+      "from": "石榴庄",
+      "to": "大红门",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "大红门",
+      "to": "角门东",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "角门东",
+      "to": "角门西",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "角门西",
+      "to": "草桥",
+      "supported": 46,
+      "total": 46,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "草桥",
+      "to": "纪家庙",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "纪家庙",
+      "to": "首经贸",
+      "supported": 22,
+      "total": 22,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "首经贸",
+      "to": "丰台站",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "丰台站",
+      "to": "泥洼",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "泥洼",
+      "to": "西局",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "西局",
+      "to": "六里桥",
+      "supported": 38,
+      "total": 38,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "六里桥",
+      "to": "莲花桥",
+      "supported": 68,
+      "total": 68,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "莲花桥",
+      "to": "公主坟",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "公主坟",
+      "to": "西钓鱼台",
+      "supported": 72,
+      "total": 72,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "西钓鱼台",
+      "to": "慈寿寺",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "慈寿寺",
+      "to": "车道沟",
+      "supported": 45,
+      "total": 45,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "车道沟",
+      "to": "长春桥",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "长春桥",
+      "to": "火器营",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "10",
+      "from": "火器营",
+      "to": "巴沟",
+      "supported": 34,
+      "total": 34,
+      "longest": 0
+    },
+    {
+      "line": "11",
+      "from": "模式口",
+      "to": "金安桥",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "11",
+      "from": "金安桥",
+      "to": "北辛安",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "11",
+      "from": "北辛安",
+      "to": "新首钢",
+      "supported": 8,
+      "total": 8,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "东坝北",
+      "to": "东坝西",
+      "supported": 61,
+      "total": 61,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "东坝西",
+      "to": "驼房营",
+      "supported": 81,
+      "total": 81,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "驼房营",
+      "to": "高家园",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "高家园",
+      "to": "将台西",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "将台西",
+      "to": "三元桥",
+      "supported": 71,
+      "total": 71,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "三元桥",
+      "to": "西坝河",
+      "supported": 45,
+      "total": 49,
+      "longest": 4,
+      "miss": [
+        3083,
+        1869
+      ]
+    },
+    {
+      "line": "12",
+      "from": "西坝河",
+      "to": "光熙门",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "光熙门",
+      "to": "和平西桥",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "和平西桥",
+      "to": "安贞桥",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "安贞桥",
+      "to": "安华桥",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "安华桥",
+      "to": "马甸桥",
+      "supported": 21,
+      "total": 21,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "马甸桥",
+      "to": "北太平庄",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "北太平庄",
+      "to": "蓟门桥",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "蓟门桥",
+      "to": "大钟寺",
+      "supported": 15,
+      "total": 15,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "大钟寺",
+      "to": "人民大学",
+      "supported": 48,
+      "total": 48,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "人民大学",
+      "to": "苏州桥",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "苏州桥",
+      "to": "长春桥",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "长春桥",
+      "to": "蓝靛厂",
+      "supported": 19,
+      "total": 19,
+      "longest": 0
+    },
+    {
+      "line": "12",
+      "from": "蓝靛厂",
+      "to": "四季青桥",
+      "supported": 63,
+      "total": 63,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "西直门",
+      "to": "大钟寺",
+      "supported": 92,
+      "total": 92,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "大钟寺",
+      "to": "知春路",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "知春路",
+      "to": "五道口",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "五道口",
+      "to": "上地",
+      "supported": 155,
+      "total": 162,
+      "longest": 3,
+      "miss": [
+        2518,
+        1624
+      ]
+    },
+    {
+      "line": "13",
+      "from": "上地",
+      "to": "清河站",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "清河站",
+      "to": "西二旗",
+      "supported": 37,
+      "total": 37,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "西二旗",
+      "to": "龙泽",
+      "supported": 122,
+      "total": 122,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "龙泽",
+      "to": "回龙观",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "回龙观",
+      "to": "霍营",
+      "supported": 58,
+      "total": 58,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "霍营",
+      "to": "立水桥",
+      "supported": 158,
+      "total": 158,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "立水桥",
+      "to": "北苑",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "北苑",
+      "to": "望京西",
+      "supported": 220,
+      "total": 220,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "望京西",
+      "to": "芍药居",
+      "supported": 58,
+      "total": 58,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "芍药居",
+      "to": "光熙门",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "光熙门",
+      "to": "柳芳",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "13",
+      "from": "柳芳",
+      "to": "东直门",
+      "supported": 50,
+      "total": 50,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "善各庄",
+      "to": "来广营",
+      "supported": 36,
+      "total": 36,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "来广营",
+      "to": "东湖渠",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "东湖渠",
+      "to": "望京",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "望京",
+      "to": "阜通",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "阜通",
+      "to": "望京南",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "望京南",
+      "to": "将台",
+      "supported": 48,
+      "total": 50,
+      "longest": 1,
+      "miss": [
+        3239,
+        1734
+      ]
+    },
+    {
+      "line": "14",
+      "from": "将台",
+      "to": "东风北桥",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "东风北桥",
+      "to": "枣营",
+      "supported": 62,
+      "total": 62,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "枣营",
+      "to": "朝阳公园",
+      "supported": 22,
+      "total": 28,
+      "longest": 6,
+      "miss": [
+        3183,
+        1986
+      ]
+    },
+    {
+      "line": "14",
+      "from": "朝阳公园",
+      "to": "金台路",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "金台路",
+      "to": "大望路",
+      "supported": 43,
+      "total": 45,
+      "longest": 1,
+      "miss": [
+        3194,
+        2135
+      ]
+    },
+    {
+      "line": "14",
+      "from": "大望路",
+      "to": "九龙山",
+      "supported": 45,
+      "total": 45,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "九龙山",
+      "to": "平乐园",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "平乐园",
+      "to": "北工大西门",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "北工大西门",
+      "to": "十里河",
+      "supported": 70,
+      "total": 71,
+      "longest": 1,
+      "miss": [
+        3113,
+        2445
+      ]
+    },
+    {
+      "line": "14",
+      "from": "十里河",
+      "to": "方庄",
+      "supported": 46,
+      "total": 46,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "方庄",
+      "to": "蒲黄榆",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "蒲黄榆",
+      "to": "景泰",
+      "supported": 17,
+      "total": 17,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "景泰",
+      "to": "永定门外",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "永定门外",
+      "to": "北京南站",
+      "supported": 53,
+      "total": 53,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "北京南站",
+      "to": "景风门",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "景风门",
+      "to": "西铁营",
+      "supported": 13,
+      "total": 13,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "西铁营",
+      "to": "菜户营",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "菜户营",
+      "to": "丽泽商务区",
+      "supported": 14,
+      "total": 14,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "丽泽商务区",
+      "to": "东管头",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "东管头",
+      "to": "西局",
+      "supported": 38,
+      "total": 38,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "西局",
+      "to": "七里庄",
+      "supported": 11,
+      "total": 11,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "七里庄",
+      "to": "大井",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "大井",
+      "to": "郭庄子",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "郭庄子",
+      "to": "大瓦窑",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "大瓦窑",
+      "to": "园博园",
+      "supported": 132,
+      "total": 132,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "园博园",
+      "to": "张郭庄",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "俸伯",
+      "to": "顺义",
+      "supported": 75,
+      "total": 75,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "顺义",
+      "to": "石门",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "石门",
+      "to": "南法信",
+      "supported": 79,
+      "total": 79,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "南法信",
+      "to": "后沙峪",
+      "supported": 153,
+      "total": 153,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "后沙峪",
+      "to": "花梨坎",
+      "supported": 100,
+      "total": 100,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "花梨坎",
+      "to": "国展",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "国展",
+      "to": "孙河",
+      "supported": 111,
+      "total": 111,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "孙河",
+      "to": "马泉营",
+      "supported": 109,
+      "total": 109,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "马泉营",
+      "to": "崔各庄",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "崔各庄",
+      "to": "望京东",
+      "supported": 65,
+      "total": 65,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "望京东",
+      "to": "望京",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "望京",
+      "to": "望京西",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "望京西",
+      "to": "关庄",
+      "supported": 49,
+      "total": 49,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "关庄",
+      "to": "大屯路东",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "大屯路东",
+      "to": "安立路",
+      "supported": 15,
+      "total": 15,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "安立路",
+      "to": "奥林匹克公园",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "奥林匹克公园",
+      "to": "北沙滩",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "北沙滩",
+      "to": "六道口",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "15",
+      "from": "六道口",
+      "to": "清华东路西口",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "北安河",
+      "to": "温阳路",
+      "supported": 79,
+      "total": 79,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "温阳路",
+      "to": "稻香湖路",
+      "supported": 63,
+      "total": 63,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "稻香湖路",
+      "to": "屯佃",
+      "supported": 72,
+      "total": 72,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "屯佃",
+      "to": "永丰",
+      "supported": 58,
+      "total": 58,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "永丰",
+      "to": "永丰南",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "永丰南",
+      "to": "西北旺",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "西北旺",
+      "to": "马连洼",
+      "supported": 67,
+      "total": 67,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "马连洼",
+      "to": "农大南路",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "农大南路",
+      "to": "西苑",
+      "supported": 83,
+      "total": 83,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "西苑",
+      "to": "万泉河桥",
+      "supported": 54,
+      "total": 58,
+      "longest": 4,
+      "miss": [
+        2312,
+        1634
+      ]
+    },
+    {
+      "line": "16",
+      "from": "万泉河桥",
+      "to": "苏州街",
+      "supported": 42,
+      "total": 42,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "苏州街",
+      "to": "苏州桥",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "苏州桥",
+      "to": "万寿寺",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "万寿寺",
+      "to": "国家图书馆",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "国家图书馆",
+      "to": "二里沟",
+      "supported": 33,
+      "total": 39,
+      "longest": 6,
+      "miss": [
+        2493,
+        2006
+      ]
+    },
+    {
+      "line": "16",
+      "from": "二里沟",
+      "to": "甘家口",
+      "supported": 21,
+      "total": 21,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "甘家口",
+      "to": "玉渊潭东门",
+      "supported": 22,
+      "total": 22,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "玉渊潭东门",
+      "to": "木樨地",
+      "supported": 4,
+      "total": 4,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "木樨地",
+      "to": "达官营",
+      "supported": 60,
+      "total": 63,
+      "longest": 2,
+      "miss": [
+        2502,
+        2197
+      ]
+    },
+    {
+      "line": "16",
+      "from": "达官营",
+      "to": "红莲南路",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "红莲南路",
+      "to": "丽泽商务区",
+      "supported": 30,
+      "total": 30,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "丽泽商务区",
+      "to": "东管头南",
+      "supported": 53,
+      "total": 53,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "东管头南",
+      "to": "丰台站",
+      "supported": 42,
+      "total": 42,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "丰台站",
+      "to": "丰台南路",
+      "supported": 36,
+      "total": 36,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "丰台南路",
+      "to": "富丰桥",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "富丰桥",
+      "to": "看丹",
+      "supported": 27,
+      "total": 27,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "看丹",
+      "to": "榆树庄",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "榆树庄",
+      "to": "洪泰庄",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "16",
+      "from": "洪泰庄",
+      "to": "宛平城",
+      "supported": 48,
+      "total": 48,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "嘉会湖",
+      "to": "次渠",
+      "supported": 63,
+      "total": 63,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "次渠",
+      "to": "次渠北",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "次渠北",
+      "to": "北神树",
+      "supported": 71,
+      "total": 71,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "北神树",
+      "to": "十八里店",
+      "supported": 206,
+      "total": 206,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "十八里店",
+      "to": "周家庄",
+      "supported": 66,
+      "total": 66,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "周家庄",
+      "to": "十里河",
+      "supported": 51,
+      "total": 53,
+      "longest": 2,
+      "miss": [
+        3112,
+        2463
+      ]
+    },
+    {
+      "line": "17",
+      "from": "十里河",
+      "to": "潘家园西",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "潘家园西",
+      "to": "永安里",
+      "supported": 108,
+      "total": 118,
+      "longest": 10,
+      "miss": [
+        3060,
+        2278
+      ]
+    },
+    {
+      "line": "17",
+      "from": "永安里",
+      "to": "东大桥",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "东大桥",
+      "to": "工人体育场",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "工人体育场",
+      "to": "左家庄",
+      "supported": 68,
+      "total": 68,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "左家庄",
+      "to": "西坝河",
+      "supported": 72,
+      "total": 72,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "西坝河",
+      "to": "太阳宫",
+      "supported": 12,
+      "total": 13,
+      "longest": 1,
+      "miss": [
+        3026,
+        1813
+      ]
+    },
+    {
+      "line": "17",
+      "from": "太阳宫",
+      "to": "望京西",
+      "supported": 87,
+      "total": 87,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "望京西",
+      "to": "红军营",
+      "supported": 159,
+      "total": 167,
+      "longest": 8,
+      "miss": [
+        3081,
+        1520
+      ]
+    },
+    {
+      "line": "17",
+      "from": "红军营",
+      "to": "清河营",
+      "supported": 49,
+      "total": 55,
+      "longest": 6,
+      "miss": [
+        3019,
+        1361
+      ]
+    },
+    {
+      "line": "17",
+      "from": "清河营",
+      "to": "天通苑东",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "天通苑东",
+      "to": "未来科学城",
+      "supported": 199,
+      "total": 199,
+      "longest": 0
+    },
+    {
+      "line": "17",
+      "from": "未来科学城",
+      "to": "未来科学城北",
+      "supported": 53,
+      "total": 53,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "马连洼",
+      "to": "上地软件园",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "上地软件园",
+      "to": "东北旺",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "东北旺",
+      "to": "龙泽西",
+      "supported": 102,
+      "total": 108,
+      "longest": 6,
+      "miss": [
+        2329,
+        1184
+      ]
+    },
+    {
+      "line": "18",
+      "from": "龙泽西",
+      "to": "回龙观西大街",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "回龙观西大街",
+      "to": "文华路",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "文华路",
+      "to": "回龙观东大街",
+      "supported": 45,
+      "total": 45,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "回龙观东大街",
+      "to": "霍营东",
+      "supported": 26,
+      "total": 26,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "霍营东",
+      "to": "天通苑",
+      "supported": 130,
+      "total": 130,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "天通苑",
+      "to": "太平庄",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "18",
+      "from": "太平庄",
+      "to": "天通苑东",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "19",
+      "from": "新宫",
+      "to": "新发地",
+      "supported": 78,
+      "total": 78,
+      "longest": 0
+    },
+    {
+      "line": "19",
+      "from": "新发地",
+      "to": "草桥",
+      "supported": 77,
+      "total": 77,
+      "longest": 0
+    },
+    {
+      "line": "19",
+      "from": "草桥",
+      "to": "景风门",
+      "supported": 77,
+      "total": 77,
+      "longest": 0
+    },
+    {
+      "line": "19",
+      "from": "景风门",
+      "to": "牛街",
+      "supported": 88,
+      "total": 88,
+      "longest": 0
+    },
+    {
+      "line": "19",
+      "from": "牛街",
+      "to": "太平桥",
+      "supported": 49,
+      "total": 61,
+      "longest": 5,
+      "miss": [
+        2642,
+        2240
+      ]
+    },
+    {
+      "line": "19",
+      "from": "太平桥",
+      "to": "平安里",
+      "supported": 80,
+      "total": 81,
+      "longest": 1,
+      "miss": [
+        2659,
+        2062
+      ]
+    },
+    {
+      "line": "19",
+      "from": "平安里",
+      "to": "积水潭",
+      "supported": 51,
+      "total": 55,
+      "longest": 4,
+      "miss": [
+        2671,
+        1985
+      ]
+    },
+    {
+      "line": "19",
+      "from": "积水潭",
+      "to": "北太平庄",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "19",
+      "from": "北太平庄",
+      "to": "牡丹园",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "昌平西山口",
+      "to": "十三陵景区",
+      "supported": 32,
+      "total": 32,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "十三陵景区",
+      "to": "昌平",
+      "supported": 115,
+      "total": 115,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "昌平",
+      "to": "昌平东关",
+      "supported": 64,
+      "total": 64,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "昌平东关",
+      "to": "北邵洼",
+      "supported": 45,
+      "total": 45,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "北邵洼",
+      "to": "南邵",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "南邵",
+      "to": "沙河高教园",
+      "supported": 185,
+      "total": 185,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "沙河高教园",
+      "to": "沙河",
+      "supported": 58,
+      "total": 58,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "沙河",
+      "to": "巩华城",
+      "supported": 57,
+      "total": 57,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "巩华城",
+      "to": "朱辛庄",
+      "supported": 122,
+      "total": 122,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "朱辛庄",
+      "to": "生命科学园",
+      "supported": 73,
+      "total": 73,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "生命科学园",
+      "to": "西二旗",
+      "supported": 188,
+      "total": 188,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "西二旗",
+      "to": "清河站",
+      "supported": 36,
+      "total": 43,
+      "longest": 7,
+      "miss": [
+        2398,
+        1337
+      ]
+    },
+    {
+      "line": "changping",
+      "from": "清河站",
+      "to": "朱房北",
+      "supported": 50,
+      "total": 50,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "朱房北",
+      "to": "清河小营桥",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "清河小营桥",
+      "to": "学知园",
+      "supported": 72,
+      "total": 72,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "学知园",
+      "to": "六道口",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "六道口",
+      "to": "学院桥",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "学院桥",
+      "to": "西土城",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "changping",
+      "from": "西土城",
+      "to": "蓟门桥",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "daxing-airport",
+      "from": "草桥",
+      "to": "大兴新城",
+      "supported": 454,
+      "total": 458,
+      "longest": 4,
+      "miss": [
+        2621,
+        2838
+      ]
+    },
+    {
+      "line": "daxing-airport",
+      "from": "大兴新城",
+      "to": "大兴机场",
+      "supported": 852,
+      "total": 858,
+      "longest": 6,
+      "miss": [
+        2895,
+        4641
+      ],
+      "geographicSamples": 64
+    },
+    {
+      "line": "fangshan",
+      "from": "阎村东",
+      "to": "苏庄",
+      "supported": 68,
+      "total": 68,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "苏庄",
+      "to": "良乡南关",
+      "supported": 34,
+      "total": 34,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "良乡南关",
+      "to": "良乡大学城西",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "良乡大学城西",
+      "to": "良乡大学城",
+      "supported": 46,
+      "total": 46,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "良乡大学城",
+      "to": "良乡大学城北",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "良乡大学城北",
+      "to": "广阳城",
+      "supported": 52,
+      "total": 52,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "广阳城",
+      "to": "篱笆房",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "篱笆房",
+      "to": "长阳",
+      "supported": 64,
+      "total": 64,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "长阳",
+      "to": "稻田",
+      "supported": 133,
+      "total": 133,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "稻田",
+      "to": "大葆台",
+      "supported": 210,
+      "total": 210,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "大葆台",
+      "to": "郭公庄",
+      "supported": 35,
+      "total": 36,
+      "longest": 1,
+      "miss": [
+        2345,
+        2787
+      ]
+    },
+    {
+      "line": "fangshan",
+      "from": "郭公庄",
+      "to": "白盆窑",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "白盆窑",
+      "to": "花乡东桥",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "花乡东桥",
+      "to": "首经贸",
+      "supported": 47,
+      "total": 47,
+      "longest": 0
+    },
+    {
+      "line": "fangshan",
+      "from": "首经贸",
+      "to": "东管头南",
+      "supported": 25,
+      "total": 25,
+      "longest": 0
+    },
+    {
+      "line": "capital-airport",
+      "from": "北新桥",
+      "to": "东直门",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "capital-airport",
+      "from": "东直门",
+      "to": "三元桥",
+      "supported": 79,
+      "total": 86,
+      "longest": 4,
+      "miss": [
+        3077,
+        1871
+      ]
+    },
+    {
+      "line": "capital-airport",
+      "from": "三元桥",
+      "to": "3号航站楼",
+      "supported": 624,
+      "total": 632,
+      "longest": 4,
+      "miss": [
+        3104,
+        1842
+      ]
+    },
+    {
+      "line": "capital-airport",
+      "from": "3号航站楼",
+      "to": "2号航站楼",
+      "supported": 256,
+      "total": 256,
+      "longest": 0
+    },
+    {
+      "line": "capital-airport",
+      "from": "2号航站楼",
+      "to": "三元桥",
+      "supported": 721,
+      "total": 730,
+      "longest": 5,
+      "miss": [
+        3101,
+        1844
+      ]
+    },
+    {
+      "line": "xijiao",
+      "from": "巴沟",
+      "to": "颐和园西门",
+      "supported": 88,
+      "total": 92,
+      "longest": 4,
+      "miss": [
+        2180,
+        1719
+      ]
+    },
+    {
+      "line": "xijiao",
+      "from": "颐和园西门",
+      "to": "茶棚",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "xijiao",
+      "from": "茶棚",
+      "to": "万安",
+      "supported": 46,
+      "total": 46,
+      "longest": 0
+    },
+    {
+      "line": "xijiao",
+      "from": "万安",
+      "to": "国家植物园",
+      "supported": 49,
+      "total": 52,
+      "longest": 2,
+      "miss": [
+        1974,
+        1679
+      ]
+    },
+    {
+      "line": "xijiao",
+      "from": "国家植物园",
+      "to": "香山",
+      "supported": 21,
+      "total": 21,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "阎村东",
+      "to": "紫草坞",
+      "supported": 40,
+      "total": 40,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "紫草坞",
+      "to": "阎村",
+      "supported": 28,
+      "total": 28,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "阎村",
+      "to": "星城",
+      "supported": 41,
+      "total": 41,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "星城",
+      "to": "大石河东",
+      "supported": 54,
+      "total": 54,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "大石河东",
+      "to": "马各庄",
+      "supported": 61,
+      "total": 61,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "马各庄",
+      "to": "饶乐府",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "饶乐府",
+      "to": "房山城关",
+      "supported": 45,
+      "total": 45,
+      "longest": 0
+    },
+    {
+      "line": "yanfang",
+      "from": "房山城关",
+      "to": "燕山",
+      "supported": 64,
+      "total": 64,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "宋家庄",
+      "to": "肖村",
+      "supported": 85,
+      "total": 85,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "肖村",
+      "to": "小红门",
+      "supported": 34,
+      "total": 34,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "小红门",
+      "to": "旧宫",
+      "supported": 72,
+      "total": 72,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "旧宫",
+      "to": "亦庄桥",
+      "supported": 61,
+      "total": 61,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "亦庄桥",
+      "to": "亦庄文化园",
+      "supported": 20,
+      "total": 20,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "亦庄文化园",
+      "to": "万源街",
+      "supported": 44,
+      "total": 44,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "万源街",
+      "to": "荣京东街",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "荣京东街",
+      "to": "荣昌东街",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "荣昌东街",
+      "to": "同济南路",
+      "supported": 69,
+      "total": 69,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "同济南路",
+      "to": "经海路",
+      "supported": 58,
+      "total": 58,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "经海路",
+      "to": "次渠南",
+      "supported": 60,
+      "total": 60,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "次渠南",
+      "to": "次渠",
+      "supported": 29,
+      "total": 29,
+      "longest": 0
+    },
+    {
+      "line": "yizhuang",
+      "from": "次渠",
+      "to": "亦庄火车站",
+      "supported": 33,
+      "total": 33,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "定海园",
+      "to": "定海园西",
+      "supported": 23,
+      "total": 23,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "定海园西",
+      "to": "经海一路",
+      "supported": 27,
+      "total": 29,
+      "longest": 1,
+      "miss": [
+        3542,
+        2892
+      ]
+    },
+    {
+      "line": "t1",
+      "from": "经海一路",
+      "to": "亦创会展中心",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "亦创会展中心",
+      "to": "荣昌东街",
+      "supported": 3,
+      "total": 3,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "荣昌东街",
+      "to": "亦庄同仁",
+      "supported": 8,
+      "total": 8,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "亦庄同仁",
+      "to": "鹿圈东",
+      "supported": 31,
+      "total": 31,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "鹿圈东",
+      "to": "泰河路",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "泰河路",
+      "to": "九号村",
+      "supported": 8,
+      "total": 8,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "九号村",
+      "to": "四海庄",
+      "supported": 24,
+      "total": 24,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "四海庄",
+      "to": "太和桥北",
+      "supported": 10,
+      "total": 10,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "太和桥北",
+      "to": "瑞合庄",
+      "supported": 36,
+      "total": 36,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "瑞合庄",
+      "to": "融兴街",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "t1",
+      "from": "融兴街",
+      "to": "屈庄",
+      "supported": 16,
+      "total": 16,
+      "longest": 0
+    }
+  ]
+}

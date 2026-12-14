@@ -1,0 +1,2 @@
+const a=require('./beijing/data/operating-stations.json');
+for(const l of [require('./output/pre-nls.json'),require('./output/temp-pos.json')]){let bad=[];for(let s of a){let p=l[s.id],x=p.x+(p.anchor==='middle'?0:p.anchor==='end'?-1:1)*s.name.length*p.fontSize/2,y=p.y-5,d=t=>Math.hypot(t.x-x,t.y-y),n=a.filter(t=>t.id!==s.id).sort((a,b)=>d(a)-d(b))[0];if(d(s)>d(n))bad.push([s.id,n.id,Math.round(d(s)-d(n))])} console.log(bad.length,JSON.stringify(bad).slice(0,400))}

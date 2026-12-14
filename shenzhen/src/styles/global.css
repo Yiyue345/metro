@@ -780,6 +780,13 @@ main {
   stroke-dasharray: 2 2;
 }
 
+/* These out-of-station rings are closer than one dash period. */
+[data-city="tianjin"] :is([data-station="海光寺"], [data-station="天塔"], [data-station="天津大学六里台"]) .station-connection {
+  stroke: var(--station-outline);
+  stroke-width: 4;
+  stroke-dasharray: none;
+}
+
 .map-tools {
   position: absolute;
   top: calc(var(--masthead-height) + 20px);
@@ -1216,9 +1223,9 @@ body.map-only .neighbor-city-link {
 
 .station-title-row {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   flex-wrap: wrap;
-  gap: 6px 8px;
+  gap: 4px 10px;
 }
 
 .station-card h2 {
@@ -1234,24 +1241,21 @@ body.map-only .neighbor-city-link {
 .visited-badge {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 2px 8px;
-  border-radius: 999px;
-  background: var(--visited-bg);
-  border: 1px solid var(--visited-border);
-  color: var(--visited-ink);
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.4;
+  gap: 6px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
   white-space: nowrap;
 }
 
 .visited-badge::before {
   content: '';
-  width: 6px;
-  height: 6px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
-  background: var(--station-visited);
+  border: 2.2px solid var(--visited-ring);
+  background: transparent;
   flex-shrink: 0;
 }
 

@@ -1,0 +1,1447 @@
+{
+  "minGap": 7,
+  "errors": [
+    [
+      "工业展览馆",
+      234.81
+    ],
+    [
+      "大通湖街",
+      173.7
+    ],
+    [
+      "中医药大学",
+      171.9
+    ],
+    [
+      "嘉兴街",
+      155.09
+    ],
+    [
+      "双马",
+      150.04
+    ],
+    [
+      "李达",
+      132.19
+    ],
+    [
+      "沈阳北站",
+      128.61
+    ],
+    [
+      "创新一路",
+      125.61
+    ],
+    [
+      "朗日街",
+      123.32
+    ],
+    [
+      "江东街",
+      122
+    ],
+    [
+      "观泉路",
+      120.21
+    ],
+    [
+      "塔湾街",
+      115.25
+    ],
+    [
+      "中央大街",
+      114.21
+    ],
+    [
+      "长白南",
+      111.43
+    ],
+    [
+      "方家栏",
+      108.99
+    ],
+    [
+      "砂阳",
+      106.38
+    ],
+    [
+      "万莲",
+      101.59
+    ],
+    [
+      "新宁街",
+      100.32
+    ],
+    [
+      "方型广场",
+      99.24
+    ],
+    [
+      "迎宾路",
+      95.13
+    ],
+    [
+      "北塔",
+      92.74
+    ],
+    [
+      "南塔",
+      90.1
+    ],
+    [
+      "文官街",
+      88.71
+    ],
+    [
+      "航空航天大学",
+      87.62
+    ],
+    [
+      "工业大学",
+      86.64
+    ],
+    [
+      "四号街",
+      86.36
+    ],
+    [
+      "北大营",
+      85.17
+    ],
+    [
+      "十三号街",
+      82.69
+    ],
+    [
+      "南市场",
+      80.81
+    ],
+    [
+      "省博物馆",
+      79.51
+    ],
+    [
+      "植物园",
+      79.45
+    ],
+    [
+      "红椿路",
+      77.99
+    ],
+    [
+      "翟家",
+      76.9
+    ],
+    [
+      "白塔河路",
+      76.26
+    ],
+    [
+      "中街",
+      75.82
+    ],
+    [
+      "蒲河路",
+      75.19
+    ],
+    [
+      "太原街",
+      73.71
+    ],
+    [
+      "东大营街",
+      73.01
+    ],
+    [
+      "滑翔",
+      73
+    ],
+    [
+      "胜利南街",
+      72.7
+    ],
+    [
+      "重工街",
+      72.25
+    ],
+    [
+      "长江街",
+      68.89
+    ],
+    [
+      "向工街",
+      68.71
+    ],
+    [
+      "云杉路",
+      68.49
+    ],
+    [
+      "东陵公园",
+      67.64
+    ],
+    [
+      "农业大学",
+      64.51
+    ],
+    [
+      "淮河街沈医二院",
+      63.5
+    ],
+    [
+      "长青南街",
+      61.98
+    ],
+    [
+      "伯官北大街",
+      61.51
+    ],
+    [
+      "新惠街",
+      61.49
+    ],
+    [
+      "细河悠谷",
+      60.2
+    ],
+    [
+      "青年公园",
+      60.1
+    ],
+    [
+      "市府大路",
+      59.27
+    ],
+    [
+      "师范大学",
+      59.05
+    ],
+    [
+      "曹仲",
+      58.46
+    ],
+    [
+      "皇寺路",
+      57.42
+    ],
+    [
+      "兴华公园",
+      56.39
+    ],
+    [
+      "滂江街",
+      56.2
+    ],
+    [
+      "吉力湖街",
+      55.64
+    ],
+    [
+      "开发大道",
+      54.83
+    ],
+    [
+      "北陵公园",
+      53.99
+    ],
+    [
+      "人杰湖公园",
+      53.82
+    ],
+    [
+      "辽宁大学",
+      52.63
+    ],
+    [
+      "合作街",
+      52.49
+    ],
+    [
+      "东北大马路",
+      51.63
+    ],
+    [
+      "保工街",
+      51.59
+    ],
+    [
+      "凌空",
+      50.74
+    ],
+    [
+      "蒲田路",
+      49.96
+    ],
+    [
+      "张士",
+      49.56
+    ],
+    [
+      "长安路",
+      49.51
+    ],
+    [
+      "桃仙机场",
+      49.48
+    ],
+    [
+      "马贝",
+      48.97
+    ],
+    [
+      "全运路",
+      48.83
+    ],
+    [
+      "沈中大街",
+      48.13
+    ],
+    [
+      "创新路",
+      47.88
+    ],
+    [
+      "南八马路",
+      47.68
+    ],
+    [
+      "铁西汽车工厂",
+      46.59
+    ],
+    [
+      "重型文化广场",
+      46.56
+    ],
+    [
+      "建筑大学",
+      46.51
+    ],
+    [
+      "浑河站",
+      45.7
+    ],
+    [
+      "医学院",
+      45.42
+    ],
+    [
+      "沈阳大学",
+      44.08
+    ],
+    [
+      "榆树台",
+      43.15
+    ],
+    [
+      "南京桥",
+      42.97
+    ],
+    [
+      "泉园",
+      42.66
+    ],
+    [
+      "沈本大街",
+      42.23
+    ],
+    [
+      "余良",
+      41.84
+    ],
+    [
+      "三台子",
+      41.18
+    ],
+    [
+      "沈辽路",
+      40.97
+    ],
+    [
+      "东中街",
+      40.76
+    ],
+    [
+      "金仓路",
+      40.6
+    ],
+    [
+      "于洪广场",
+      40.4
+    ],
+    [
+      "五里河",
+      39.8
+    ],
+    [
+      "天成街",
+      39.73
+    ],
+    [
+      "市图书馆",
+      39.44
+    ],
+    [
+      "宁官",
+      38.63
+    ],
+    [
+      "金融中心",
+      38.56
+    ],
+    [
+      "中德大街",
+      37.21
+    ],
+    [
+      "岐山路",
+      36.86
+    ],
+    [
+      "青年大街",
+      36.71
+    ],
+    [
+      "新乐遗址",
+      36.65
+    ],
+    [
+      "综合保税区",
+      36.35
+    ],
+    [
+      "富民街",
+      35.88
+    ],
+    [
+      "南李官",
+      35.58
+    ],
+    [
+      "南五马路",
+      35.33
+    ],
+    [
+      "中科院金属所",
+      34.68
+    ],
+    [
+      "云峰北街",
+      34.44
+    ],
+    [
+      "千岛湖街",
+      33.5
+    ],
+    [
+      "百鸟公园",
+      33.33
+    ],
+    [
+      "长青桥",
+      33.22
+    ],
+    [
+      "城建学院",
+      32.56
+    ],
+    [
+      "三好街",
+      31.75
+    ],
+    [
+      "启工街",
+      31.17
+    ],
+    [
+      "人民广场",
+      30.82
+    ],
+    [
+      "丁香湖",
+      30.11
+    ],
+    [
+      "沈阳南站",
+      29.84
+    ],
+    [
+      "甘官",
+      29.32
+    ],
+    [
+      "元江街",
+      29.25
+    ],
+    [
+      "金阳大街",
+      27.17
+    ],
+    [
+      "陵西",
+      26.56
+    ],
+    [
+      "洮昌街",
+      26.39
+    ],
+    [
+      "望花",
+      26.1
+    ],
+    [
+      "文富路",
+      25.47
+    ],
+    [
+      "水泉",
+      25.12
+    ],
+    [
+      "铁西广场",
+      24.87
+    ],
+    [
+      "皇姑屯站",
+      24.86
+    ],
+    [
+      "七号街",
+      24.67
+    ],
+    [
+      "陵东街",
+      24.35
+    ],
+    [
+      "前陵",
+      22.46
+    ],
+    [
+      "北二路",
+      20.86
+    ],
+    [
+      "奥体中心",
+      20.24
+    ],
+    [
+      "南阳湖街",
+      18.09
+    ],
+    [
+      "正新路",
+      17.77
+    ],
+    [
+      "长白岛",
+      15.52
+    ],
+    [
+      "营盘街",
+      15.35
+    ],
+    [
+      "世纪大厦",
+      15.04
+    ],
+    [
+      "怀远门",
+      14.85
+    ],
+    [
+      "彩霞街",
+      14.77
+    ],
+    [
+      "沈阳站",
+      13.85
+    ],
+    [
+      "理工大学",
+      10.26
+    ],
+    [
+      "张沙布",
+      8.52
+    ],
+    [
+      "中央公园",
+      6.63
+    ],
+    [
+      "怒江公园",
+      5.85
+    ],
+    [
+      "黎明广场",
+      5.44
+    ]
+  ],
+  "scores": {
+    "沈阳北站": {
+      "collisionPixels": 0,
+      "routePixels": 16,
+      "stationDistance": 13.93,
+      "confusion": 0
+    },
+    "沈阳站": {
+      "collisionPixels": 0,
+      "routePixels": 30,
+      "stationDistance": 23.26,
+      "confusion": 0
+    },
+    "沈阳南站": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "桃仙机场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "淮河街沈医二院": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.27,
+      "confusion": 5.38
+    },
+    "工业展览馆": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.6,
+      "confusion": 12.63
+    },
+    "中医药大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.27,
+      "confusion": 2.22
+    },
+    "铁西广场": {
+      "collisionPixels": 0,
+      "routePixels": 10,
+      "stationDistance": 13.82,
+      "confusion": 0
+    },
+    "重型文化广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "长青南街": {
+      "collisionPixels": 0,
+      "routePixels": 8,
+      "stationDistance": 8.99,
+      "confusion": 0
+    },
+    "青年大街": {
+      "collisionPixels": 0,
+      "routePixels": 2,
+      "stationDistance": 10.07,
+      "confusion": 0
+    },
+    "奥体中心": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.13,
+      "confusion": 0
+    },
+    "航空航天大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "大通湖街": {
+      "collisionPixels": 0,
+      "routePixels": 8,
+      "stationDistance": 13.85,
+      "confusion": 0
+    },
+    "中科院金属所": {
+      "collisionPixels": 0,
+      "routePixels": 6,
+      "stationDistance": 16.26,
+      "confusion": 2.25
+    },
+    "铁西汽车工厂": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "滂江街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 12.04,
+      "confusion": 0
+    },
+    "江东街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 14.35,
+      "confusion": 0
+    },
+    "长白南": {
+      "collisionPixels": 0,
+      "routePixels": 2,
+      "stationDistance": 10.12,
+      "confusion": 0
+    },
+    "太原街": {
+      "collisionPixels": 0,
+      "routePixels": 14,
+      "stationDistance": 15.35,
+      "confusion": 0
+    },
+    "合作街": {
+      "collisionPixels": 0,
+      "routePixels": 10,
+      "stationDistance": 10.02,
+      "confusion": 0
+    },
+    "人杰湖公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "综合保税区": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "伯官北大街": {
+      "collisionPixels": 0,
+      "routePixels": 6,
+      "stationDistance": 10.07,
+      "confusion": 0
+    },
+    "东北大马路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "方型广场": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 19.93,
+      "confusion": 6.81
+    },
+    "中央公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "砂阳": {
+      "collisionPixels": 0,
+      "routePixels": 3,
+      "stationDistance": 10.05,
+      "confusion": 0
+    },
+    "于洪广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "黎明广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 15.64,
+      "confusion": 0
+    },
+    "东陵公园": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "人民广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "青年公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "城建学院": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "百鸟公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 23.51,
+      "confusion": 0
+    },
+    "北陵公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.51,
+      "confusion": 0
+    },
+    "金融中心": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "怒江公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "兴华公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "中央大街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "沈中大街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "皇姑屯站": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "云峰北街": {
+      "collisionPixels": 0,
+      "routePixels": 2,
+      "stationDistance": 8.56,
+      "confusion": 0
+    },
+    "东大营街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "辽宁大学": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "省博物馆": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "创新一路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "沈阳大学": {
+      "collisionPixels": 0,
+      "routePixels": 10,
+      "stationDistance": 10.07,
+      "confusion": 0
+    },
+    "胜利南街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "十三号街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "市图书馆": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "沈本大街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "中德大街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "千岛湖街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "南阳湖街": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "金阳大街": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "建筑大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "农业大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "师范大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "工业大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "理工大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "开发大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "新乐遗址": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "世纪大厦": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "白塔河路": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 10.07,
+      "confusion": 0
+    },
+    "细河悠谷": {
+      "collisionPixels": 0,
+      "routePixels": 2,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "南八马路": {
+      "collisionPixels": 0,
+      "routePixels": 8,
+      "stationDistance": 21.43,
+      "confusion": 0
+    },
+    "市府大路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "南五马路": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "吉力湖街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "长江街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.51,
+      "confusion": 0
+    },
+    "长青桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "重工街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "东中街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "天成街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "元江街": {
+      "collisionPixels": 0,
+      "routePixels": 3,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "向工街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "南市场": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "怀远门": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "洮昌街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "南京桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "长白岛": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "创新路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "丁香湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "陵东街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.26,
+      "confusion": 0
+    },
+    "保工街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "新宁街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "营盘街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "嘉兴街": {
+      "collisionPixels": 0,
+      "routePixels": 2,
+      "stationDistance": 10.07,
+      "confusion": 0
+    },
+    "方家栏": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "正新路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "文官街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "观泉路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "红椿路": {
+      "collisionPixels": 0,
+      "routePixels": 6,
+      "stationDistance": 10.07,
+      "confusion": 0
+    },
+    "沈辽路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "长安路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "张沙布": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "迎宾路": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "启工街": {
+      "collisionPixels": 0,
+      "routePixels": 5,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "新惠街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.26,
+      "confusion": 0
+    },
+    "植物园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "医学院": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "全运路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "南李官": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "三好街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 19.51,
+      "confusion": 0
+    },
+    "北大营": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "皇寺路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "金仓路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "云杉路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "浑河站": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "彩霞街": {
+      "collisionPixels": 0,
+      "routePixels": 3,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "朗日街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "七号街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "四号街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "蒲田路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "三台子": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "岐山路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "富民街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "榆树台": {
+      "collisionPixels": 0,
+      "routePixels": 11,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "塔湾街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "文富路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.01,
+      "confusion": 0
+    },
+    "北二路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "蒲河路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "五里河": {
+      "collisionPixels": 0,
+      "routePixels": 14,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "张士": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "中街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.26,
+      "confusion": 0
+    },
+    "前陵": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "水泉": {
+      "collisionPixels": 0,
+      "routePixels": 1,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "双马": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "宁官": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "凌空": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "滑翔": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "曹仲": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "泉园": {
+      "collisionPixels": 0,
+      "routePixels": 11,
+      "stationDistance": 7.69,
+      "confusion": 0
+    },
+    "翟家": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "余良": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "甘官": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "望花": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "万莲": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "陵西": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    },
+    "马贝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "南塔": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 12.95,
+      "confusion": 0.32
+    },
+    "北塔": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.5,
+      "confusion": 0
+    },
+    "李达": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 7.5,
+      "confusion": 0
+    }
+  }
+}

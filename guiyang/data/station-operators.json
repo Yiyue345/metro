@@ -1,0 +1,23 @@
+{
+  "metro": {
+    "id": "guiyang-metro",
+    "name": "贵阳地铁",
+    "company": "贵阳市城市轨道交通运营有限公司",
+    "url": "https://movement.gzstv.com/news/detail/JJLKP/",
+    "logo": "/guiyang/operators/metro.png"
+  },
+  "three": {
+    "id": "guiyang-line-3",
+    "name": "中国中铁",
+    "company": "贵阳轨道交通三号线建设运营有限公司运营分公司",
+    "url": "https://www.crecg.com/web/xwzx61/zfgsdt39/2025021110093074943/index.html",
+    "logo": "/guiyang/operators/crec.png"
+  },
+  "s1": {
+    "id": "guiyang-line-s1",
+    "name": "铁建交运",
+    "company": "中铁建交通运营集团有限公司",
+    "url": "https://szb.eyesnews.cn/pc/cont/202502/27/content_146793.html",
+    "logo": "/guiyang/operators/crcc.png"
+  }
+}

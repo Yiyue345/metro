@@ -1,0 +1,65 @@
+{
+  "edition": "2026.12",
+  "reviewed": "2026-12-14",
+  "method": "参考图双块图例替换为公开在用车站实体导向标识的线路牌部分。颜色按照片／运营方图样近似，非运营方登记色值；未发现公开原始矢量。SVG 按可见形状重新描画，不使用外部字体或远程图片；字形以 Noto Sans SC Bold 轮廓为基础，数字 1 按可辨识的实物字形去掉底横。路线图线色不随此变更。",
+  "recency": {
+    "source": "https://www.gzstv.com/a/54d76399c58b4e5393428f40b38d2f36",
+    "date": "2026",
+    "note": "2026 运营报道未展示可精确读取并足以替代上述实物照的整套牌面，不用于推断新样式。"
+  },
+  "lines": [
+    {
+      "id": "1",
+      "color": "#6d9f3e",
+      "width": 92,
+      "height": 54,
+      "radius": 2,
+      "whiteOutline": false,
+      "label": "1号线 / Line 1",
+      "type": "竖向大号线号；右侧上方号线、下方 Line 1。绿色墙面导向带的标识部分。",
+      "source": "https://movement.gzstv.com/news/detail/B5pbz/",
+      "photo": "https://p7.itc.cn/q_70/images03/20210908/758ca74588f14b3e9810a49ea3d9e646.jpeg",
+      "supplement": "https://www.gzstv.com/a/01fa45901763482a96caa22c891bc39b"
+    },
+    {
+      "id": "2",
+      "color": "#044cd8",
+      "width": 94,
+      "height": 54,
+      "radius": 4,
+      "whiteOutline": true,
+      "label": "2号线 / Line 2",
+      "type": "花果园站实物换乘吊牌。一个蓝底白边矩形，右侧两行，省略相邻列车、卫生间等设施图符。",
+      "source": "https://www.gzstv.com/a/356b609c53f7407582e6728834a6a269",
+      "photo": "https://media.gzstv.com/images/2023/12/16/77cb036d84fc48a39968c9805dafa222.jpg",
+      "supplement": "https://movement.gzstv.com/news/detail/B5pbz/"
+    },
+    {
+      "id": "3",
+      "color": "#ec5144",
+      "width": 94,
+      "height": 54,
+      "radius": 2,
+      "whiteOutline": false,
+      "label": "3号线 / Line 3",
+      "type": "花果园站屏蔽门上方实物。红色一体底牌，右侧上方号线、下方 Line 3。",
+      "source": "https://www.gzstv.com/a/356b609c53f7407582e6728834a6a269",
+      "photo": "https://media.gzstv.com/images/2023/12/16/79e7dfc3bf3647e2a7742cf6b43f01c7.jpg",
+      "supplement": "https://www.gzstv.com/a/a51ec5cbab6340be98b24fe274527f4c"
+    },
+    {
+      "id": "S1",
+      "color": "#b050df",
+      "width": 90,
+      "height": 54,
+      "radius": 4,
+      "whiteOutline": true,
+      "label": "S1线 / Line S1",
+      "type": "S1 线车站实拍乘车吊牌。单块紫底白边矩形；上行 S1线、下行 Line S1，无「号」字，无竖分隔，也不移用柱面方向箭头样式。",
+      "source": "https://www.gzstv.com/a/7905c175c9ba40c483a5f31d8a4afe3e",
+      "photo": "https://media.gzstv.com/images/2024/12/28/f6322b9c6212415bb56613634b890c0b.JPG",
+      "supplement": "https://www.huafeitech.com.cn/news/detail/813.html"
+    }
+  ]
+}
+

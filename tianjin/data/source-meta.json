@@ -1,0 +1,29 @@
+{
+  "edition": "2026.12",
+  "sourceDimensions": [
+    4900,
+    3500
+  ],
+  "crop": [
+    50,
+    135,
+    4875,
+    2955
+  ],
+  "excludedSourceRects": [
+    [
+      4165,
+      2365,
+      4875,
+      2955
+    ]
+  ],
+  "width": 4825,
+  "height": 2820,
+  "reference": "01.公开版-天津地铁线路3.0-a运营版（至2026年12月）.jpg",
+  "geometryReference": "01.公开版-天津地铁线路3.0-a运营版（至2026年12月）纯色底.jpg",
+  "sourceSHA256": {
+    "reference": "e468c6d751045cc5ace7cb12f8501f5468c22942ae13e9e70ce5922e173d663c",
+    "geometry": "a11aaf897b5e5f9231bfd7b536ec869acb20504e7cb7c00251ffcdb562e43d46"
+  }
+}

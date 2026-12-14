@@ -5,7 +5,7 @@ interface Props { transfer: TransportTransfer; x: number; y: number; size?: numb
 const { transfer, x, y, size = 16 } = Astro.props;
 const intercity = transfer.mode === 'gdIntercity';
 const highSpeed = transfer.mode === 'highSpeedRail';
-const borderColor = intercity ? '#009543' : transfer.mode === 'rail' ? '#e60012' : highSpeed ? '#00509f' : '#6e7471';
+const borderColor = transfer.mode === 'rail' ? '#e60012' : highSpeed ? '#00509f' : '#6e7471';
 const title = `${transportModeLabels[transfer.mode]} · ${transfer.destination}（${transportAccessLabels[transfer.access]}）${transfer.railways?.length ? ` · ${transfer.railways.join('、')}` : ''}`;
 ---
 <svg class="transport-badge" data-transport-mode={transfer.mode} x={x} y={y} width={size} height={size} viewBox="0 0 32 32" role="img" aria-label={title}>
@@ -29,9 +29,8 @@ const title = `${transportModeLabels[transfer.mode]} · ${transfer.destination}�
     <path d="M5 21L16 17L27 21L23 26H9Z" />
     <path d="M5 28Q8 25 11 28T17 28T23 28T28 28" fill="none" stroke="#202421" stroke-width="1.6" />
   </g>}
-  {intercity && <svg x="4" y="4" width="24" height="24" viewBox="0 0 1280 1086" fill="#009543" aria-hidden="true">
-    <path d="M604 0L756 0L758 6C754.5 285.5 656.6 572.1 478 782C380.9 791.1 273 816.6 182 852C439.6 655.1 609.4 327.9 604 0Z" />
-    <path d="M744 280C830.8 506.4 957.6 746.5 1179.6 874.4C1211.4 897.5 1251.4 919.9 1280 940C1266.1 978.3 1243.4 1028.5 1224 1062C981.2 950.2 776.4 730.7 680 482C701.5 418.8 721.3 342.5 744 280Z" />
-    <path d="M618 784C693 782.7 773.2 786.1 844 798L1054 998C737.2 904.2 376 929 82 1084L0 958C183.4 856.3 407.2 795.2 618 784Z" />
-  </svg>}
+  {intercity && <g fill="#202421" aria-hidden="true">
+    <path d="M5 10H16.2C19.4 10 22.7 11.8 25.1 15.3L26.8 17.8C27.4 18.7 26.9 20 25.8 20H5V10ZM7.2 12.4V15.8H11.7V12.4H7.2ZM13.5 12.4V15.8H20.3C18.8 13.9 16.7 12.4 13.5 12.4Z" fill-rule="evenodd" />
+    <path d="M6 22.4H26A1 1 0 0 1 26 24.4H6A1 1 0 0 1 6 22.4Z" />
+  </g>}
 </svg>

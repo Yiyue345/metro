@@ -1,0 +1,25 @@
+{
+  "source": "https://map.amap.com/service/subway?srhdata=5201_drw_guiyang.json",
+  "sourceDate": "2026-12-14",
+  "snapshot": "amap.json",
+  "snapshotSHA256": "643998d245bd11c81f632a737ba9da55f5216da32c06603dc0f991505c573c7f",
+  "checkedAgainst": "https://ditu.amap.com/ssr/subway/guiyang-5201",
+  "scope": "贵阳轨道交通 2026.12，1、2、3、S1；不绘制环城铁路、场段及未运营线路。",
+  "sourceCRS": "GCJ-02, sl=longitude,latitude",
+  "coordinates": "WGS84, beijing/scripts/coordinates.mjs wgs84: 12 inverse iterations, rounded to 7 decimal places",
+  "english": "AMap multilang.n.en，按图中主名显示，去掉括号中的副名、统一英文撇号；来源别名留在 roster.json 与 amap.json。",
+  "mappings": {
+    "贵安站": "贵安",
+    "东风(贵黔医院)": "东风",
+    "四方河(省中医院)": "四方河",
+    "桐木岭(省委党校)": "桐木岭"
+  },
+  "independentStations": 93,
+  "transferStations": 6,
+  "lineStops": 99,
+  "segments": 95,
+  "adjacentStraightLineMeters": {
+    "min": 507.13,
+    "max": 5729.14
+  }
+}

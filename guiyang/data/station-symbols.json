@@ -1,0 +1,1496 @@
+{
+  "窦官": {
+    "parts": [
+      {
+        "x": 1823.4374,
+        "y": 832.4974,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "下麦西": {
+    "parts": [
+      {
+        "x": 1919.0624,
+        "y": 816.5612,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "老湾塘": {
+    "parts": [
+      {
+        "x": 2009.3688,
+        "y": 885.3145,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "阅山湖公园": {
+    "parts": [
+      {
+        "x": 2169.0625,
+        "y": 910.6257,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "林城西路": {
+    "parts": [
+      {
+        "x": 2252.5001,
+        "y": 919.1212,
+        "width": 18.4,
+        "height": 14.65,
+        "angle": 0,
+        "lines": [
+          "1",
+          "2"
+        ],
+        "transfer": true,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "观山湖公园": {
+    "parts": [
+      {
+        "x": 2377.5,
+        "y": 919.064,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "国际生态会议中心": {
+    "parts": [
+      {
+        "x": 2526.8755,
+        "y": 911.8717,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "阳关": {
+    "parts": [
+      {
+        "x": 2590.9403,
+        "y": 982.1878,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "新寨": {
+    "parts": [
+      {
+        "x": 2578.7447,
+        "y": 1076.5621,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "白鹭湖": {
+    "parts": [
+      {
+        "x": 2647.8125,
+        "y": 1166.5657,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "贵阳北站": {
+    "parts": [
+      {
+        "x": 2768.1249,
+        "y": 1167.4992,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "雅关": {
+    "parts": [
+      {
+        "x": 3003.7514,
+        "y": 999.9975,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "南垭路": {
+    "parts": [
+      {
+        "x": 3027.8133,
+        "y": 1211.2502,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "八鸽岩": {
+    "parts": [
+      {
+        "x": 3011.8729,
+        "y": 1390.0006,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "北京路": {
+    "parts": [
+      {
+        "x": 3040.0126,
+        "y": 1432.4941,
+        "width": 18.4,
+        "height": 14.65,
+        "angle": -28,
+        "lines": [
+          "1",
+          "3"
+        ],
+        "transfer": true,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "喷水池": {
+    "parts": [
+      {
+        "x": 3075.8549,
+        "y": 1526.6242,
+        "width": 18.4,
+        "height": 14.65,
+        "angle": -18,
+        "lines": [
+          "1",
+          "2"
+        ],
+        "transfer": true,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "中山西路": {
+    "parts": [
+      {
+        "x": 3071.2514,
+        "y": 1590.3124,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "河滨公园": {
+    "parts": [
+      {
+        "x": 3053.1191,
+        "y": 1667.4991,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "贵阳火车站": {
+    "parts": [
+      {
+        "x": 3016.8767,
+        "y": 1779.3756,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "沙冲路": {
+    "parts": [
+      {
+        "x": 3014.372,
+        "y": 1859.0647,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "望城坡": {
+    "parts": [
+      {
+        "x": 3091.2815,
+        "y": 1986.3847,
+        "width": 21.65,
+        "height": 17.15,
+        "angle": 55,
+        "lines": [
+          "1",
+          "S1"
+        ],
+        "transfer": true,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "珠江路": {
+    "parts": [
+      {
+        "x": 3081.5622,
+        "y": 2089.9995,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "长江路": {
+    "parts": [
+      {
+        "x": 3081.5665,
+        "y": 2171.563,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "清水江路": {
+    "parts": [
+      {
+        "x": 3066.876,
+        "y": 2278.1249,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "小孟工业园": {
+    "parts": [
+      {
+        "x": 3070.6253,
+        "y": 2373.1249,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "白云北路": {
+    "parts": [
+      {
+        "x": 2322.8109,
+        "y": 454.0633,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "白云中路": {
+    "parts": [
+      {
+        "x": 2376.8948,
+        "y": 544.3726,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "云峰大道": {
+    "parts": [
+      {
+        "x": 2327.1831,
+        "y": 600.9428,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "泉湖公园": {
+    "parts": [
+      {
+        "x": 2300.311,
+        "y": 681.557,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "枫林路": {
+    "parts": [
+      {
+        "x": 2253.7502,
+        "y": 758.4375,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "诚信路": {
+    "parts": [
+      {
+        "x": 2253.1287,
+        "y": 860.625,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "观山西路": {
+    "parts": [
+      {
+        "x": 2248.7449,
+        "y": 1021.8736,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "兴筑路": {
+    "parts": [
+      {
+        "x": 2245.3124,
+        "y": 1135.9375,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "金阳医院": {
+    "parts": [
+      {
+        "x": 2285.9378,
+        "y": 1250.3128,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "金阳南路": {
+    "parts": [
+      {
+        "x": 2274.3704,
+        "y": 1332.8137,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "茶园": {
+    "parts": [
+      {
+        "x": 2309.376,
+        "y": 1397.1863,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "百花大道": {
+    "parts": [
+      {
+        "x": 2423.4363,
+        "y": 1468.755,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "马王庙": {
+    "parts": [
+      {
+        "x": 2569.0647,
+        "y": 1491.5655,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "北京西路": {
+    "parts": [
+      {
+        "x": 2625.6219,
+        "y": 1433.7466,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "改茶路": {
+    "parts": [
+      {
+        "x": 2694.0596,
+        "y": 1520.6287,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "黔春路": {
+    "parts": [
+      {
+        "x": 2806.5639,
+        "y": 1548.7489,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "延安西路": {
+    "parts": [
+      {
+        "x": 2964.9998,
+        "y": 1539.9954,
+        "width": 18.4,
+        "height": 14.65,
+        "angle": 0,
+        "lines": [
+          "2",
+          "3"
+        ],
+        "transfer": true,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "紫林庵": {
+    "parts": [
+      {
+        "x": 3030.9366,
+        "y": 1537.4958,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "阳明祠": {
+    "parts": [
+      {
+        "x": 3190.942,
+        "y": 1536.5609,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "省人民医院": {
+    "parts": [
+      {
+        "x": 3206.563,
+        "y": 1594.0607,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "宝山南路": {
+    "parts": [
+      {
+        "x": 3243.7491,
+        "y": 1656.8747,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "油榨街": {
+    "parts": [
+      {
+        "x": 3266.8875,
+        "y": 1736.2475,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "贵钢": {
+    "parts": [
+      {
+        "x": 3269.0535,
+        "y": 1806.8764,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "富源北路": {
+    "parts": [
+      {
+        "x": 3333.4368,
+        "y": 1859.6928,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "森林公园": {
+    "parts": [
+      {
+        "x": 3607.8128,
+        "y": 1892.8072,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "见龙洞": {
+    "parts": [
+      {
+        "x": 3702.502,
+        "y": 1883.7541,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "龙洞堡机场": {
+    "parts": [
+      {
+        "x": 3866.2483,
+        "y": 1911.8746,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "小碧": {
+    "parts": [
+      {
+        "x": 3777.4989,
+        "y": 2001.2505,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "云盘": {
+    "parts": [
+      {
+        "x": 3698.4321,
+        "y": 2048.1208,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "中兴路": {
+    "parts": [
+      {
+        "x": 3674.9979,
+        "y": 2161.8768,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "2"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "桐木岭": {
+    "parts": [
+      {
+        "x": 2810.3113,
+        "y": 3537.5003,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "浪风关": {
+    "parts": [
+      {
+        "x": 2779.6919,
+        "y": 3410.936,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "花溪南站": {
+    "parts": [
+      {
+        "x": 2772.1884,
+        "y": 3311.2503,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "明珠大道": {
+    "parts": [
+      {
+        "x": 2784.3859,
+        "y": 3250.313,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "学士路": {
+    "parts": [
+      {
+        "x": 2784.3818,
+        "y": 3120.3137,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "花溪公园": {
+    "parts": [
+      {
+        "x": 2779.3813,
+        "y": 2956.8759,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "贵州大学": {
+    "parts": [
+      {
+        "x": 2769.0667,
+        "y": 2842.4992,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "孔学堂": {
+    "parts": [
+      {
+        "x": 2763.1279,
+        "y": 2734.9997,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "十里河滩": {
+    "parts": [
+      {
+        "x": 2742.8102,
+        "y": 2568.1251,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "中曹司": {
+    "parts": [
+      {
+        "x": 2777.8701,
+        "y": 2321.4997,
+        "width": 18.4,
+        "height": 14.65,
+        "angle": 0,
+        "lines": [
+          "3",
+          "S1"
+        ],
+        "transfer": true,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "甘荫塘": {
+    "parts": [
+      {
+        "x": 2783.4404,
+        "y": 2148.4373,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "四方河": {
+    "parts": [
+      {
+        "x": 2826.8773,
+        "y": 2046.5637,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "皂角井": {
+    "parts": [
+      {
+        "x": 2864.0696,
+        "y": 1925.0009,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "太慈桥": {
+    "parts": [
+      {
+        "x": 2827.5026,
+        "y": 1824.0635,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "五里冲": {
+    "parts": [
+      {
+        "x": 2759.3713,
+        "y": 1764.9989,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "花果园": {
+    "parts": [
+      {
+        "x": 2846.253,
+        "y": 1700.3161,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "松花路": {
+    "parts": [
+      {
+        "x": 2892.1916,
+        "y": 1657.816,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "黔灵山公园": {
+    "parts": [
+      {
+        "x": 2956.8802,
+        "y": 1487.8028,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "贵医": {
+    "parts": [
+      {
+        "x": 3117.4991,
+        "y": 1403.7485,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "大营坡": {
+    "parts": [
+      {
+        "x": 3215.9411,
+        "y": 1317.5032,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "茶店": {
+    "parts": [
+      {
+        "x": 3279.9999,
+        "y": 1213.7497,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "顺海": {
+    "parts": [
+      {
+        "x": 3407.5026,
+        "y": 1141.5712,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "新添": {
+    "parts": [
+      {
+        "x": 3600.6236,
+        "y": 1048.1222,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "高新路": {
+    "parts": [
+      {
+        "x": 3674.9989,
+        "y": 1001.5567,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "师范学院": {
+    "parts": [
+      {
+        "x": 3826.8753,
+        "y": 1006.8883,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "东风": {
+    "parts": [
+      {
+        "x": 4046.2509,
+        "y": 990.3227,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "洛湾": {
+    "parts": [
+      {
+        "x": 4104.3764,
+        "y": 815.3125,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "3"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "皂角坝": {
+    "parts": [
+      {
+        "x": 942.4999,
+        "y": 2630.6254,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "贵安": {
+    "parts": [
+      {
+        "x": 1088.7483,
+        "y": 2692.5038,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "大科城": {
+    "parts": [
+      {
+        "x": 1196.8749,
+        "y": 2743.4377,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "数谷大道": {
+    "parts": [
+      {
+        "x": 1274.3753,
+        "y": 2777.1869,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "星月湖": {
+    "parts": [
+      {
+        "x": 1461.561,
+        "y": 2794.0568,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "大龙井": {
+    "parts": [
+      {
+        "x": 1608.4375,
+        "y": 2784.687,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "天河潭": {
+    "parts": [
+      {
+        "x": 1934.6893,
+        "y": 2849.3809,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "石板哨": {
+    "parts": [
+      {
+        "x": 2350.3151,
+        "y": 2560.942,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "金竹": {
+    "parts": [
+      {
+        "x": 2595.6249,
+        "y": 2474.3748,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "锦江路": {
+    "parts": [
+      {
+        "x": 2973.4433,
+        "y": 2230.0032,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  },
+  "小河": {
+    "parts": [
+      {
+        "x": 3001.5686,
+        "y": 2135.9392,
+        "width": 13.5,
+        "height": 13.5,
+        "angle": 0,
+        "lines": [
+          "S1"
+        ],
+        "transfer": false,
+        "ringScale": 1.35
+      }
+    ]
+  }
+}

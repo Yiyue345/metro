@@ -1,0 +1,1347 @@
+{
+  "lines": {
+    "1": [
+      "窦官",
+      "下麦西",
+      "老湾塘",
+      "阅山湖公园",
+      "林城西路",
+      "观山湖公园",
+      "国际生态会议中心",
+      "阳关",
+      "新寨",
+      "白鹭湖",
+      "贵阳北站",
+      "雅关",
+      "南垭路",
+      "八鸽岩",
+      "北京路",
+      "喷水池",
+      "中山西路",
+      "河滨公园",
+      "贵阳火车站",
+      "沙冲路",
+      "望城坡",
+      "珠江路",
+      "长江路",
+      "清水江路",
+      "小孟工业园"
+    ],
+    "2": [
+      "白云北路",
+      "白云中路",
+      "云峰大道",
+      "泉湖公园",
+      "枫林路",
+      "诚信路",
+      "林城西路",
+      "观山西路",
+      "兴筑路",
+      "金阳医院",
+      "金阳南路",
+      "茶园",
+      "百花大道",
+      "马王庙",
+      "北京西路",
+      "改茶路",
+      "黔春路",
+      "延安西路",
+      "紫林庵",
+      "喷水池",
+      "阳明祠",
+      "省人民医院",
+      "宝山南路",
+      "油榨街",
+      "贵钢",
+      "富源北路",
+      "森林公园",
+      "见龙洞",
+      "龙洞堡机场",
+      "小碧",
+      "云盘",
+      "中兴路"
+    ],
+    "3": [
+      "桐木岭",
+      "浪风关",
+      "花溪南站",
+      "明珠大道",
+      "学士路",
+      "花溪公园",
+      "贵州大学",
+      "孔学堂",
+      "十里河滩",
+      "中曹司",
+      "甘荫塘",
+      "四方河",
+      "皂角井",
+      "太慈桥",
+      "五里冲",
+      "花果园",
+      "松花路",
+      "延安西路",
+      "黔灵山公园",
+      "北京路",
+      "贵医",
+      "大营坡",
+      "茶店",
+      "顺海",
+      "新添",
+      "高新路",
+      "师范学院",
+      "东风",
+      "洛湾"
+    ],
+    "S1": [
+      "皂角坝",
+      "贵安",
+      "大科城",
+      "数谷大道",
+      "星月湖",
+      "大龙井",
+      "天河潭",
+      "石板哨",
+      "金竹",
+      "中曹司",
+      "锦江路",
+      "小河",
+      "望城坡"
+    ]
+  },
+  "stations": [
+    {
+      "id": "窦官",
+      "sourceName": "窦官",
+      "gcj02": "106.569271,26.653414",
+      "aliases": [
+        "Dou Guan",
+        "douguan",
+        "窦官站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "下麦西",
+      "sourceName": "下麦西",
+      "gcj02": "106.579946,26.655046",
+      "aliases": [
+        "xia mai xi",
+        "xiamaixi",
+        "下麦西站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "老湾塘",
+      "sourceName": "老湾塘",
+      "gcj02": "106.590209,26.648316",
+      "aliases": [
+        "lao wan tang",
+        "laowantang",
+        "老湾塘站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "阅山湖公园",
+      "sourceName": "阅山湖公园",
+      "gcj02": "106.608246,26.645964",
+      "aliases": [
+        "yue shan hu gong yuan",
+        "yueshanhugongyuan",
+        "阅山湖公园站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "林城西路",
+      "sourceName": "林城西路",
+      "gcj02": "106.617487,26.645228",
+      "aliases": [
+        "Lin Cheng Xi Lu",
+        "linchengxilu",
+        "林城西路站"
+      ],
+      "lines": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "观山湖公园",
+      "sourceName": "观山湖公园",
+      "gcj02": "106.631581,26.645087",
+      "aliases": [
+        "guan shan hu gong yuan",
+        "guanshanhugongyuan",
+        "观山湖公园站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "国际生态会议中心",
+      "sourceName": "国际生态会议中心",
+      "gcj02": "106.648565,26.645633",
+      "aliases": [
+        "guo ji sheng tai hui yi zhong xin",
+        "guojishengtaihuiyizhongxin",
+        "国际生态会议中心站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "阳关",
+      "sourceName": "阳关",
+      "gcj02": "106.655737,26.639058",
+      "aliases": [
+        "yang guan",
+        "yangguan",
+        "阳关站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "新寨",
+      "sourceName": "新寨",
+      "gcj02": "106.654321,26.629075",
+      "aliases": [
+        "xin zhai",
+        "xinzhai",
+        "新寨站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "白鹭湖",
+      "sourceName": "白鹭湖",
+      "gcj02": "106.661739,26.619642",
+      "aliases": [
+        "bai lu hu",
+        "bailuhu",
+        "白鹭湖站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "贵阳北站",
+      "sourceName": "贵阳北站",
+      "gcj02": "106.675334,26.619512",
+      "aliases": [
+        "gui yang bei zhan",
+        "guiyangbeizhan",
+        "贵阳火车北站",
+        "Guiyang North Railway Station"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "雅关",
+      "sourceName": "雅关",
+      "gcj02": "106.702330,26.636544",
+      "aliases": [
+        "ya guan",
+        "yaguan",
+        "雅关站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "南垭路",
+      "sourceName": "南垭路",
+      "gcj02": "106.704979,26.615794",
+      "aliases": [
+        "nan ya lu",
+        "nanyalu",
+        "南垭路站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "八鸽岩",
+      "sourceName": "八鸽岩",
+      "gcj02": "106.703101,26.596972",
+      "aliases": [
+        "ba ge yan",
+        "bageyan",
+        "八鸽岩站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "北京路",
+      "sourceName": "北京路",
+      "gcj02": "106.706819,26.593213",
+      "aliases": [
+        "Bei Jing Lu",
+        "beijinglu",
+        "北京路站"
+      ],
+      "lines": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "id": "喷水池",
+      "sourceName": "喷水池",
+      "gcj02": "106.710272,26.583623",
+      "aliases": [
+        "Pen Shui Chi",
+        "penshuichi",
+        "喷水池站"
+      ],
+      "lines": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "id": "中山西路",
+      "sourceName": "中山西路",
+      "gcj02": "106.709770,26.577099",
+      "aliases": [
+        "zhong shan xi lu",
+        "zhongshanxilu",
+        "中山西路站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "河滨公园",
+      "sourceName": "河滨公园",
+      "gcj02": "106.707840,26.569234",
+      "aliases": [
+        "he bin gong yuan",
+        "hebingongyuan",
+        "河滨公园站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "贵阳火车站",
+      "sourceName": "贵阳火车站",
+      "gcj02": "106.703395,26.557631",
+      "aliases": [
+        "gui yang huo che zhan",
+        "guiyanghuochezhan",
+        "贵阳站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "沙冲路",
+      "sourceName": "沙冲路",
+      "gcj02": "106.703009,26.549737",
+      "aliases": [
+        "sha chong lu",
+        "shachonglu",
+        "沙冲路站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "望城坡",
+      "sourceName": "望城坡",
+      "gcj02": "106.712279,26.536496",
+      "aliases": [
+        "Wang Cheng Po",
+        "wangchengpo",
+        "望城坡站"
+      ],
+      "lines": [
+        "1",
+        "S1"
+      ]
+    },
+    {
+      "id": "珠江路",
+      "sourceName": "珠江路",
+      "gcj02": "106.710916,26.526198",
+      "aliases": [
+        "zhu jiang lu",
+        "zhujianglu",
+        "珠江路站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "长江路",
+      "sourceName": "长江路",
+      "gcj02": "106.711012,26.517896",
+      "aliases": [
+        "chang jiang lu",
+        "changjianglu",
+        "长江路站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "清水江路",
+      "sourceName": "清水江路",
+      "gcj02": "106.709301,26.507042",
+      "aliases": [
+        "qing shui jiang lu",
+        "qingshuijianglu",
+        "清水江路站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "小孟工业园",
+      "sourceName": "小孟工业园",
+      "gcj02": "106.709631,26.497717",
+      "aliases": [
+        "xiao meng gong ye yuan",
+        "xiaomenggongyeyuan",
+        "小孟工业园站"
+      ],
+      "lines": [
+        "1"
+      ]
+    },
+    {
+      "id": "白云北路",
+      "sourceName": "白云北路",
+      "gcj02": "106.625255,26.692439",
+      "aliases": [
+        "Bai Yun Bei Lu",
+        "baiyunbeilu",
+        "白云北路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "白云中路",
+      "sourceName": "白云中路",
+      "gcj02": "106.63138,26.683171",
+      "aliases": [
+        "Bai Yun Zhong Lu",
+        "baiyunzhonglu",
+        "白云中路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "云峰大道",
+      "sourceName": "云峰大道",
+      "gcj02": "106.62506,26.678026",
+      "aliases": [
+        "Yun Feng Da Dao",
+        "yunfengdadao",
+        "云峰大道站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "泉湖公园",
+      "sourceName": "泉湖公园",
+      "gcj02": "106.621795,26.66914",
+      "aliases": [
+        "Quan Hu Gong Yuan",
+        "quanhugongyuan",
+        "泉湖公园站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "枫林路",
+      "sourceName": "枫林路",
+      "gcj02": "106.61757,26.661408",
+      "aliases": [
+        "Feng Lin Lu",
+        "fenglinlu",
+        "枫林路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "诚信路",
+      "sourceName": "诚信路",
+      "gcj02": "106.617569,26.651159",
+      "aliases": [
+        "Cheng Xin Lu",
+        "chengxinlu",
+        "诚信路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "观山西路",
+      "sourceName": "观山西路",
+      "gcj02": "106.61702,26.634981",
+      "aliases": [
+        "Guan Shan Xi Lu",
+        "guanshanxilu",
+        "观山西路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "兴筑路",
+      "sourceName": "兴筑路",
+      "gcj02": "106.616523,26.623167",
+      "aliases": [
+        "Xing Zhu Lu",
+        "xingzhulu",
+        "兴筑路站",
+        "Xinzhu Road"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "金阳医院",
+      "sourceName": "金阳医院",
+      "gcj02": "106.621249,26.611661",
+      "aliases": [
+        "Jin Yang Yi Yuan",
+        "jinyangyiyuan",
+        "金阳医院站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "金阳南路",
+      "sourceName": "金阳南路",
+      "gcj02": "106.619938,26.603303",
+      "aliases": [
+        "Jin Yang Nan Lu",
+        "jinyangnanlu",
+        "金阳南路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "茶园",
+      "sourceName": "茶园",
+      "gcj02": "106.623881,26.596805",
+      "aliases": [
+        "Cha Yuan",
+        "chayuan",
+        "茶园站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "百花大道",
+      "sourceName": "百花大道",
+      "gcj02": "106.636582,26.589454",
+      "aliases": [
+        "Bai Hua Da Dao",
+        "baihuadadao",
+        "百花大道站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "马王庙",
+      "sourceName": "马王庙",
+      "gcj02": "106.653293,26.586923",
+      "aliases": [
+        "Ma Wang Miao",
+        "mawangmiao",
+        "马王庙站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "北京西路",
+      "sourceName": "北京西路",
+      "gcj02": "106.660436,26.592642",
+      "aliases": [
+        "Bei Jing Xi Lu",
+        "beijingxilu",
+        "北京西路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "改茶路",
+      "sourceName": "改茶路",
+      "gcj02": "106.667507,26.583797",
+      "aliases": [
+        "Gai Cha Lu",
+        "gaichalu",
+        "改茶路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "黔春路",
+      "sourceName": "黔春路",
+      "gcj02": "106.679940,26.580707",
+      "aliases": [
+        "Qian Chun Lu",
+        "qianchunlu",
+        "黔春路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "延安西路",
+      "sourceName": "延安西路",
+      "gcj02": "106.697750,26.581929",
+      "aliases": [
+        "Yan An Xi Lu",
+        "yananxilu",
+        "延安西路站",
+        "West Yan’an Road"
+      ],
+      "lines": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "紫林庵",
+      "sourceName": "紫林庵",
+      "gcj02": "106.705365,26.582337",
+      "aliases": [
+        "Zi Lin An",
+        "zilinan",
+        "紫林庵站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "阳明祠",
+      "sourceName": "阳明祠",
+      "gcj02": "106.723111,26.582990",
+      "aliases": [
+        "Yang Ming Ci",
+        "yangmingci",
+        "阳明祠站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "省人民医院",
+      "sourceName": "省人民医院",
+      "gcj02": "106.724577,26.577308",
+      "aliases": [
+        "Sheng Ren Min Yi Yuan",
+        "shengrenminyiyuan",
+        "省人民医院站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "宝山南路",
+      "sourceName": "宝山南路",
+      "gcj02": "106.729154,26.570346",
+      "aliases": [
+        "Bao Shan Nan Lu",
+        "baoshannanlu",
+        "宝山南路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "油榨街",
+      "sourceName": "油榨街",
+      "gcj02": "106.731750,26.562296",
+      "aliases": [
+        "You Zha Jie",
+        "youzhajie",
+        "油榨街站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "贵钢",
+      "sourceName": "贵钢",
+      "gcj02": "106.731897,26.554461",
+      "aliases": [
+        "Gui Gang",
+        "guigang",
+        "贵钢站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "富源北路",
+      "sourceName": "富源北路",
+      "gcj02": "106.738754,26.549254",
+      "aliases": [
+        "Fu Yuan Bei Lu",
+        "fuyuanbeilu",
+        "富源北路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "森林公园",
+      "sourceName": "森林公园",
+      "gcj02": "106.770644,26.546210",
+      "aliases": [
+        "Sen Lin Gong Yuan",
+        "senlingongyuan",
+        "森林公园站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "见龙洞",
+      "sourceName": "见龙洞",
+      "gcj02": "106.780787,26.546959",
+      "aliases": [
+        "Jian Long Dong",
+        "jianlongdong",
+        "见龙洞站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "龙洞堡机场",
+      "sourceName": "龙洞堡机场",
+      "gcj02": "106.798835,26.543783",
+      "aliases": [
+        "Long Dong Bao Ji Chang",
+        "longdongbaojichang",
+        "贵阳龙洞堡国际机场",
+        "龙洞堡国际机场",
+        "龙洞堡站",
+        "KWE",
+        "龙洞堡机场站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "小碧",
+      "sourceName": "小碧",
+      "gcj02": "106.789144,26.534948",
+      "aliases": [
+        "Xiao Bi",
+        "xiaobi",
+        "小碧站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "云盘",
+      "sourceName": "云盘",
+      "gcj02": "106.780733,26.530491",
+      "aliases": [
+        "Yun Pan",
+        "yunpan",
+        "云盘站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "中兴路",
+      "sourceName": "中兴路",
+      "gcj02": "106.777530,26.518927",
+      "aliases": [
+        "Zhong Xing Lu",
+        "zhongxinglu",
+        "中兴路站"
+      ],
+      "lines": [
+        "2"
+      ]
+    },
+    {
+      "id": "桐木岭",
+      "sourceName": "桐木岭(省委党校)",
+      "gcj02": "106.680366,26.379374",
+      "aliases": [
+        "Tong Mu Ling (Sheng Wei Dang Xiao)",
+        "tongmuling(shengweidangxiao)",
+        "省委党校",
+        "桐木岭(省委党校)",
+        "桐木岭（省委党校）",
+        "桐木岭站",
+        "Tongmuling(Party School of the CPC Guizhou Provincial Committee)"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "浪风关",
+      "sourceName": "浪风关",
+      "gcj02": "106.676923,26.392348",
+      "aliases": [
+        "Lang Feng Guan",
+        "langfengguan",
+        "浪风关站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "花溪南站",
+      "sourceName": "花溪南站",
+      "gcj02": "106.676155,26.402231",
+      "aliases": [
+        "Hua Xi Nan Zhan",
+        "huaxinanzhan"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "明珠大道",
+      "sourceName": "明珠大道",
+      "gcj02": "106.677585,26.408588",
+      "aliases": [
+        "Ming Zhu Da Dao",
+        "mingzhudadao",
+        "明珠大道站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "学士路",
+      "sourceName": "学士路",
+      "gcj02": "106.677553,26.421643",
+      "aliases": [
+        "Xue Shi Lu",
+        "xueshilu",
+        "学士路站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "花溪公园",
+      "sourceName": "花溪公园",
+      "gcj02": "106.676972,26.438582",
+      "aliases": [
+        "Hua Xi Gong Yuan",
+        "huaxigongyuan",
+        "花溪公园站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "贵州大学",
+      "sourceName": "贵州大学",
+      "gcj02": "106.675885,26.449770",
+      "aliases": [
+        "Gui Zhou Da Xue",
+        "guizhoudaxue",
+        "贵州大学站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "孔学堂",
+      "sourceName": "孔学堂",
+      "gcj02": "106.675083,26.460181",
+      "aliases": [
+        "Kong Xue Tang",
+        "kongxuetang",
+        "孔学堂站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "十里河滩",
+      "sourceName": "十里河滩",
+      "gcj02": "106.672691,26.477729",
+      "aliases": [
+        "Shi Li He Tan",
+        "shilihetan",
+        "十里河滩站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "中曹司",
+      "sourceName": "中曹司",
+      "gcj02": "106.676724,26.502722",
+      "aliases": [
+        "Zhong Cao Si",
+        "zhongcaosi",
+        "中曹司站"
+      ],
+      "lines": [
+        "3",
+        "S1"
+      ]
+    },
+    {
+      "id": "甘荫塘",
+      "sourceName": "甘荫塘",
+      "gcj02": "106.677417,26.519684",
+      "aliases": [
+        "Gan Yin Tang",
+        "ganyintang",
+        "甘荫塘站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "四方河",
+      "sourceName": "四方河(省中医院)",
+      "gcj02": "106.682159,26.530236",
+      "aliases": [
+        "Si Fang He (Sheng Zhong Yi Yuan)",
+        "sifanghe(shengzhongyiyuan)",
+        "省中医院",
+        "四方河(省中医院)",
+        "四方河（省中医院）",
+        "四方河站",
+        "Sifanghe(Guizhou Branch Hospital of Guangdong Provincial Hospital of Traditional Chinese Medicine)"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "皂角井",
+      "sourceName": "皂角井",
+      "gcj02": "106.686440,26.542530",
+      "aliases": [
+        "Zao Jiao Jing",
+        "zaojiaojing",
+        "皂角井站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "太慈桥",
+      "sourceName": "太慈桥",
+      "gcj02": "106.682421,26.552943",
+      "aliases": [
+        "Tai Ci Qiao",
+        "taiciqiao",
+        "太慈桥站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "五里冲",
+      "sourceName": "五里冲",
+      "gcj02": "106.675079,26.559555",
+      "aliases": [
+        "Wu Li Chong",
+        "wulichong",
+        "五里冲站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "花果园",
+      "sourceName": "花果园",
+      "gcj02": "106.685163,26.565768",
+      "aliases": [
+        "Hua Guo Yuan",
+        "huaguoyuan",
+        "花果园站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "松花路",
+      "sourceName": "松花路",
+      "gcj02": "106.689587,26.569567",
+      "aliases": [
+        "Song Hua Lu",
+        "songhualu",
+        "松花路站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "黔灵山公园",
+      "sourceName": "黔灵山公园",
+      "gcj02": "106.697128,26.587777",
+      "aliases": [
+        "Qian Ling Shan Gong Yuan",
+        "qianlingshangongyuan",
+        "黔灵山公园站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "贵医",
+      "sourceName": "贵医",
+      "gcj02": "106.714878,26.595881",
+      "aliases": [
+        "Gui Yi",
+        "guiyi",
+        "贵医站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "大营坡",
+      "sourceName": "大营坡",
+      "gcj02": "106.725775,26.604633",
+      "aliases": [
+        "Da Ying Po",
+        "dayingpo",
+        "大营坡站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "茶店",
+      "sourceName": "茶店",
+      "gcj02": "106.732883,26.615031",
+      "aliases": [
+        "Cha Dian",
+        "chadian",
+        "茶店站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "顺海",
+      "sourceName": "顺海",
+      "gcj02": "106.747986,26.623105",
+      "aliases": [
+        "Shun Hai",
+        "shunhai",
+        "顺海站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "新添",
+      "sourceName": "新添",
+      "gcj02": "106.769295,26.631877",
+      "aliases": [
+        "Xin Tian",
+        "xintian",
+        "新添站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "高新路",
+      "sourceName": "高新路",
+      "gcj02": "106.777158,26.636372",
+      "aliases": [
+        "Gao Xin Lu",
+        "gaoxinlu",
+        "高新路站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "师范学院",
+      "sourceName": "师范学院",
+      "gcj02": "106.794970,26.635616",
+      "aliases": [
+        "Shi Fan Xue Yuan",
+        "shifanxueyuan",
+        "师范学院站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "东风",
+      "sourceName": "东风(贵黔医院)",
+      "gcj02": "106.819027,26.637366",
+      "aliases": [
+        "Dong Feng (Gui Qian Yi Yuan)",
+        "dongfeng(guiqianyiyuan)",
+        "贵黔医院",
+        "东风(贵黔医院)",
+        "东风（贵黔医院）",
+        "东风站",
+        "Dongfeng(Guiqian International General Hospital)"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "洛湾",
+      "sourceName": "洛湾",
+      "gcj02": "106.826012,26.654985",
+      "aliases": [
+        "Luo Wan",
+        "luowan",
+        "洛湾站"
+      ],
+      "lines": [
+        "3"
+      ]
+    },
+    {
+      "id": "皂角坝",
+      "sourceName": "皂角坝",
+      "gcj02": "106.468808,26.471391",
+      "aliases": [
+        "Zao Jiao Ba",
+        "zaojiaoba",
+        "皂角坝站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "贵安",
+      "sourceName": "贵安站",
+      "gcj02": "106.485569,26.465576",
+      "aliases": [
+        "Gui An Zhan",
+        "guianzhan",
+        "贵安站",
+        "Gui’an"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "大科城",
+      "sourceName": "大科城",
+      "gcj02": "106.498476,26.460346",
+      "aliases": [
+        "Da Ke Cheng",
+        "dakecheng",
+        "大科城站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "数谷大道",
+      "sourceName": "数谷大道",
+      "gcj02": "106.506887,26.456987",
+      "aliases": [
+        "Shu Gu Da Dao",
+        "shugudadao",
+        "数谷大道站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "星月湖",
+      "sourceName": "星月湖",
+      "gcj02": "106.527969,26.454681",
+      "aliases": [
+        "Xing Yue Hu",
+        "xingyuehu",
+        "星月湖站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "大龙井",
+      "sourceName": "大龙井",
+      "gcj02": "106.545805,26.455731",
+      "aliases": [
+        "Da Long Jing",
+        "dalongjing",
+        "大龙井站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "天河潭",
+      "sourceName": "天河潭",
+      "gcj02": "106.581687,26.449037",
+      "aliases": [
+        "Tian He Tan",
+        "tianhetan",
+        "天河潭站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "石板哨",
+      "sourceName": "石板哨",
+      "gcj02": "106.628656,26.478858",
+      "aliases": [
+        "Shi Ban Shao",
+        "shibanshao",
+        "石板哨站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "金竹",
+      "sourceName": "金竹",
+      "gcj02": "106.656008,26.487089",
+      "aliases": [
+        "Jin Zhu",
+        "jinzhu",
+        "金竹站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "锦江路",
+      "sourceName": "锦江路",
+      "gcj02": "106.698498,26.511396",
+      "aliases": [
+        "Jin Jiang Lu",
+        "jinjianglu",
+        "锦江路站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    },
+    {
+      "id": "小河",
+      "sourceName": "小河",
+      "gcj02": "106.702015,26.521618",
+      "aliases": [
+        "Xiao He",
+        "xiaohe",
+        "小河站"
+      ],
+      "lines": [
+        "S1"
+      ]
+    }
+  ]
+}

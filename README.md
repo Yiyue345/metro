@@ -1,23 +1,28 @@
 # 地铁足迹
 
-成都、东莞、杭州、昆明、南宁、绍兴、深圳与武汉共用一个 Astro 网站，只提供在线地图，通过左上角按城市名拼音排序的城市列表切换。
+北京、成都、大连、东莞、贵阳、杭州、昆明、南宁、绍兴、沈阳、深圳、天津与武汉共用一个 Astro 网站，只提供在线地图，通过左上角按城市名拼音排序的城市列表切换。
 
 | 城市 | 页面 | 独立数据与资源 |
 | --- | --- | --- |
+| 北京 | `/beijing/` | `beijing/data/`、`beijing/public/` |
 | 成都 | `/chengdu/` | `chengdu/data/`、`chengdu/public/` |
+| 大连 | `/dalian/` | `dalian/data/`、`dalian/public/` |
 | 东莞 | `/dongguan/` | `dongguan/data/`、`dongguan/public/` |
+| 贵阳 | `/guiyang/` | `guiyang/data/`、`guiyang/public/` |
 | 杭州 | `/hangzhou/` | `hangzhou/data/`、`hangzhou/public/` |
 | 昆明 | `/kunming/` | `kunming/data/`、`kunming/public/` |
 | 南宁 | `/nanning/` | `nanning/data/`、`nanning/public/` |
 | 绍兴 | `/shaoxing/` | `shaoxing/data/`、`shaoxing/public/` |
+| 沈阳 | `/shenyang/` | `shenyang/data/`、`shenyang/public/` |
 | 深圳 | `/` | `shenzhen/src/data/`、`shenzhen/public/` |
+| 天津 | `/tianjin/` | `tianjin/data/`、`tianjin/public/` |
 | 武汉 | `/wuhan/` | `wuhan/data/`、`wuhan/public/` |
 
 另有 `/about/` 关于页，正文由 `shenzhen/src/content/about.md` 编辑，支持 Markdown。
 
 **新增城市或更新参考图前，必须完整阅读 [参考图地图实现流程](docs/NEW_CITY_WORKFLOW.md)。** 该文档涵盖范围、坐标、图面提取、换乘拓扑、标签、三类标识、共享接入和交付检查；执行入口见 [AGENTS.md](AGENTS.md)。
 
-线路选择使用紧凑自适应网格，按图标原始比例排列，横向标牌占两格。深圳以外六城的46份线徽已逐条复核，南宁采用用户指定的导向版式；来源、重建方式和验证记录见 [线路标识说明](shenzhen/LINE_SIGNS.md)。
+线路选择使用紧凑自适应网格，按图标原始比例排列，横向标牌占两格。南宁采用用户指定的导向版式；来源、重建方式和验证记录见 [线路标识说明](shenzhen/LINE_SIGNS.md)。
 
 ## 启动与构建
 

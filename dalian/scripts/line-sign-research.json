@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-13",
+  "lines": {
+    "1": {
+      "url": "https://commons.wikimedia.org/wiki/File:DLM_Line_1_icon.svg",
+      "sha256": "5f9df4db7eb7394999c2358699dff1953f386a33556eec5426b6b2f1808f8333",
+      "color": "#008549",
+      "viewBox": "0 0 253.3 133",
+      "design": "横版，左侧白色线路编号，右侧白色号线和 Line 编号"
+    },
+    "2": {
+      "url": "https://commons.wikimedia.org/wiki/File:DLM_Line_2_icon.svg",
+      "sha256": "4c9da053ac90ac63e04e4b1cbe2e13ffdd145e158c26e74ad5be714e006d7f39",
+      "color": "#0066ac",
+      "viewBox": "0 0 253.3 133",
+      "design": "横版，左侧白色线路编号，右侧白色号线和 Line 编号"
+    },
+    "3": {
+      "url": "https://commons.wikimedia.org/wiki/File:DLM_Line_3_icon.svg",
+      "sha256": "846eba70fe20623cacf38bbb3ed4450f7208efdd8c36cffd3b655ad4c8740a04",
+      "color": "#DE0079",
+      "viewBox": "0 0 512 269",
+      "design": "横版，左侧白色线路编号，右侧白色号线和 Line 编号"
+    },
+    "5": {
+      "url": "https://commons.wikimedia.org/wiki/File:DLM_Line_5_icon.svg",
+      "sha256": "ae3c96e4993706d35b84b1890efa376ce0e2e1b8133e548fd3942c1339dc1c0e",
+      "color": "#da291c",
+      "viewBox": "0 0 512 269",
+      "design": "横版，左侧白色线路编号，右侧白色号线和 Line 编号"
+    },
+    "12": {
+      "url": "https://commons.wikimedia.org/wiki/File:DLM_Line_12_icon.svg",
+      "sha256": "6cfe596fbcf6c345129dc695c2e13d7e1a804f3005c3246398738c6f34ad739e",
+      "color": "#4D4498",
+      "viewBox": "0 0 512 269",
+      "design": "横版，左侧白色线路编号，右侧白色号线和 Line 编号"
+    },
+    "13": {
+      "url": "https://commons.wikimedia.org/wiki/File:DLM_Line_13_icon.svg",
+      "sha256": "87d3d9e5d713a6b86a92350edfc026a64bea37f733a519712da795afcf045b69",
+      "color": "#FFE400",
+      "viewBox": "0 0 512 269",
+      "design": "横版，左侧白色线路编号，右侧白色号线和 Line 编号"
+    }
+  }
+}

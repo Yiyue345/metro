@@ -1,0 +1,33 @@
+{
+  "edition": "2026.12",
+  "author": "简办动态演示",
+  "sourceSize": [
+    5600,
+    4000
+  ],
+  "sha256": {
+    "plain": "422d58e9ecc1a1994826c40327cca69eb5baf63dc8cfed59ca591c80091b2489",
+    "map": "3ebba50bddf6b0cb271cc04a72b63ee37e7760e11fe7fb6ac00e071f73713953"
+  },
+  "mainCrop": [
+    660,
+    0,
+    4710,
+    4000
+  ],
+  "canvas": {
+    "width": 4050,
+    "height": 4750,
+    "edition": "2026.12"
+  },
+  "sourceSnapshot": {
+    "url": "https://map.amap.com/service/subway?srhdata=1100_drw_beijing.json",
+    "sha256": "c632b7865e561e41ba85dd3ffa959a9352c4cd7e5d9f011804199bcfdcc6766c",
+    "crs": "GCJ-02"
+  },
+  "lookup": {
+    "scope": "简办动态演示 2026.12 运营版彩色线网",
+    "atlas": "Source plain and source map use the same main pixel coordinates",
+    "tram": "https://www.mtr.bj.cn/service/line/distable/Yizhuang%20T1%20Line.html"
+  }
+}

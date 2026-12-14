@@ -1,0 +1,52 @@
+{
+  "paired": [
+    {
+      "line": "1",
+      "sections": [
+        "1号线",
+        "八通线"
+      ],
+      "operation": "全程贯通"
+    },
+    {
+      "line": "4",
+      "sections": [
+        "4号线",
+        "大兴线"
+      ],
+      "operation": "贯通、含区间车"
+    }
+  ],
+  "throughServices": [
+    [
+      "9",
+      "fangshan"
+    ]
+  ],
+  "conditional": [
+    {
+      "lines": [
+        "9",
+        "fangshan"
+      ],
+      "via": "郭公庄",
+      "operation": "工作日部分列车经联络线跨线运营",
+      "source": "https://www.bjfsh.gov.cn/zhxw/fsb/202301/P020230119617837141562.pdf"
+    }
+  ],
+  "directed": [
+    {
+      "line": "capital-airport",
+      "stops": [
+        "北新桥",
+        "东直门",
+        "三元桥",
+        "3号航站楼",
+        "2号航站楼",
+        "三元桥",
+        "东直门",
+        "北新桥"
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@ export const railwayTransportModes = {
   '南昆客运专线': 'highSpeedRail', '南凭高速铁路': 'highSpeedRail', '柳南客运专线': 'highSpeedRail',
   '南广铁路': 'highSpeedRail', '南钦铁路': 'highSpeedRail', '贵南高速铁路': 'highSpeedRail',
   '南珠高铁南玉段': 'highSpeedRail',
+  '贵阳市域快铁西南环线': 'rail', '贵开铁路': 'rail', '贵广高速铁路': 'highSpeedRail',
   '沪昆铁路': 'rail', '成昆铁路': 'rail',
   '成灌铁路': 'rail', '成蒲铁路': 'rail', '遂成铁路': 'rail', '成花铁路': 'rail',
   '西成客运专线': 'highSpeedRail', '成贵客运专线': 'highSpeedRail',
@@ -21,6 +22,11 @@ export const railwayTransportModes = {
   '杭昌高速铁路': 'highSpeedRail', '合杭高速铁路': 'highSpeedRail', '杭台高速铁路': 'highSpeedRail',
   '京广铁路': 'rail', '京广汉口联络线': 'rail', '武昌南环铁路': 'rail', '武咸城际铁路': 'rail',
   '京广高速铁路': 'highSpeedRail', '合武铁路': 'highSpeedRail', '汉孝城际铁路': 'highSpeedRail', '武九客运专线': 'highSpeedRail',
+  '沈大铁路': 'rail', '沈大高速铁路': 'highSpeedRail', '沈丹客运专线': 'highSpeedRail',
+  '京哈铁路': 'rail', '京沪铁路': 'rail', '北京地下直径线': 'rail', '京九铁路': 'rail', '津山铁路': 'rail',
+  '京雄城际铁路': 'highSpeedRail', '京沪高速铁路': 'highSpeedRail', '京津城际铁路': 'highSpeedRail', '京张高速铁路': 'highSpeedRail',
+  '京哈高速铁路': 'highSpeedRail', '怀兴城际铁路': 'highSpeedRail', '津兴城际铁路': 'highSpeedRail', '京唐城际铁路': 'highSpeedRail', '京滨城际铁路': 'highSpeedRail',
+  '津秦高速铁路': 'highSpeedRail', '津保铁路': 'highSpeedRail',
   '穗深城际铁路': 'gdIntercity', '广惠城际铁路': 'gdIntercity',
 };
 

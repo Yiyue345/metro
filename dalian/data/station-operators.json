@@ -1,0 +1,16 @@
+{
+  "metro": {
+    "id": "dalian-metro",
+    "name": "大连地铁",
+    "company": "大连地铁运营有限公司",
+    "url": "https://www.dltransgrp.com/",
+    "logo": "/dalian/operators/metro.png"
+  },
+  "five": {
+    "id": "crec-five",
+    "name": "中国中铁",
+    "company": "中铁大连地铁五号线有限公司",
+    "url": "https://www.crecg.com/web/xwzx61/zfgsdt39/2025021110093161700/index.html",
+    "logo": "/dalian/operators/crec.png"
+  }
+}

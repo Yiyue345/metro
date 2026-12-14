@@ -1,22 +1,29 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { validateTransportTransfers, transportModeLabels } from '../src/data/transport-transfers.mjs';
 
 const cities = [
   ['深圳', new URL('../src/data/', import.meta.url)],
+  ['北京', new URL('../../beijing/data/', import.meta.url)],
+  ['大连', new URL('../../dalian/data/', import.meta.url)],
   ['东莞', new URL('../../dongguan/data/', import.meta.url)],
   ['南宁', new URL('../../nanning/data/', import.meta.url)],
   ['昆明', new URL('../../kunming/data/', import.meta.url)],
+  ['贵阳', new URL('../../guiyang/data/', import.meta.url)],
   ['杭州', new URL('../../hangzhou/data/', import.meta.url)],
   ['绍兴', new URL('../../shaoxing/data/', import.meta.url)],
   ['成都', new URL('../../chengdu/data/', import.meta.url)],
+  ['沈阳', new URL('../../shenyang/data/', import.meta.url)],
+  ['天津', new URL('../../tianjin/data/', import.meta.url)],
   ['武汉', new URL('../../wuhan/data/', import.meta.url)],
 ];
 const modes = new Set();
 let stationCount = 0, badgeCount = 0;
 for (const [city, directory] of cities) {
-  const source = readFileSync(new URL('stations.ts', directory), 'utf8');
-  const stations = JSON.parse(source.split('export const stations: Station[] = ')[1].replace(/;\s*$/, ''));
+  const operatingPath = new URL('operating-stations.json', directory);
+  const stations = existsSync(operatingPath)
+    ? JSON.parse(readFileSync(operatingPath, 'utf8'))
+    : JSON.parse(readFileSync(new URL('stations.ts', directory), 'utf8').split('export const stations: Station[] = ')[1].replace(/;\s*$/, ''));
   const transfers = JSON.parse(readFileSync(new URL('transport-transfers.json', directory), 'utf8'));
   validateTransportTransfers(transfers, new Set(stations.map(station => station.id)));
   if (city === '南宁') for (const id of ['火车站', '火车东站']) {

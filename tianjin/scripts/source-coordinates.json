@@ -1,0 +1,1274 @@
+{
+  "source": "https://map.amap.com/service/subway?srhdata=1200_drw_tianjin.json",
+  "suppliedSnapshotSHA256": "abab52abe5f4a553bfa5c732f10ca43229bff49f999881cb0a22f4ea36e61826",
+  "originalCRS": "GCJ-02",
+  "crs": "WGS84",
+  "stations": {
+    "刘园": {
+      "amapStationId": "120100021504002",
+      "original": "117.115904,39.207953",
+      "english": "LIUYUAN"
+    },
+    "瑞景新苑": {
+      "amapStationId": "120100021504003",
+      "original": "117.121860,39.200203",
+      "english": "RUIJINGXINYUAN"
+    },
+    "佳园里": {
+      "amapStationId": "120100021504004",
+      "original": "117.128158,39.191974",
+      "english": "JIAYUANLI"
+    },
+    "本溪路": {
+      "amapStationId": "120100021504005",
+      "original": "117.139463,39.185432",
+      "english": "BENXILU"
+    },
+    "勤俭道": {
+      "amapStationId": "120100021504006",
+      "original": "117.153675,39.178342",
+      "english": "QINJIANDAO"
+    },
+    "洪湖里": {
+      "amapStationId": "120100021504007",
+      "original": "117.161912,39.170889",
+      "english": "HONGHULI"
+    },
+    "西站": {
+      "amapStationId": "120100021325065",
+      "original": "117.166787,39.156977",
+      "english": "XIZHAN"
+    },
+    "西北角": {
+      "amapStationId": "120100021504009",
+      "original": "117.171661,39.146568",
+      "english": "XIBEIJIAO"
+    },
+    "西南角": {
+      "amapStationId": "120100021504010",
+      "original": "117.171996,39.137364",
+      "english": "XINANJIAO"
+    },
+    "二纬路": {
+      "amapStationId": "120100021504011",
+      "original": "117.174737,39.130318",
+      "english": "ERWEILU"
+    },
+    "海光寺": {
+      "amapStationId": "120100021504012",
+      "original": "117.177534,39.122349",
+      "english": "HAIGUANGSI"
+    },
+    "鞍山道": {
+      "amapStationId": "120100021504013",
+      "original": "117.187336,39.120355",
+      "english": "ANSHANDAO"
+    },
+    "营口道": {
+      "amapStationId": "120100021500015",
+      "original": "117.197685,39.118628",
+      "english": "YINGKOUDAO"
+    },
+    "小白楼": {
+      "amapStationId": "120100021504015",
+      "original": "117.215406,39.114911",
+      "english": "XIAOBAILOU"
+    },
+    "下瓦房": {
+      "amapStationId": "120100021321016",
+      "original": "117.222882,39.105249",
+      "english": "XIAWAFANG"
+    },
+    "南楼": {
+      "amapStationId": "120100021504017",
+      "original": "117.223877,39.095998",
+      "english": "NANLOU"
+    },
+    "土城": {
+      "amapStationId": "120100021321018",
+      "original": "117.232283,39.089216",
+      "english": "TUCHENG"
+    },
+    "陈塘庄": {
+      "amapStationId": "120100021504019",
+      "original": "117.248489,39.083497",
+      "english": "CHENTANGZHUANG"
+    },
+    "复兴门": {
+      "amapStationId": "120100021504020",
+      "original": "117.260182,39.077205",
+      "english": "FUXINGMEN"
+    },
+    "华山里": {
+      "amapStationId": "120100021504021",
+      "original": "117.261895,39.066160",
+      "english": "HUASHANLI"
+    },
+    "财经大学": {
+      "amapStationId": "120100021504022",
+      "original": "117.276919,39.063938",
+      "english": "CAIJINGDAXUE"
+    },
+    "双林": {
+      "amapStationId": "120100021504024",
+      "original": "117.292143,39.057365",
+      "english": "SHUANGLIN"
+    },
+    "李楼": {
+      "amapStationId": "120100021504025",
+      "original": "117.317171,39.054449",
+      "english": "LILOU"
+    },
+    "洪泥河东": {
+      "amapStationId": "120100021504027",
+      "original": "117.344889,39.047609",
+      "english": "HONGNIHEDONG"
+    },
+    "高庄子": {
+      "amapStationId": "120100021504028",
+      "original": "117.360797,39.043101",
+      "english": "GAOZHUANGZI"
+    },
+    "国家会展中心": {
+      "amapStationId": "120100021504030",
+      "original": "117.383988,39.028975",
+      "english": "GUOJIAHUIZHANZHONGXIN"
+    },
+    "国瑞路": {
+      "amapStationId": "120100021504031",
+      "original": "117.390747,39.021933",
+      "english": "GUORUILU"
+    },
+    "东沽路": {
+      "amapStationId": "120100021504032",
+      "original": "117.408398,39.012409",
+      "english": "DONGGULU"
+    },
+    "双桥河": {
+      "amapStationId": "120100021504034",
+      "original": "117.431298,39.002798",
+      "english": "SHUANGQIAOHE"
+    },
+    "滨海国际机场": {
+      "amapStationId": "120100021904021",
+      "original": "117.362628,39.132116",
+      "english": "BINHAIGUOJIJICHANG"
+    },
+    "空港经济区": {
+      "amapStationId": "120100021904020",
+      "original": "117.335,39.1577",
+      "english": "KONGGANGJINGJIQU"
+    },
+    "国山路": {
+      "amapStationId": "120100021904019",
+      "original": "117.31,39.1541",
+      "english": "GUOSHANLU"
+    },
+    "登州路": {
+      "amapStationId": "120100021904018",
+      "original": "117.296,39.1505",
+      "english": "DENGZHOULU"
+    },
+    "屿东城": {
+      "amapStationId": "120100021904017",
+      "original": "117.279840,39.147214",
+      "english": "YUDONGCHENG"
+    },
+    "翠阜新村": {
+      "amapStationId": "120100021904016",
+      "original": "117.258,39.144",
+      "english": "CUIFUXINCUN"
+    },
+    "靖江路": {
+      "amapStationId": "120100021323017",
+      "original": "117.244243,39.142520",
+      "english": "JINGJIANGLU"
+    },
+    "顺驰桥": {
+      "amapStationId": "120100021904014",
+      "original": "117.234,39.1414",
+      "english": "SHUNCHIQIAO"
+    },
+    "远洋国际中心": {
+      "amapStationId": "120100021904013",
+      "original": "117.221,39.1365",
+      "english": "YUANYANGGUOJIZHONGXIN"
+    },
+    "天津站": {
+      "amapStationId": "120100021500012",
+      "original": "117.211693,39.137783",
+      "english": "TIANJINZHAN"
+    },
+    "建国道意风区": {
+      "amapStationId": "120100021904011",
+      "original": "117.200889,39.139008",
+      "english": "JIANGUODAOYIFENGQU"
+    },
+    "东南角": {
+      "amapStationId": "120100021319010",
+      "original": "117.190293,39.136881",
+      "english": "DONGNANJIAO"
+    },
+    "鼓楼": {
+      "amapStationId": "120100021904009",
+      "original": "117.181228,39.137127",
+      "english": "GULOU"
+    },
+    "广开四马路": {
+      "amapStationId": "120100021904007",
+      "original": "117.162,39.1377",
+      "english": "GUANGKAISIMALU"
+    },
+    "长虹公园": {
+      "amapStationId": "120100021325019",
+      "original": "117.149444,39.137806",
+      "english": "CHANGHONGGONGYUAN"
+    },
+    "咸阳路": {
+      "amapStationId": "120100021904005",
+      "original": "117.135,39.1378",
+      "english": "XIANYANGLU"
+    },
+    "芥园西道": {
+      "amapStationId": "120100021904004",
+      "original": "117.12,39.1427",
+      "english": "JIEYUANXIDAO"
+    },
+    "卞兴": {
+      "amapStationId": "120100021904003",
+      "original": "117.109,39.1462",
+      "english": "BIANXING"
+    },
+    "曹庄": {
+      "amapStationId": "120100021904002",
+      "original": "117.090954,39.145700",
+      "english": "CAOZHUANG"
+    },
+    "小淀": {
+      "amapStationId": "120100021500002",
+      "original": "117.257642,39.239186",
+      "english": "XIAODIAN"
+    },
+    "丰产河": {
+      "amapStationId": "120100021500003",
+      "original": "117.236020,39.238160",
+      "english": "FENGCHANHE"
+    },
+    "华北集团": {
+      "amapStationId": "120100021500004",
+      "original": "117.228,39.2276",
+      "english": "HUABEIJITUAN"
+    },
+    "天士力": {
+      "amapStationId": "120100021500005",
+      "original": "117.215,39.2059",
+      "english": "TIANSHILI"
+    },
+    "宜兴埠": {
+      "amapStationId": "120100021500006",
+      "original": "117.219,39.1976",
+      "english": "YIXINGFU"
+    },
+    "张兴庄": {
+      "amapStationId": "120100021323010",
+      "original": "117.214820,39.191928",
+      "english": "ZHANGXINGZHUANG"
+    },
+    "铁东路": {
+      "amapStationId": "120100021500008",
+      "original": "117.207,39.1799",
+      "english": "TIEDONGLU"
+    },
+    "北站": {
+      "amapStationId": "120100021325059",
+      "original": "117.207438,39.166648",
+      "english": "BEIZHAN"
+    },
+    "中山路": {
+      "amapStationId": "120100021500010",
+      "original": "117.206,39.1618",
+      "english": "ZHONGSHANLU"
+    },
+    "金狮桥": {
+      "amapStationId": "120100021500011",
+      "original": "117.208,39.1511",
+      "english": "JINSHIQIAO"
+    },
+    "津湾广场": {
+      "amapStationId": "120100021500013",
+      "original": "117.208,39.132",
+      "english": "JINWANGUANGCHANG"
+    },
+    "和平路": {
+      "amapStationId": "120100021319012",
+      "original": "117.204654,39.126896",
+      "english": "HEPINGLU"
+    },
+    "西康路": {
+      "amapStationId": "120100021321012",
+      "original": "117.188132,39.112217",
+      "english": "XIKANGLU"
+    },
+    "吴家窑": {
+      "amapStationId": "120100021500017",
+      "original": "117.186144,39.099781",
+      "english": "WUJIAYAO"
+    },
+    "天塔": {
+      "amapStationId": "120100021500018",
+      "original": "117.177759,39.095775",
+      "english": "TIANTA"
+    },
+    "周邓纪念馆": {
+      "amapStationId": "120100021500019",
+      "original": "117.164,39.0927",
+      "english": "ZHOUDENGJINIANGUAN"
+    },
+    "红旗南路": {
+      "amapStationId": "120100021325024",
+      "original": "117.148149,39.092757",
+      "english": "HONGQI'NANLU"
+    },
+    "王顶堤": {
+      "amapStationId": "120100021500021",
+      "original": "117.139,39.0921",
+      "english": "WANGDINGDI"
+    },
+    "华苑": {
+      "amapStationId": "120100021500022",
+      "original": "117.129,39.0872",
+      "english": "HUAYUAN"
+    },
+    "大学城": {
+      "amapStationId": "120100021500023",
+      "original": "117.112,39.0724",
+      "english": "DAXUECHENG"
+    },
+    "高新区": {
+      "amapStationId": "120100021500024",
+      "original": "117.099,39.0719",
+      "english": "GAOXINQU"
+    },
+    "学府工业区": {
+      "amapStationId": "120100021500025",
+      "original": "117.079,39.0719",
+      "english": "XUEFUGONGYEQU"
+    },
+    "杨伍庄": {
+      "amapStationId": "120100021500026",
+      "original": "117.07,39.0683",
+      "english": "YANGWUZHUANG"
+    },
+    "南站": {
+      "amapStationId": "120100021500027",
+      "original": "117.062101,39.057038",
+      "english": "NANZHAN"
+    },
+    "金街": {
+      "amapStationId": "120100021319011",
+      "original": "117.192177,39.131810",
+      "english": "JINJIE"
+    },
+    "徐州道": {
+      "amapStationId": "120100021319013",
+      "original": "117.218497,39.115443",
+      "english": "XUZHOUDAO"
+    },
+    "六纬路": {
+      "amapStationId": "120100021319014",
+      "original": "117.227500,39.115665",
+      "english": "LIUWEILU"
+    },
+    "成林道": {
+      "amapStationId": "120100021319015",
+      "original": "117.245626,39.130300",
+      "english": "CHENGLINDAO"
+    },
+    "泰昌路": {
+      "amapStationId": "120100021319016",
+      "original": "117.256498,39.122322",
+      "english": "TAICHANGLU"
+    },
+    "万东路": {
+      "amapStationId": "120100021319017",
+      "original": "117.267386,39.119474",
+      "english": "WANDONGLU"
+    },
+    "沙柳南路": {
+      "amapStationId": "120100021319018",
+      "original": "117.288921,39.117388",
+      "english": "SHALIUNANLU"
+    },
+    "登州南路": {
+      "amapStationId": "120100021319019",
+      "original": "117.305429,39.116534",
+      "english": "DENGZHOUNANLU"
+    },
+    "跃进北路": {
+      "amapStationId": "120100021319020",
+      "original": "117.318812,39.114015",
+      "english": "YUEJINBEILU"
+    },
+    "航双路": {
+      "amapStationId": "120100021319021",
+      "original": "117.333949,39.111105",
+      "english": "HANGSHUANGLU"
+    },
+    "民航大学": {
+      "amapStationId": "120100021319022",
+      "original": "117.349129,39.108842",
+      "english": "MINHANGDAXUE"
+    },
+    "新兴村": {
+      "amapStationId": "120100021319023",
+      "original": "117.370481,39.101571",
+      "english": "XINXINGCUN"
+    },
+    "小街": {
+      "amapStationId": "900000075525012",
+      "original": "117.097704,39.305302",
+      "english": "XIAOJIE"
+    },
+    "郎园": {
+      "amapStationId": "900000075525021",
+      "original": "117.104787,39.283923",
+      "english": "LANGYUAN"
+    },
+    "柴楼": {
+      "amapStationId": "900000075525009",
+      "original": "117.107823,39.271183",
+      "english": "CHAILOU"
+    },
+    "双街": {
+      "amapStationId": "900000075525008",
+      "original": "117.110700,39.262836",
+      "english": "SHUANGJIE"
+    },
+    "西赵庄": {
+      "amapStationId": "900000075525007",
+      "original": "117.116134,39.252692",
+      "english": "XIZHAOZHUANG"
+    },
+    "延吉道": {
+      "amapStationId": "900000075525006",
+      "original": "117.124184,39.232692",
+      "english": "YANJIDAO"
+    },
+    "北仓": {
+      "amapStationId": "900000075525005",
+      "original": "117.130520,39.222601",
+      "english": "BEICANG"
+    },
+    "果园南道": {
+      "amapStationId": "900000075525004",
+      "original": "117.138288,39.214399",
+      "english": "GUOYUANNANDAO"
+    },
+    "南仓": {
+      "amapStationId": "900000075525003",
+      "original": "117.143953,39.207894",
+      "english": "NANCANG"
+    },
+    "天穆": {
+      "amapStationId": "900000075525002",
+      "original": "117.151523,39.198773",
+      "english": "TIANMU"
+    },
+    "柳滩": {
+      "amapStationId": "900000075525001",
+      "original": "117.164243,39.188030",
+      "english": "LIUTAN"
+    },
+    "白庙": {
+      "amapStationId": "900000075525022",
+      "original": "117.171536,39.183871",
+      "english": "BAIMIAO"
+    },
+    "北洋桥": {
+      "amapStationId": "900000075525020",
+      "original": "117.179638,39.177714",
+      "english": "BEIYANGQIAO"
+    },
+    "西沽公园": {
+      "amapStationId": "900000075525019",
+      "original": "117.170875,39.172437",
+      "english": "XIGUGONGYUAN"
+    },
+    "同城商务区西于庄": {
+      "amapStationId": "900000075525018",
+      "original": "117.166101,39.166512",
+      "english": "TONGCHENGSHANGWUQUXIYUZHUANG"
+    },
+    "京华东道": {
+      "amapStationId": "120100021323031",
+      "original": "117.156700,39.031339",
+      "english": "JINGHUADONGDAO"
+    },
+    "李七庄南": {
+      "amapStationId": "120100021323030",
+      "original": "117.170661,39.036434",
+      "english": "LIQIZHUANGNAN"
+    },
+    "中医一附院": {
+      "amapStationId": "120100021323029",
+      "original": "117.184741,39.046873",
+      "english": "ZHONGYIYIFUYUAN"
+    },
+    "昌凌路": {
+      "amapStationId": "120100021323028",
+      "original": "117.184695,39.056723",
+      "english": "CHANGLINGLU"
+    },
+    "凌宾路": {
+      "amapStationId": "120100021323027",
+      "original": "117.172010,39.068057",
+      "english": "LINGBINLU"
+    },
+    "体育中心": {
+      "amapStationId": "120100021323026",
+      "original": "117.172458,39.074732",
+      "english": "TIYUZHONGXIN"
+    },
+    "肿瘤医院": {
+      "amapStationId": "120100021323025",
+      "original": "117.182043,39.080114",
+      "english": "ZHONGLIUYIYUAN"
+    },
+    "天津宾馆": {
+      "amapStationId": "120100021323024",
+      "original": "117.198548,39.085330",
+      "english": "TIANJINBINGUAN"
+    },
+    "文化中心": {
+      "amapStationId": "120100021323023",
+      "original": "117.206855,39.086142",
+      "english": "WENHUAZHONGXIN"
+    },
+    "西南楼": {
+      "amapStationId": "120100021323022",
+      "original": "117.216060,39.095430",
+      "english": "XI'NANLOU"
+    },
+    "直沽": {
+      "amapStationId": "120100021323020",
+      "original": "117.233925,39.111012",
+      "english": "ZHIGU"
+    },
+    "津塘路": {
+      "amapStationId": "120100021323019",
+      "original": "117.241396,39.116533",
+      "english": "JINTANGLU"
+    },
+    "幸福公园": {
+      "amapStationId": "120100021323016",
+      "original": "117.244190,39.154124",
+      "english": "XINGFUGONGYUAN"
+    },
+    "月牙河": {
+      "amapStationId": "120100021323015",
+      "original": "117.245788,39.164793",
+      "english": "YUEYAHE"
+    },
+    "金钟河大街": {
+      "amapStationId": "120100021323014",
+      "original": "117.241892,39.172135",
+      "english": "JINZHONGHEDAJIE"
+    },
+    "建昌道": {
+      "amapStationId": "120100021323013",
+      "original": "117.234644,39.179628",
+      "english": "JIANCHANGDAO"
+    },
+    "思源路": {
+      "amapStationId": "120100021323012",
+      "original": "117.227463,39.183388",
+      "english": "SIYUANLU"
+    },
+    "志成路": {
+      "amapStationId": "120100021323011",
+      "original": "117.219132,39.187116",
+      "english": "ZHICHENGLU"
+    },
+    "宜兴埠北": {
+      "amapStationId": "120100021323009",
+      "original": "117.205425,39.203038",
+      "english": "YIXINGFUBEI"
+    },
+    "辽河北道": {
+      "amapStationId": "120100021323008",
+      "original": "117.200000,39.209751",
+      "english": "LIAOHEBEIDAO"
+    },
+    "淮河道": {
+      "amapStationId": "120100021323007",
+      "original": "117.192484,39.218578",
+      "english": "HUAIHEDAO"
+    },
+    "职业大学": {
+      "amapStationId": "120100021323006",
+      "original": "117.181972,39.231034",
+      "english": "ZHIYEDAXUE"
+    },
+    "北辰道": {
+      "amapStationId": "120100021323005",
+      "original": "117.173656,39.240641",
+      "english": "BEICHENDAO"
+    },
+    "丹河北道": {
+      "amapStationId": "120100021323004",
+      "original": "117.163651,39.252431",
+      "english": "DANHEBEIDAO"
+    },
+    "北辰科技园北": {
+      "amapStationId": "120100021323003",
+      "original": "117.149889,39.267876",
+      "english": "BEICHENKEJIYUANBEI"
+    },
+    "南孙庄": {
+      "amapStationId": "120100021325051",
+      "original": "117.318352,39.206528",
+      "english": "NANSUNZHUANG"
+    },
+    "南何庄": {
+      "amapStationId": "120100021325052",
+      "original": "117.291016,39.206352",
+      "english": "NANHEZHUANG"
+    },
+    "大毕庄": {
+      "amapStationId": "120100021325053",
+      "original": "117.279144,39.202998",
+      "english": "DABIZHUANG"
+    },
+    "金钟街": {
+      "amapStationId": "120100021325054",
+      "original": "117.266101,39.199880",
+      "english": "JINZHONGJIE"
+    },
+    "徐庄子": {
+      "amapStationId": "120100021325055",
+      "original": "117.254154,39.190924",
+      "english": "XUZHUANGZI"
+    },
+    "民权门": {
+      "amapStationId": "120100021325057",
+      "original": "117.233382,39.168658",
+      "english": "MINQUANMEN"
+    },
+    "北宁公园": {
+      "amapStationId": "120100021325058",
+      "original": "117.223159,39.166274",
+      "english": "BEININGGONGYUAN"
+    },
+    "新开河": {
+      "amapStationId": "120100021325060",
+      "original": "117.202847,39.168877",
+      "english": "XINKAIHE"
+    },
+    "外院附中": {
+      "amapStationId": "120100021325061",
+      "original": "117.191830,39.171266",
+      "english": "WAIYUANFUZHONG"
+    },
+    "天泰路": {
+      "amapStationId": "120100021325062",
+      "original": "117.183317,39.168219",
+      "english": "TIANTAILU"
+    },
+    "北运河": {
+      "amapStationId": "120100021325063",
+      "original": "117.178231,39.164410",
+      "english": "BEIYUNHE"
+    },
+    "北竹林": {
+      "amapStationId": "120100021325064",
+      "original": "117.172709,39.160215",
+      "english": "BEIZHULIN"
+    },
+    "复兴路": {
+      "amapStationId": "120100021325066",
+      "original": "117.157852,39.156157",
+      "english": "FUXINGLU"
+    },
+    "人民医院": {
+      "amapStationId": "120100021325067",
+      "original": "117.149712,39.147393",
+      "english": "RENMINYIYUAN"
+    },
+    "宜宾道": {
+      "amapStationId": "120100021325020",
+      "original": "117.149321,39.126417",
+      "english": "YIBINDAO"
+    },
+    "鞍山西道": {
+      "amapStationId": "120100021321009",
+      "original": "117.149365,39.116530",
+      "english": "ANSHANXIDAO"
+    },
+    "天拖": {
+      "amapStationId": "120100021325022",
+      "original": "117.149438,39.109224",
+      "english": "TIANTUO"
+    },
+    "一中心医院": {
+      "amapStationId": "120100021325023",
+      "original": "117.149454,39.103145",
+      "english": "YIZHONGXINYIYUAN"
+    },
+    "迎风道": {
+      "amapStationId": "120100021325025",
+      "original": "117.149468,39.086153",
+      "english": "YINGFENGDAO"
+    },
+    "南翠屏": {
+      "amapStationId": "120100021325026",
+      "original": "117.158640,39.079964",
+      "english": "NANCUIPING"
+    },
+    "水上公园东路": {
+      "amapStationId": "120100021325069",
+      "original": "117.173133,39.079509",
+      "english": "SHUISHANGGONGYUANDONGLU"
+    },
+    "乐园道": {
+      "amapStationId": "120100021325073",
+      "original": "117.217504,39.091252",
+      "english": "LEYUANDAO"
+    },
+    "尖山路": {
+      "amapStationId": "120100021325074",
+      "original": "117.224000,39.087236",
+      "english": "JIANSHANLU"
+    },
+    "医大二院": {
+      "amapStationId": "120100021325075",
+      "original": "117.222935,39.081375",
+      "english": "YIDAERYUAN"
+    },
+    "梅江道": {
+      "amapStationId": "120100021325076",
+      "original": "117.225609,39.068810",
+      "english": "MEIJIANGDAO"
+    },
+    "左江道": {
+      "amapStationId": "120100021325077",
+      "original": "117.217741,39.060010",
+      "english": "ZUOJIANGDAO"
+    },
+    "梅江公园": {
+      "amapStationId": "120100021325078",
+      "original": "117.217558,39.052331",
+      "english": "MEIJIANGGONGYUAN"
+    },
+    "梅江会展中心": {
+      "amapStationId": "120100021325079",
+      "original": "117.217726,39.044312",
+      "english": "MEIJIANGHUIZHANZHONGXIN"
+    },
+    "解放南路": {
+      "amapStationId": "120100021325080",
+      "original": "117.234015,39.040749",
+      "english": "JIEFANGNANLU"
+    },
+    "洞庭路": {
+      "amapStationId": "120100021325081",
+      "original": "117.245877,39.043590",
+      "english": "DONGTINGLU"
+    },
+    "梅林路": {
+      "amapStationId": "120100021325082",
+      "original": "117.254780,39.044820",
+      "english": "MEILINLU"
+    },
+    "渌水道": {
+      "amapStationId": "120100021321029",
+      "original": "117.269031,39.045332",
+      "english": "LUSHUIDAO"
+    },
+    "福安大街": {
+      "amapStationId": "900000088730008",
+      "original": "117.180606,39.128985",
+      "english": "FUANDAJIE"
+    },
+    "天津大学六里台": {
+      "amapStationId": "120100021321011",
+      "original": "117.179632,39.112840",
+      "english": "TIANJINDAXUELIULITAI"
+    },
+    "南开大学八里台": {
+      "amapStationId": "900000082333023",
+      "original": "117.179299,39.102527",
+      "english": "NANKAIDAXUEBALITAI"
+    },
+    "丽江道": {
+      "amapStationId": "900000079480018",
+      "original": "117.194170,39.062765",
+      "english": "LIJIANGDAO"
+    },
+    "王兰庄": {
+      "amapStationId": "900000088730015",
+      "original": "117.195232,39.050690",
+      "english": "WANGLANZHUANG"
+    },
+    "梅江会展中心南": {
+      "amapStationId": "900000088730016",
+      "original": "117.205810,39.036741",
+      "english": "MEIJIANGHUIZHANZHONGXINNAN"
+    },
+    "张道口": {
+      "amapStationId": "900000088730017",
+      "original": "117.218019,39.028820",
+      "english": "ZHANGDAOKOU"
+    },
+    "兴华道": {
+      "amapStationId": "900000088730018",
+      "original": "117.216217,39.018892",
+      "english": "XINGHUADAO"
+    },
+    "宏源道": {
+      "amapStationId": "900000088730019",
+      "original": "117.222001,39.006893",
+      "english": "HONGYUANDAO"
+    },
+    "芦北路": {
+      "amapStationId": "900000088730020",
+      "original": "117.229383,38.990335",
+      "english": "LUBEILU"
+    },
+    "赛达路": {
+      "amapStationId": "900000088730021",
+      "original": "117.231981,38.982127",
+      "english": "SAIDALU"
+    },
+    "中北": {
+      "amapStationId": "120100021321025",
+      "original": "117.090378,39.125597",
+      "english": "ZHONGBEI"
+    },
+    "福姜路": {
+      "amapStationId": "120100021321026",
+      "original": "117.104957,39.128846",
+      "english": "FUJIANGLU"
+    },
+    "南泥湾路": {
+      "amapStationId": "120100021321027",
+      "original": "117.117734,39.132037",
+      "english": "NANNIWANLU"
+    },
+    "乐山道": {
+      "amapStationId": "120100021321028",
+      "original": "117.122618,39.127913",
+      "english": "LESHANDAO"
+    },
+    "绿水公园": {
+      "amapStationId": "120100021321007",
+      "original": "117.131720,39.119041",
+      "english": "LÜSHUIGONGYUAN"
+    },
+    "兰坪路": {
+      "amapStationId": "120100021321008",
+      "original": "117.138192,39.115358",
+      "english": "LANPINGLU"
+    },
+    "南丰路": {
+      "amapStationId": "120100021321010",
+      "original": "117.164432,39.114563",
+      "english": "NANFENGLU"
+    },
+    "成都道": {
+      "amapStationId": "120100021321013",
+      "original": "117.191569,39.106470",
+      "english": "CHENGDUDAO"
+    },
+    "马场道": {
+      "amapStationId": "120100021321014",
+      "original": "117.203142,39.105486",
+      "english": "MACHANGDAO"
+    },
+    "人民公园": {
+      "amapStationId": "120100021321015",
+      "original": "117.213863,39.103909",
+      "english": "RENMINGONGYUAN"
+    },
+    "湘江道": {
+      "amapStationId": "120100021321017",
+      "original": "117.231068,39.100493",
+      "english": "XIANGJIANGDAO"
+    },
+    "澧水道": {
+      "amapStationId": "120100021321019",
+      "original": "117.233517,39.082621",
+      "english": "LISHUIDAO"
+    },
+    "梅江道东": {
+      "amapStationId": "120100021321020",
+      "original": "117.232183,39.068904",
+      "english": "MEIJIANGDAODONG"
+    },
+    "南珠桥": {
+      "amapStationId": "120100021321021",
+      "original": "117.230480,39.063636",
+      "english": "NANZHUQIAO"
+    },
+    "沂山路": {
+      "amapStationId": "120100021321022",
+      "original": "117.238617,39.053872",
+      "english": "YISHANLU"
+    },
+    "长泰河东": {
+      "amapStationId": "120100021321023",
+      "original": "117.253680,39.053263",
+      "english": "CHANGTAIHEDONG"
+    },
+    "双港": {
+      "amapStationId": "120100021321030",
+      "original": "117.277584,39.030276",
+      "english": "SHUANGGANG"
+    },
+    "景荷道": {
+      "amapStationId": "120100021321031",
+      "original": "117.284396,39.019468",
+      "english": "JINGHEDAO"
+    },
+    "景荔道": {
+      "amapStationId": "120100021321032",
+      "original": "117.289639,39.011383",
+      "english": "JINGLIDAO"
+    },
+    "天津大学北洋园校区": {
+      "amapStationId": "120100021321033",
+      "original": "117.308574,38.992667",
+      "english": "TIANJINDAXUEBEIYANGYUANXIAOQU"
+    },
+    "海河教育园区": {
+      "amapStationId": "120100021321034",
+      "original": "117.322181,38.988951",
+      "english": "HAIHEJIAOYUYUANQU"
+    },
+    "南开大学津南校区": {
+      "amapStationId": "120100021321035",
+      "original": "117.341326,38.982843",
+      "english": "NANKAIDAXUEJINNANXIAOQU"
+    },
+    "和慧南路": {
+      "amapStationId": "120100021321036",
+      "original": "117.360346,38.981306",
+      "english": "HEHUINANLU"
+    },
+    "咸水沽西": {
+      "amapStationId": "120100021321037",
+      "original": "117.373829,38.980612",
+      "english": "XIANSHUIGUXI"
+    },
+    "东海路": {
+      "amapStationId": "120100031870020",
+      "original": "117.737288,39.040571",
+      "english": "DONGHAILU"
+    },
+    "会展中心": {
+      "amapStationId": "120100031870019",
+      "original": "117.731698,39.029989",
+      "english": "HUIZHANZHONGXIN"
+    },
+    "太湖路": {
+      "amapStationId": "120100031870022",
+      "original": "117.723405,39.019896",
+      "english": "TAIHULU"
+    },
+    "市民广场": {
+      "amapStationId": "120100031870018",
+      "original": "117.703060,39.018183",
+      "english": "SHIMINGUANGCHANG"
+    },
+    "泰达": {
+      "amapStationId": "120100031870017",
+      "original": "117.679373,39.025523",
+      "english": "TAIDA"
+    },
+    "塘沽": {
+      "amapStationId": "120100031870016",
+      "original": "117.661050,39.029556",
+      "english": "TANGGU"
+    },
+    "胡家园": {
+      "amapStationId": "120100031870015",
+      "original": "117.607373,39.040524",
+      "english": "HUJIAYUAN"
+    },
+    "钢管公司": {
+      "amapStationId": "120100031870014",
+      "original": "117.503891,39.039772",
+      "english": "GANGGUANGONGSI"
+    },
+    "军粮城": {
+      "amapStationId": "120100031870013",
+      "original": "117.456102,39.048049",
+      "english": "JUNLIANGCHENG"
+    },
+    "小东庄": {
+      "amapStationId": "120100031870012",
+      "original": "117.403344,39.064397",
+      "english": "XIAODONGZHUANG"
+    },
+    "东丽开发区": {
+      "amapStationId": "120100031870011",
+      "original": "117.357421,39.079404",
+      "english": "DONGLIKAIFAQU"
+    },
+    "新立": {
+      "amapStationId": "120100031870010",
+      "original": "117.336003,39.085873",
+      "english": "XINLI"
+    },
+    "张贵庄": {
+      "amapStationId": "120100031870021",
+      "original": "117.307795,39.092098",
+      "english": "ZHANGGUIZHUANG"
+    },
+    "二号桥": {
+      "amapStationId": "120100031870009",
+      "original": "117.293150,39.095180",
+      "english": "ERHAOQIAO"
+    },
+    "一号桥": {
+      "amapStationId": "120100031870008",
+      "original": "117.282944,39.096056",
+      "english": "YIHAOQIAO"
+    },
+    "中山门": {
+      "amapStationId": "120100031870007",
+      "original": "117.264325,39.100884",
+      "english": "ZHONGSHANMEN"
+    },
+    "东兴路": {
+      "amapStationId": "120100031870006",
+      "original": "117.242570,39.103422",
+      "english": "DONGXINGLU"
+    },
+    "十一经路": {
+      "amapStationId": "120100031870004",
+      "original": "117.223951,39.121377",
+      "english": "SHIYIJINGLU"
+    },
+    "大王庄": {
+      "amapStationId": "120100031870003",
+      "original": "117.218471,39.127225",
+      "english": "DAWANGZHUANG"
+    },
+    "崂山道": {
+      "amapStationId": "900000079480002",
+      "original": "117.283592,39.138700",
+      "english": "LAOSHANDAO"
+    },
+    "香山道": {
+      "amapStationId": "900000079480003",
+      "original": "117.286522,39.131684",
+      "english": "XIANGSHANDAO"
+    },
+    "万山道": {
+      "amapStationId": "900000079480004",
+      "original": "117.287628,39.124755",
+      "english": "WANSHANDAO"
+    },
+    "方山道": {
+      "amapStationId": "900000079480006",
+      "original": "117.289429,39.110140",
+      "english": "FANGSHANDAO"
+    },
+    "金贸产业园": {
+      "amapStationId": "900000079480007",
+      "original": "117.287541,39.102761",
+      "english": "JINMAOCHANYEYUAN"
+    },
+    "龙涵道": {
+      "amapStationId": "900000079480008",
+      "original": "117.287063,39.094459",
+      "english": "LONGHANDAO"
+    },
+    "环宇道": {
+      "amapStationId": "900000079480009",
+      "original": "117.285842,39.084306",
+      "english": "HUANYUDAO"
+    },
+    "柳林路": {
+      "amapStationId": "900000079480010",
+      "original": "117.284779,39.072173",
+      "english": "LIULINLU"
+    },
+    "微山路": {
+      "amapStationId": "900000079480012",
+      "original": "117.259748,39.062922",
+      "english": "WEISHANLU"
+    },
+    "玛钢厂": {
+      "amapStationId": "900000079480013",
+      "original": "117.252721,39.062545",
+      "english": "MAGANGCHANG"
+    },
+    "春海路": {
+      "amapStationId": "900000079480014",
+      "original": "117.243057,39.062960",
+      "english": "CHUNHAILU"
+    },
+    "友谊南路": {
+      "amapStationId": "900000079480016",
+      "original": "117.217520,39.063806",
+      "english": "YOUYINANLU"
+    },
+    "江湾二支路": {
+      "amapStationId": "900000079480017",
+      "original": "117.205862,39.063799",
+      "english": "JIANGWANERZHILU"
+    },
+    "瑶环路": {
+      "amapStationId": "900000079480020",
+      "original": "117.174953,39.054725",
+      "english": "YAOHUANLU"
+    },
+    "于台": {
+      "amapStationId": "900000079480022",
+      "original": "117.162563,39.046497",
+      "english": "YUTAI"
+    },
+    "水上公园西路": {
+      "amapStationId": "900000082333022",
+      "original": "117.164606,39.099813",
+      "english": "SHUISHANGGONGYUANXILU"
+    },
+    "佟楼": {
+      "amapStationId": "900000082333025",
+      "original": "117.198392,39.099749",
+      "english": "TONGLOU"
+    },
+    "迎宾馆": {
+      "amapStationId": "900000082333026",
+      "original": "117.203106,39.094203",
+      "english": "YINGBINGUAN"
+    },
+    "内江路": {
+      "amapStationId": "900000082333030",
+      "original": "117.245610,39.075834",
+      "english": "NEIJIANGLU"
+    },
+    "陈塘": {
+      "amapStationId": "900000082333031",
+      "original": "117.249458,39.070858",
+      "english": "CHENTANG"
+    },
+    "东江道": {
+      "amapStationId": "900000082333011",
+      "original": "117.259950,39.068285",
+      "english": "DONGJIANGDAO"
+    },
+    "学苑北路": {
+      "amapStationId": "900000082333012",
+      "original": "117.272234,39.074215",
+      "english": "XUEYUANBEILU"
+    },
+    "海河东路": {
+      "amapStationId": "900000082333013",
+      "original": "117.276518,39.082801",
+      "english": "HAIHEDONGLU"
+    },
+    "雪莲南路": {
+      "amapStationId": "900000082333015",
+      "original": "117.299940,39.082974",
+      "english": "XUELIANNANLU"
+    },
+    "招远路": {
+      "amapStationId": "900000082333016",
+      "original": "117.310733,39.080929",
+      "english": "ZHAOYUANLU"
+    },
+    "东丽文体中心": {
+      "amapStationId": "900000082333017",
+      "original": "117.328674,39.079021",
+      "english": "DONGLIWENTIZHONGXIN"
+    },
+    "驯海路": {
+      "amapStationId": "900000082333018",
+      "original": "117.338756,39.076250",
+      "english": "XUNHAILU"
+    },
+    "东丽一经路": {
+      "amapStationId": "900000082333019",
+      "original": "117.349852,39.073214",
+      "english": "DONGLIYIJINGLU"
+    },
+    "东丽三经路": {
+      "amapStationId": "900000082333020",
+      "original": "117.358351,39.070246",
+      "english": "DONGLISANJINGLU"
+    },
+    "东丽六经路": {
+      "amapStationId": "900000082333021",
+      "original": "117.374493,39.065196",
+      "english": "DONGLILIUJINGLU"
+    },
+    "寨上": {
+      "amapStationId": "900000076881001",
+      "original": "117.817838,39.227289",
+      "english": "ZHAISHANG"
+    },
+    "汉沽医院": {
+      "amapStationId": "900000076881002",
+      "original": "117.830121,39.221343",
+      "english": "HANGUYIYUAN"
+    },
+    "中心渔港": {
+      "amapStationId": "900000076881003",
+      "original": "117.850375,39.208928",
+      "english": "ZHONGXINYUGANG"
+    },
+    "玉砂道": {
+      "amapStationId": "900000076881004",
+      "original": "117.818402,39.182932",
+      "english": "YUSHADAO"
+    },
+    "航母公园": {
+      "amapStationId": "900000076881005",
+      "original": "117.802015,39.166619",
+      "english": "HANGMUGONGYUAN"
+    },
+    "软件园": {
+      "amapStationId": "900000076881006",
+      "original": "117.792060,39.150538",
+      "english": "RUANJIANYUAN"
+    },
+    "绿创园": {
+      "amapStationId": "900000076881007",
+      "original": "117.778870,39.135219",
+      "english": "LÜCHUANGYUAN"
+    },
+    "和顺路": {
+      "amapStationId": "900000076881008",
+      "original": "117.762927,39.118959",
+      "english": "HESHUNLU"
+    },
+    "中新生态城": {
+      "amapStationId": "900000076881009",
+      "original": "117.752486,39.108335",
+      "english": "ZHONGXINSHENGTAICHENG"
+    },
+    "北塘": {
+      "amapStationId": "900000076881010",
+      "original": "117.725550,39.093904",
+      "english": "BEITANG"
+    },
+    "精武": {
+      "amapStationId": "900000179507003",
+      "original": "117.124683,39.021337",
+      "english": "JINGWU"
+    },
+    "团泊健康城": {
+      "amapStationId": "900000179507002",
+      "original": "117.086721,38.974129",
+      "english": "TUANBOJIANKANGCHENG"
+    },
+    "团泊医学园": {
+      "amapStationId": "900000179507001",
+      "original": "117.079724,38.949306",
+      "english": "TUANBOYIXUEYUAN"
+    }
+  },
+  "maxRoundtripMeters": 0.007
+}

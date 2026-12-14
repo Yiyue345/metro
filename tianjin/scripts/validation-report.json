@@ -1,0 +1,57 @@
+{
+  "lines": 13,
+  "paths": 14,
+  "stations": 253,
+  "stationsWithMultipleLines": 38,
+  "stationCalls": 296,
+  "intervals": 282,
+  "capsuleStations": 32,
+  "capsuleContacts": 68,
+  "maxStationDistance": 0,
+  "maxTangentTurnDegrees": 0.1458,
+  "largestContactOffsetFromSymbolCenter": {
+    "station": "西站",
+    "line": "4",
+    "pixels": 13.78
+  },
+  "geometry": {
+    "cubics": 1077,
+    "straightCubics": 621,
+    "windows": 1143,
+    "straightStations": 138,
+    "maxStraightJitter": 1.743,
+    "maxStationDeviation": 1.454,
+    "stationWarnings": [],
+    "jitterWarnings": []
+  },
+  "peakTurn12px": {
+    "degrees": 34.18,
+    "line": "3",
+    "point": [
+      776.1,
+      1540.76
+    ]
+  },
+  "stationLabelSizes": {
+    "protected": {
+      "14": 41
+    },
+    "ordinary": {
+      "11": 1,
+      "12": 1,
+      "14": 210
+    }
+  },
+  "bandCoveragePercent": 99.39,
+  "labelCollisionStations": 0,
+  "virtualTransferPairs": 4,
+  "railways": {
+    "京沪铁路": "rail",
+    "津山铁路": "rail",
+    "京津城际铁路": "highSpeedRail",
+    "津秦高速铁路": "highSpeedRail",
+    "京沪高速铁路": "highSpeedRail",
+    "津保铁路": "highSpeedRail",
+    "津兴城际铁路": "highSpeedRail"
+  }
+}

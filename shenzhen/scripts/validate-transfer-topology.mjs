@@ -4,7 +4,7 @@ import { stationShapeUnionPath } from '../src/data/circle-union.mjs';
 
 const read = path => JSON.parse(readFileSync(new URL(path, import.meta.url), 'utf8'));
 let stations = 0, circles = 0, capsules = 0;
-for (const [city, dataPath] of [['shenzhen', '../src/data'], ['kunming', '../../kunming/data'], ['hangzhou', '../../hangzhou/data']]) {
+for (const [city, dataPath] of [['shenzhen', '../src/data'], ['dalian', '../../dalian/data'], ['kunming', '../../kunming/data'], ['hangzhou', '../../hangzhou/data']]) {
   const symbols = read(`${dataPath}/station-symbols.json`);
   const overrides = read(city === 'shenzhen' ? './transfer-topology-overrides.json' : `../../${city}/scripts/transfer-topology-overrides.json`);
   const colors = read(`${dataPath}/line-colors.json`);

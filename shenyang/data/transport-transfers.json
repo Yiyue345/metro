@@ -1,0 +1,16 @@
+{
+  "沈阳站": [
+    {"mode":"rail","destination":"沈阳站","access":"direct","railways":["沈大铁路"]},
+    {"mode":"highSpeedRail","destination":"沈阳站","access":"direct","railways":["沈大高速铁路"]}
+  ],
+  "沈阳北站": [
+    {"mode":"rail","destination":"沈阳北站","access":"direct","railways":["京哈铁路"]},
+    {"mode":"highSpeedRail","destination":"沈阳北站","access":"direct","railways":["京哈高速铁路"]}
+  ],
+  "沈阳南站": [
+    {"mode":"highSpeedRail","destination":"沈阳南站","access":"direct","railways":["沈大高速铁路","沈丹客运专线"]}
+  ],
+  "桃仙机场": [
+    {"mode":"airport","destination":"沈阳桃仙国际机场","access":"direct"}
+  ]
+}

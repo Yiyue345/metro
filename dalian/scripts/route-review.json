@@ -1,0 +1,93 @@
+{
+  "1": {
+    "cleanSections": 904,
+    "driftP95": 0.503,
+    "intervals": 21,
+    "samples": 925,
+    "outside": 0,
+    "maxDistance": 0.71,
+    "peak12": 24.24,
+    "peakLocation": [
+      2736.0,
+      2458.0
+    ]
+  },
+  "2": {
+    "cleanSections": 1270,
+    "driftP95": 0.513,
+    "intervals": 28,
+    "samples": 1321,
+    "outside": 8,
+    "maxDistance": 4.31,
+    "peak12": 40.09,
+    "peakLocation": [
+      2603.0,
+      3076.0
+    ]
+  },
+  "3": {
+    "cleanSections": 2117,
+    "driftP95": 0.547,
+    "intervals": 11,
+    "samples": 2229,
+    "outside": 10,
+    "maxDistance": 1.99,
+    "peak12": 22.07,
+    "peakLocation": [
+      2665.0,
+      2950.0
+    ]
+  },
+  "3b": {
+    "cleanSections": 469,
+    "driftP95": 0.626,
+    "intervals": 6,
+    "samples": 528,
+    "outside": 0,
+    "maxDistance": 0.7,
+    "peak12": 32.93,
+    "peakLocation": [
+      3424.0,
+      2236.0
+    ]
+  },
+  "5": {
+    "cleanSections": 809,
+    "driftP95": 0.436,
+    "intervals": 17,
+    "samples": 855,
+    "outside": 17,
+    "maxDistance": 5.32,
+    "peak12": 26.93,
+    "peakLocation": [
+      2736.0,
+      2808.0
+    ]
+  },
+  "12": {
+    "cleanSections": 1709,
+    "driftP95": 0.583,
+    "intervals": 7,
+    "samples": 1827,
+    "outside": 10,
+    "maxDistance": 1.47,
+    "peak12": 24.43,
+    "peakLocation": [
+      1821.0,
+      3496.0
+    ]
+  },
+  "13": {
+    "cleanSections": 1876,
+    "driftP95": 0.624,
+    "intervals": 11,
+    "samples": 1959,
+    "outside": 15,
+    "maxDistance": 1.92,
+    "peak12": 15.41,
+    "peakLocation": [
+      3889.0,
+      462.0
+    ]
+  }
+}

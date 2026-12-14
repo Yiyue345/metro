@@ -1,0 +1,51 @@
+{
+  "大连北站": [
+    {
+      "mode": "rail",
+      "destination": "大连北站",
+      "access": "direct",
+      "railways": [
+        "沈大铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "大连北站",
+      "access": "direct",
+      "railways": [
+        "沈大高速铁路"
+      ]
+    }
+  ],
+  "大连站": [
+    {
+      "mode": "rail",
+      "destination": "大连站",
+      "access": "walk",
+      "railways": [
+        "沈大铁路"
+      ]
+    }
+  ],
+  "周水子机场": [
+    {
+      "mode": "airport",
+      "destination": "大连周水子国际机场",
+      "access": "walk"
+    }
+  ],
+  "港湾广场": [
+    {
+      "mode": "ferry",
+      "destination": "大连港客运站",
+      "access": "walk"
+    }
+  ],
+  "旅顺新港": [
+    {
+      "mode": "ferry",
+      "destination": "旅顺新港客运站",
+      "access": "walk"
+    }
+  ]
+}

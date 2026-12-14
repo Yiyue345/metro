@@ -13,7 +13,7 @@ import { lineNames } from './line-names';
 
 export interface Coordinate { lat: number; lon: number }
 export interface StationSymbolGeometry {
-  parts: { x: number; y: number; width: number; height: number; angle: number; lines: string[]; transfer: boolean; planned?: boolean }[];
+  parts: { x: number; y: number; width: number; height: number; angle: number; lines: string[]; transfer: boolean; planned?: boolean; ringScale?: number }[];
   joined?: boolean;
   gradient?: { x1: number; y1: number; x2: number; y2: number; lines: string[] };
   connections?: { x1: number; y1: number; x2: number; y2: number; points?: string; kind: string }[];

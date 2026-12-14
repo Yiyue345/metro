@@ -1,0 +1,136 @@
+{
+  "operators": [
+    {
+      "id": "tianjin-metro",
+      "name": "天津地铁",
+      "company": "天津轨道交通运营集团有限公司",
+      "url": "https://www.camet.org.cn/sy/hyjs/5227.shtml",
+      "logo": "/tianjin/operators/metro.svg"
+    },
+    {
+      "id": "tianjin-line-1",
+      "name": "天津一号线",
+      "company": "天津一号线轨道交通运营有限公司",
+      "url": "https://zh.wikipedia.org/wiki/天津地铁",
+      "logo": "/tianjin/operators/crcc.png"
+    },
+    {
+      "id": "tianjin-line-2",
+      "name": "神铁二号线",
+      "company": "神铁二号线（天津）轨道交通运营有限公司",
+      "url": "https://pdf.dfcfw.com/pdf/H2_AN202402011620017260_1.pdf#page=81",
+      "logo": "/tianjin/operators/shenzhou.png"
+    },
+    {
+      "id": "tianjin-line-3",
+      "name": "津铁三号线",
+      "company": "天津三号线轨道交通运营有限公司",
+      "url": "https://zh.wikipedia.org/wiki/天津地铁",
+      "logo": "/tianjin/operators/cccc.png"
+    },
+    {
+      "id": "tianjin-line-4-north",
+      "name": "中铁津轨",
+      "company": "中铁（天津）轨道交通投资建设有限公司",
+      "url": "https://wap.sasac.gov.cn/n2588025/n2588124/c33941984/content.html",
+      "logo": "/tianjin/operators/crec.png"
+    },
+    {
+      "id": "tianjin-line-7",
+      "name": "中建天津轨道",
+      "company": "中建（天津）轨道交通投资发展有限公司",
+      "url": "https://www.cscec.com.cn/xwzx_new/zqydt_new/202510/3907151.html",
+      "logo": "/tianjin/operators/cscec.png"
+    },
+    {
+      "id": "tianjin-line-8",
+      "name": "铁建交运",
+      "company": "中铁建交通运营集团有限公司",
+      "url": "https://tj.people.com.cn/n2/2026/1209/c375366-41773762.html",
+      "logo": "/tianjin/operators/crcc.png"
+    },
+    {
+      "id": "tianjin-line-11",
+      "name": "中交轨道交通运营",
+      "company": "中交轨道交通运营有限公司",
+      "url": "https://zh.wikipedia.org/wiki/天津地铁",
+      "logo": "/tianjin/operators/cccc.png"
+    },
+    {
+      "id": "tianjin-z4",
+      "name": "中铁交运",
+      "company": "中铁投资集团交通运营有限公司",
+      "url": "https://www.crecg.com/web/xwzx61/gsyw87/2026012115261046942/index.html",
+      "logo": "/tianjin/operators/crec.png"
+    }
+  ],
+  "lines": {
+    "1": "tianjin-line-1",
+    "2": "tianjin-line-2",
+    "3": "tianjin-line-3",
+    "4": "tianjin-metro",
+    "5": "tianjin-metro",
+    "6": "tianjin-metro",
+    "7": "tianjin-line-7",
+    "8": "tianjin-line-8",
+    "9": "tianjin-metro",
+    "10": "tianjin-metro",
+    "11": "tianjin-line-11",
+    "jinjing": "tianjin-metro",
+    "z4": "tianjin-z4"
+  },
+  "paths": {
+    "4-north": "tianjin-line-4-north",
+    "4-south": "tianjin-metro"
+  },
+  "stationOverrides": {
+    "小街": {
+      "4": "tianjin-line-4-north"
+    },
+    "郎园": {
+      "4": "tianjin-line-4-north"
+    },
+    "柴楼": {
+      "4": "tianjin-line-4-north"
+    },
+    "双街": {
+      "4": "tianjin-line-4-north"
+    },
+    "西赵庄": {
+      "4": "tianjin-line-4-north"
+    },
+    "延吉道": {
+      "4": "tianjin-line-4-north"
+    },
+    "北仓": {
+      "4": "tianjin-line-4-north"
+    },
+    "果园南道": {
+      "4": "tianjin-line-4-north"
+    },
+    "南仓": {
+      "4": "tianjin-line-4-north"
+    },
+    "天穆": {
+      "4": "tianjin-line-4-north"
+    },
+    "柳滩": {
+      "4": "tianjin-line-4-north"
+    },
+    "白庙": {
+      "4": "tianjin-line-4-north"
+    },
+    "北洋桥": {
+      "4": "tianjin-line-4-north"
+    },
+    "西沽公园": {
+      "4": "tianjin-line-4-north"
+    },
+    "同城商务区西于庄": {
+      "4": "tianjin-line-4-north"
+    },
+    "西站": {
+      "4": "tianjin-line-4-north"
+    }
+  }
+}

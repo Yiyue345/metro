@@ -1,0 +1,192 @@
+{
+  "crs": "WGS84",
+  "obtained": "2026-12-12",
+  "license": "ODbL 1.0",
+  "stations": {
+    "定海园": {
+      "lat": 39.8000995,
+      "lon": 116.5564189,
+      "node": "8252163811",
+      "url": "https://www.openstreetmap.org/node/8252163811",
+      "tags": {
+        "name": "定海园",
+        "name:en": "Dinghai Yuan",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      }
+    },
+    "定海园西": {
+      "lat": 39.795318,
+      "lon": 116.5466079,
+      "node": "8252163810",
+      "url": "https://www.openstreetmap.org/node/8252163810",
+      "tags": {
+        "name": "定海园西",
+        "name:en": "Dinghai Yuan Xi (W)",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "经海一路": {
+      "lat": 39.7896907,
+      "lon": 116.5349857,
+      "node": "8252163809",
+      "url": "https://www.openstreetmap.org/node/8252163809",
+      "tags": {
+        "name": "经海一路",
+        "name:en": "Jinghai Yilu",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "亦创会展中心": {
+      "lat": 39.7831579,
+      "lon": 116.5214979,
+      "node": "8252163808",
+      "url": "https://www.openstreetmap.org/node/8252163808",
+      "tags": {
+        "name": "亦创会展中心",
+        "name:en": "Beijing Etrang Intrenational Exhibition &amp; Convention Center",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "platform",
+        "tram": "yes"
+      }
+    },
+    "荣昌东街": {
+      "lat": 39.7803367,
+      "lon": 116.5156681,
+      "node": "8252163807",
+      "url": "https://www.openstreetmap.org/node/8252163807",
+      "tags": {
+        "name": "荣昌东街",
+        "name:en": "Rongchang Dongjie",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "亦庄同仁": {
+      "lat": 39.7757461,
+      "lon": 116.5123535,
+      "node": "8252163806",
+      "url": "https://www.openstreetmap.org/node/8252163806",
+      "tags": {
+        "name": "亦庄同仁",
+        "name:en": "Yizhuang Tongren",
+        "name:zh": "亦庄同仁",
+        "name:zh-Hans": "亦庄同仁",
+        "name:zh-Hant": "亦莊同仁",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "鹿圈东": {
+      "lat": 39.7652045,
+      "lon": 116.5080365,
+      "node": "8252163805",
+      "url": "https://www.openstreetmap.org/node/8252163805",
+      "tags": {
+        "name": "鹿圈东",
+        "name:en": "Lujuan Dong (E)",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "泰河路": {
+      "lat": 39.7588815,
+      "lon": 116.5053676,
+      "node": "8252163804",
+      "url": "https://www.openstreetmap.org/node/8252163804",
+      "tags": {
+        "name": "泰河路",
+        "name:en": "Taihe Lu",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "九号村": {
+      "lat": 39.753762,
+      "lon": 116.5028072,
+      "node": "8252163803",
+      "url": "https://www.openstreetmap.org/node/8252163803",
+      "tags": {
+        "name": "九号村",
+        "name:en": "Jiuhao Cun",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "四海庄": {
+      "lat": 39.7454472,
+      "lon": 116.4986475,
+      "node": "8252163802",
+      "url": "https://www.openstreetmap.org/node/8252163802",
+      "tags": {
+        "name": "四海庄",
+        "name:en": "Sihai Zhuang",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "太和桥北": {
+      "lat": 39.7398741,
+      "lon": 116.4958887,
+      "node": "8252163801",
+      "url": "https://www.openstreetmap.org/node/8252163801",
+      "tags": {
+        "name": "太和桥北",
+        "name:en": "Taihe Qiao Bei (N)",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "瑞合庄": {
+      "lat": 39.7285436,
+      "lon": 116.4974872,
+      "node": "8252163800",
+      "url": "https://www.openstreetmap.org/node/8252163800",
+      "tags": {
+        "name": "瑞合庄",
+        "name:en": "Ruihe Zhuang",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "融兴街": {
+      "lat": 39.7214185,
+      "lon": 116.4992938,
+      "node": "8252163799",
+      "url": "https://www.openstreetmap.org/node/8252163799",
+      "tags": {
+        "name": "融兴街",
+        "name:en": "Rongxing Jie",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    },
+    "屈庄": {
+      "lat": 39.7144937,
+      "lon": 116.5009919,
+      "node": "8252163798",
+      "url": "https://www.openstreetmap.org/node/8252163798",
+      "tags": {
+        "name": "屈庄",
+        "name:en": "Qu Zhuang",
+        "operator": "北京公交有轨电车有限公司",
+        "public_transport": "station",
+        "tram": "yes"
+      }
+    }
+  }
+}

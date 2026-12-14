@@ -7,7 +7,7 @@ Coordinates and SVG rotation angles are absolute source-image coordinates.
 from pathlib import Path
 import sys,json,math
 ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT/'.ocr-deps'))
+sys.path.append(str(ROOT/'.ocr-deps'))
 import cv2
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
@@ -67,7 +67,9 @@ for station in stations:
 
 # These stations explicitly draw separated platforms in the reference map.
 # The four-line Chegongmiao interchange is a rounded square in the reference.
-result['车公庙']['parts'][0]['cornerRadius']=4.5
+# Both the inner and outer edges tilt -11.3 degrees. A square's PCA
+# axes are ambiguous and the near-circle rule above discards this rotation.
+result['车公庙']['parts'][0].update(cornerRadius=4.5, angle=-11.3)
 # Source review: these short capsules were rounded into circles by the PCA cutoff.
 result['世界之窗']['parts'][0].update(width=14.1,height=11.4,angle=26.6)
 result['华强南']['parts'][0].update(width=13.4,height=10.4,angle=0)

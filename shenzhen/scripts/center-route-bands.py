@@ -1,4 +1,4 @@
-"""Measure the visible centerline at the three audited interchange approaches."""
+"""Measure the visible centerline along the network and at reviewed interchanges."""
 
 import argparse
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / ".ocr-deps"))
+sys.path.append(str(ROOT / ".ocr-deps"))
 import numpy as np
 from PIL import Image, ImageDraw
 
@@ -194,6 +194,51 @@ def review_image(image, route, curves, directory):
     sheet.save(directory / f'line-{route["id"]}.png')
 
 
+def center_samples(image, points, color, stations):
+    """Measure normal cuts on the original raster before simplifying the trace."""
+    points = np.asarray(points)
+    arcs = np.r_[0, np.cumsum(np.linalg.norm(np.diff(points, axis=0), axis=1))]
+    tangent = np.roll(points, -6, axis=0) - np.roll(points, 6, axis=0)
+    tangent[:6] = points[6] - points[0]
+    tangent[-6:] = points[-1] - points[-7]
+    normal = tangent[:, ::-1] * [-1, 1]
+    normal /= np.linalg.norm(normal, axis=1)[:, None]
+    offsets = np.arange(-11, 11.1, .5)
+    cuts = points[:, None] + normal[:, None] * offsets[None, :, None]
+    indices = np.rint(cuts).astype(int)
+    x, y = indices[:, :, 0], indices[:, :, 1]
+    rgb = np.array(list(bytes.fromhex(color[1:])))
+    inside = np.linalg.norm(image[y, x] - rgb, axis=2) < COLOR_DISTANCE
+    left = np.argmax(inside, axis=1)
+    right = len(offsets) - 1 - np.argmax(inside[:, ::-1], axis=1)
+    width = (right - left + 1) * .5
+    middle = (offsets[left] + offsets[right]) / 2
+    # Two complete rims also identify the centre of an outlined ground section.
+    visible = (left > 0) & (right < len(offsets)-1) & (width >= 5) & (width <= 10)
+    visible &= (inside.sum(axis=1) >= 5) & (abs(middle) <= 6)
+    for station in stations:
+        visible &= np.linalg.norm(points - [station["x"], station["y"]], axis=1) > 9
+    if visible.sum() < 10:
+        raise ValueError("Insufficient reference cuts")
+    centers = points + normal * middle[:, None]
+    # Interpolate across rings only when there is evidence on both sides.
+    # Keep the traced course through long gaps and at line terminals.
+    measured = np.flatnonzero(visible)
+    gaps = np.diff(arcs[measured])
+    for i in np.flatnonzero(gaps > 41):
+        a, b = measured[i:i+2]
+        centers[a+1:b] = points[a+1:b]
+        visible[a+1:b] = True
+    visible[[0, -1]] = True
+    centers[[0, -1]] = points[[0, -1]]
+    filled = np.column_stack([np.interp(arcs, arcs[visible], axis[visible]) for axis in centers.T])
+    # Suppress stair steps in the sampled JPG edges without moving endpoints.
+    weights = np.exp(-.5 * (np.arange(-6, 7) / 2.6) ** 2)
+    smooth = np.column_stack([np.convolve(axis, weights / weights.sum(), "valid") for axis in filled.T])
+    filled[6:-6] = smooth
+    return filled.tolist()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--review-dir", type=Path)
@@ -203,6 +248,13 @@ def main():
     if image.size != (5950, 4250):
         raise ValueError(f"Unexpected reference dimensions: {image.size}")
     inputs = json.load(sys.stdin)
+    if "traces" in inputs:
+        pixels = np.asarray(image)
+        result = {line["id"]: center_samples(pixels, inputs["traces"][line["id"]],
+                                            line["color"], line["stationCoverage"])
+                  for line in inputs["lines"]}
+        json.dump(result, sys.stdout, allow_nan=False)
+        return
     if set(inputs) != set(WINDOWS):
         raise ValueError("Expected the three reviewed lines")
     result = {}

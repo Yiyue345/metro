@@ -1,0 +1,704 @@
+{
+  "大连北站": {
+    "x": 2685,
+    "y": 2513,
+    "anchor": "middle",
+    "englishLineLength": 15,
+    "fontSize": 14,
+    "badgeOffsetX": -48,
+    "badgeOffsetY": 44
+  },
+  "大连站": {
+    "fontSize": 14,
+    "englishLineLength": 16,
+    "x": 2794.8,
+    "y": 2964.29,
+    "anchor": "start"
+  },
+  "周水子机场": {
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "x": 2404.25,
+    "y": 2761.79,
+    "anchor": "start"
+  },
+  "旅顺新港": {
+    "fontSize": 14,
+    "englishLineLength": 16,
+    "x": 718.5,
+    "y": 3654.75,
+    "anchor": "end"
+  },
+  "港湾广场": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2915.5,
+    "y": 2945.75,
+    "anchor": "middle"
+  },
+  "大医三院": {
+    "x": 4109,
+    "y": 424,
+    "anchor": "start",
+    "englishLineLength": 24,
+    "fontSize": 14
+  },
+  "普兰店开发区": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 4170,
+    "y": 275.04,
+    "anchor": "start"
+  },
+  "普兰店振兴街": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 4043.25,
+    "y": 160.54,
+    "anchor": "end"
+  },
+  "青泥洼桥": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2781.83,
+    "y": 3020.04,
+    "anchor": "end"
+  },
+  "大医二院": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2539,
+    "y": 3228.04,
+    "anchor": "start"
+  },
+  "西安路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2623,
+    "y": 3092.32,
+    "anchor": "middle"
+  },
+  "会展中心": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2602.5,
+    "y": 3165.29,
+    "anchor": "start"
+  },
+  "海事大学": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2381.5,
+    "y": 3306.29,
+    "anchor": "start"
+  },
+  "交通大学": {
+    "x": 2533,
+    "y": 3072,
+    "anchor": "middle",
+    "englishLineLength": 10,
+    "fontSize": 12
+  },
+  "普湾体育场": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3684,
+    "y": 598.32,
+    "anchor": "middle"
+  },
+  "中华东路": {
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "x": 2835.75,
+    "y": 2589.79,
+    "anchor": "start"
+  },
+  "海湾高中": {
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "x": 4158,
+    "y": 354.04,
+    "anchor": "start"
+  },
+  "会议中心": {
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "x": 2975,
+    "y": 2998.32,
+    "anchor": "middle"
+  },
+  "红旗西路": {
+    "fontSize": 14,
+    "englishLineLength": 16,
+    "x": 2357.75,
+    "y": 2964.29,
+    "anchor": "end"
+  },
+  "辽师大": {
+    "x": 2471,
+    "y": 3047,
+    "anchor": "middle",
+    "englishLineLength": 10,
+    "fontSize": 12
+  },
+  "中山广场": {
+    "x": 2862,
+    "y": 3000,
+    "anchor": "start",
+    "englishLineLength": 10,
+    "fontSize": 12
+  },
+  "后盐": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2803.75,
+    "y": 2466.12,
+    "anchor": "middle"
+  },
+  "甘井子街": {
+    "fontSize": 14,
+    "englishLineLength": 16,
+    "x": 2781,
+    "y": 2711.04,
+    "anchor": "start"
+  },
+  "河口": {
+    "x": 2299,
+    "y": 3439,
+    "anchor": "start",
+    "englishLineLength": 36,
+    "fontSize": 14
+  },
+  "一二九街": {
+    "x": 2751,
+    "y": 3072,
+    "anchor": "middle",
+    "englishLineLength": 10,
+    "fontSize": 14
+  },
+  "九里": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3278.5,
+    "y": 1746.25,
+    "anchor": "start"
+  },
+  "虎滩公园": {
+    "fontSize": 14,
+    "englishLineLength": 16,
+    "x": 2973,
+    "y": 3256.32,
+    "anchor": "middle"
+  },
+  "华南广场": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2587,
+    "y": 2620.04,
+    "anchor": "end"
+  },
+  "星海广场": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2592.5,
+    "y": 3196.79,
+    "anchor": "start"
+  },
+  "学苑广场": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2429,
+    "y": 3274.32,
+    "anchor": "middle"
+  },
+  "梭鱼湾南": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2748.75,
+    "y": 2823.79,
+    "anchor": "start"
+  },
+  "体育中心": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2533.5,
+    "y": 2493.07,
+    "anchor": "middle"
+  },
+  "卫生中心": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2451,
+    "y": 2498.32,
+    "anchor": "middle"
+  },
+  "人民广场": {
+    "x": 2685,
+    "y": 3083,
+    "anchor": "middle",
+    "englishLineLength": 9,
+    "fontSize": 14
+  },
+  "友好广场": {
+    "x": 2825,
+    "y": 3037,
+    "anchor": "start",
+    "englishLineLength": 20,
+    "fontSize": 12
+  },
+  "开发区": {
+    "x": 3425,
+    "y": 2272,
+    "anchor": "start",
+    "englishLineLength": 18,
+    "fontSize": 14
+  },
+  "石河黄旗": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3616,
+    "y": 752.04,
+    "anchor": "start"
+  },
+  "马栏广场": {
+    "x": 2471,
+    "y": 2975,
+    "anchor": "middle",
+    "englishLineLength": 14,
+    "fontSize": 12
+  },
+  "鸿玮澜山": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3316,
+    "y": 2101.04,
+    "anchor": "start"
+  },
+  "石河北海": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3799,
+    "y": 581.04,
+    "anchor": "start"
+  },
+  "虎滩新区": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3035.75,
+    "y": 3239.29,
+    "anchor": "start"
+  },
+  "劳动公园": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2838,
+    "y": 3068.04,
+    "anchor": "start"
+  },
+  "三十里堡": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3457,
+    "y": 1102.04,
+    "anchor": "start"
+  },
+  "金石滩": {
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "x": 4419,
+    "y": 2087.04,
+    "anchor": "start"
+  },
+  "二十里堡": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3341,
+    "y": 1479.04,
+    "anchor": "start"
+  },
+  "中长街": {
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "x": 2613,
+    "y": 2982.04,
+    "anchor": "end"
+  },
+  "香工街": {
+    "x": 2589,
+    "y": 2941,
+    "anchor": "end",
+    "englishLineLength": 12,
+    "fontSize": 12
+  },
+  "兴工街": {
+    "x": 2593,
+    "y": 3023,
+    "anchor": "end",
+    "englishLineLength": 12,
+    "fontSize": 12
+  },
+  "保税区": {
+    "fontSize": 14,
+    "englishLineLength": 16,
+    "x": 3524.25,
+    "y": 2247.82,
+    "anchor": "middle"
+  },
+  "松江路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2568.25,
+    "y": 2736.54,
+    "anchor": "start"
+  },
+  "十九局": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3225.5,
+    "y": 1843.79,
+    "anchor": "start"
+  },
+  "青云街": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2875.75,
+    "y": 3151.29,
+    "anchor": "start"
+  },
+  "千山路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2583.5,
+    "y": 2683.29,
+    "anchor": "start"
+  },
+  "虹港路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2420,
+    "y": 2811.04,
+    "anchor": "start"
+  },
+  "金家街": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2672,
+    "y": 2743.04,
+    "anchor": "start"
+  },
+  "东山路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3254,
+    "y": 2044.04,
+    "anchor": "start"
+  },
+  "泉水东": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2819.25,
+    "y": 2533.79,
+    "anchor": "start"
+  },
+  "秀月街": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2902.5,
+    "y": 3227.07,
+    "anchor": "middle"
+  },
+  "华南北": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2604,
+    "y": 2562.04,
+    "anchor": "start"
+  },
+  "东纬路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2577,
+    "y": 2807.04,
+    "anchor": "start"
+  },
+  "富国街": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2598,
+    "y": 3127.04,
+    "anchor": "start"
+  },
+  "虹锦路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2405,
+    "y": 2857.04,
+    "anchor": "start"
+  },
+  "龙华路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2834,
+    "y": 2491.04,
+    "anchor": "start"
+  },
+  "黄泥川": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2014,
+    "y": 3378.32,
+    "anchor": "middle"
+  },
+  "龙王塘": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 1798,
+    "y": 3473.04,
+    "anchor": "end"
+  },
+  "华北路": {
+    "x": 2620,
+    "y": 2499,
+    "anchor": "end",
+    "englishLineLength": 8,
+    "fontSize": 12
+  },
+  "南关岭": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2617,
+    "y": 2444.04,
+    "anchor": "start"
+  },
+  "联合路": {
+    "x": 2648,
+    "y": 3015,
+    "anchor": "middle",
+    "englishLineLength": 12,
+    "fontSize": 14
+  },
+  "香炉礁": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2681.75,
+    "y": 2948.54,
+    "anchor": "start"
+  },
+  "和平路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3204,
+    "y": 1973.04,
+    "anchor": "start"
+  },
+  "甘北路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2802.5,
+    "y": 2679.29,
+    "anchor": "start"
+  },
+  "石葵路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2857.5,
+    "y": 3109.79,
+    "anchor": "start"
+  },
+  "长店堡": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3950,
+    "y": 467.04,
+    "anchor": "start"
+  },
+  "黑石礁": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2484.75,
+    "y": 3258.79,
+    "anchor": "start"
+  },
+  "七贤岭": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2349.75,
+    "y": 3358.79,
+    "anchor": "start"
+  },
+  "金马路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3279,
+    "y": 2313.32,
+    "anchor": "middle"
+  },
+  "小窑湾": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3963.75,
+    "y": 2155.82,
+    "anchor": "middle"
+  },
+  "辛寨子": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2296.75,
+    "y": 2724.29,
+    "anchor": "start"
+  },
+  "海之韵": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3162.75,
+    "y": 3058.54,
+    "anchor": "start"
+  },
+  "大连湾": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3128,
+    "y": 2387.32,
+    "anchor": "middle"
+  },
+  "蔡大岭": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2210,
+    "y": 3376.04,
+    "anchor": "start"
+  },
+  "革镇堡": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2363,
+    "y": 2519.04,
+    "anchor": "start"
+  },
+  "梭鱼湾": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2775.25,
+    "y": 2779.54,
+    "anchor": "start"
+  },
+  "十三里": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3348,
+    "y": 1608.04,
+    "anchor": "start"
+  },
+  "双D港": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3838,
+    "y": 2233.32,
+    "anchor": "middle"
+  },
+  "塔河湾": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 1539,
+    "y": 3557.32,
+    "anchor": "middle"
+  },
+  "通世泰": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3386,
+    "y": 2182.04,
+    "anchor": "start"
+  },
+  "东港": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3044.5,
+    "y": 3027.07,
+    "anchor": "middle"
+  },
+  "泉水": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2737,
+    "y": 2562.04,
+    "anchor": "start"
+  },
+  "春柳": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2584.25,
+    "y": 2905.54,
+    "anchor": "start"
+  },
+  "中革": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2328,
+    "y": 2574.04,
+    "anchor": "start"
+  },
+  "前革": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2310.75,
+    "y": 2665.54,
+    "anchor": "start"
+  },
+  "东海": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3092.75,
+    "y": 3052.07,
+    "anchor": "middle"
+  },
+  "后关": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2805,
+    "y": 2276.04,
+    "anchor": "end"
+  },
+  "桃源": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2867.75,
+    "y": 3189.29,
+    "anchor": "end"
+  },
+  "铁山": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 820,
+    "y": 3669.04,
+    "anchor": "end"
+  },
+  "姚家": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2730,
+    "y": 2440.04,
+    "anchor": "end"
+  },
+  "湾家": {
+    "x": 2399,
+    "y": 3006,
+    "anchor": "middle",
+    "englishLineLength": 14,
+    "fontSize": 12
+  },
+  "旅顺": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 1161,
+    "y": 3446.32,
+    "anchor": "middle"
+  },
+  "后革": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2399,
+    "y": 2461.04,
+    "anchor": "end"
+  }
+}

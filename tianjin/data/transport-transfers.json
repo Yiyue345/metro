@@ -1,0 +1,88 @@
+{
+  "天津站": [
+    {
+      "mode": "rail",
+      "destination": "天津站",
+      "access": "direct",
+      "railways": [
+        "津山铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "天津站",
+      "access": "direct",
+      "railways": [
+        "京津城际铁路",
+        "津秦高速铁路"
+      ]
+    }
+  ],
+  "西站": [
+    {
+      "mode": "rail",
+      "destination": "天津西站",
+      "access": "direct",
+      "railways": [
+        "京沪铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "天津西站",
+      "access": "direct",
+      "railways": [
+        "京沪高速铁路",
+        "京津城际铁路",
+        "津秦高速铁路",
+        "津保铁路",
+        "津兴城际铁路"
+      ]
+    }
+  ],
+  "南站": [
+    {
+      "mode": "highSpeedRail",
+      "destination": "天津南站",
+      "access": "direct",
+      "railways": [
+        "京沪高速铁路"
+      ]
+    }
+  ],
+  "北站": [
+    {
+      "mode": "rail",
+      "destination": "天津北站",
+      "access": "walk",
+      "railways": [
+        "津山铁路"
+      ]
+    }
+  ],
+  "滨海国际机场": [
+    {
+      "mode": "airport",
+      "destination": "天津滨海国际机场",
+      "access": "direct"
+    }
+  ],
+  "塘沽": [
+    {
+      "mode": "rail",
+      "destination": "塘沽站",
+      "access": "walk",
+      "railways": [
+        "津山铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "塘沽站",
+      "access": "walk",
+      "railways": [
+        "京津城际铁路"
+      ]
+    }
+  ]
+}

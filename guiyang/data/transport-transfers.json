@@ -1,0 +1,92 @@
+{
+  "老湾塘": [
+    {
+      "mode": "rail",
+      "destination": "金阳站",
+      "access": "walk",
+      "railways": [
+        "贵阳市域快铁西南环线"
+      ]
+    }
+  ],
+  "贵阳北站": [
+    {
+      "mode": "rail",
+      "destination": "贵阳北站",
+      "access": "direct",
+      "railways": [
+        "贵开铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "贵阳北站",
+      "access": "direct",
+      "railways": [
+        "沪昆高速铁路",
+        "贵广高速铁路"
+      ]
+    }
+  ],
+  "贵阳火车站": [
+    {
+      "mode": "rail",
+      "destination": "贵阳站",
+      "access": "walk",
+      "railways": [
+        "沪昆铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "贵阳站",
+      "access": "walk",
+      "railways": [
+        "贵广高速铁路"
+      ]
+    }
+  ],
+  "龙洞堡机场": [
+    {
+      "mode": "highSpeedRail",
+      "destination": "龙洞堡站",
+      "access": "direct",
+      "railways": [
+        "贵广高速铁路"
+      ]
+    },
+    {
+      "mode": "airport",
+      "destination": "贵阳龙洞堡国际机场",
+      "access": "direct"
+    }
+  ],
+  "花溪南站": [
+    {
+      "mode": "rail",
+      "destination": "花溪南站",
+      "access": "walk",
+      "railways": [
+        "贵阳市域快铁西南环线"
+      ]
+    }
+  ],
+  "贵安": [
+    {
+      "mode": "rail",
+      "destination": "贵安站",
+      "access": "direct",
+      "railways": [
+        "贵阳市域快铁西南环线"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "贵安站",
+      "access": "direct",
+      "railways": [
+        "沪昆高速铁路"
+      ]
+    }
+  ]
+}

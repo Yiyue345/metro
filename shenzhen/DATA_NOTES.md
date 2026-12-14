@@ -29,7 +29,7 @@ GCJ-02 坐标通过迭代逆解转换为 WGS84，每次反算前后均检查深�
 在线地图从隐藏 SVG 模板复制线路、站点、通道和双语标签，不包含静态矢量背景层，让在线道路和建筑底图透出。`src/data/map-registration.mjs` 使用真实站点坐标拟合全局等比缩放和平移，线路和图标共用同一变换；站名保留原有位置、字号、间距及双语排版，随整个图层等比缩放，不单独变换文字，低于 Z12 时隐藏，点击站点恢复原有缩放动画。不再使用薄板样条、站点吸附或换乘符号扩宽。地图保持朝北且不倾斜，最大缩放 Z14。原有图形比例优先，因此与真实地理位置的偏差可能超过此前的局部配准方案。
 
 `node scripts/build-clean-routes.mjs` 从保留的 `scripts/route-polylines.json` 追踪样本生成矢量路径 `route-paths.json`；在线图层与邻城预览直接共用这一份路径。
-2026-09-30 从 [OpenStreetMap 官方 API](https://api.openstreetmap.org/api/0.6/map?bbox=114.045,22.535,114.065,22.548) 取得福田小范围原始数据（ODbL 1.0）。原始 XML 为 `scripts/osm-futian-tracks-source.osm`，提取出的 30 条 subway ways 为 `scripts/osm-central-tracks-source.json`。核对的直线区段记录在 `src/data/route-straight-sections.json`：1 号线购物公园—岗厦、11 号线福田—岗厦北。11 号线两方向轨道约 1.5 km，原始节点相对端点弦线最大偏差约 9 m / 5 m；按示意图风格表达为直线。1 号线岗厦以东存在真实转弯，仍保留。此次 OSM 核对仅覆盖上述市区样例，不宣称全网采用 OSM 实测轨道。
+2026-09-30 从 [OpenStreetMap 官方 API](https://api.openstreetmap.org/api/0.6/map?bbox=114.045,22.535,114.065,22.548) 取得福田小范围原始数据（ODbL 1.0）。原始 XML 为 `scripts/osm-futian-tracks-source.osm`，提取出的 30 条 subway ways 为 `scripts/osm-central-tracks-source.json`。核对的直线区段记录在 `src/data/route-straight-sections.json`：1 号线购物公园—岗厦、11 号线福田—岗厦北。11 号线两方向轨道约 1.5 km，原始节点相对端点弦线最大偏差约 9 m / 5 m；2026.09 参考图在市民中心附近与岗厦北西侧分别有横移，11 号线的 `followReferenceBends` 保留这两处线形。1 号线岗厦以东存在真实转弯，仍保留。此次 OSM 核对仅覆盖上述市区样例，不宣称全网采用 OSM 实测轨道。
 
 旧的 `scripts/build-geographic-routes.mjs`、`src/data/geographic-routes.json`、配准报告和 `validate-geographic-routes.mjs` 保留为历史实验数据，不再进入页面渲染，也不再代表当前地图定位误差。
 
@@ -104,3 +104,9 @@ python scripts/extract-station-english.py
 继续按原图复核组合结构，机场东、双龙、上屋、凤凰城、公明广场使用双圆，布吉、大运使用三圆；深圳北使用4/6号线地上斜胶囊加5号线地下圆点。源图圆心、长短轴、角度及连续渐变向量维护于 `scripts/transfer-topology-overrides.json`，生成脚本最后应用该复核值，逻辑站点不拆分。
 
 `StationSymbolGeometry.joined` 表示重叠圆点或胶囊的并集，`parts[].lines` 保留各站位的线路归属，`gradient` 以原图坐标指定整站渐变方向和色序。共用渲染器保留圆弧凹腰与胶囊直边，白边与填色沿并集边界向内绘制，避免分别缩小每个圆后产生中间断缝。组合符号的黑边占原图坐标1px、白边0.8px，减少小圆内芯被粗边挤压的视觉差异。搜索、到访统计和详情仍按逻辑站ID处理。运行 `node scripts/validate-transfer-topology.mjs` 校验深圳、杭州和昆明的组合数据、连续边界及重建覆盖值。
+
+## 2026.09 版全网穿站复核
+
+17 条线路共 433 个追踪站次（含莲塘的分线接点）。站符内部渐变会把追踪点拉向一侧，直接简化时可能保留原图没有的拐点。按原图两侧色带复核了市民中心 4 号线、岗厦北 2 号线和安托山 7 号线的接点。车公庙内外轮廓的最小外接矩形在亮度阈值 75、95 下均约为 −11.3°，方形站符单独保留此角度。
+
+以旧路径每隔 1 px 取法向截面，排除距站点沿线 10 px 内的样本，保留两侧边界可辨的 40,898 个色带中点。用约 0.5 px 步长采样两版 SVG，比较同一批中点至最近路径采样点的距离，均值由 1.10 px 降至 0.55 px。该指标只覆盖可见色带。短弯复核另查相邻两侧转向，南光、人才公园等处原图有真实反弯。局部叠图和 Edge 实测截图位于 `output/playwright/shenzhen-station-audit/`。
