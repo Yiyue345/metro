@@ -85,6 +85,9 @@ labels['黄酒小镇'].update(x=1346,y=816,anchor='start')
 labels['绍兴北站'].update(x=1335,y=541,anchor='start')
 labels['人民医院总院']['englishLineLength']=21
 labels['张墅'].update(x=1412,y=872,anchor='middle')
+# Keep the Chinese row below the projected rings and their white border.
+labels['钱清'].update(y=424.33)
+labels['洋泾湖'].update(y=885.67)
 for s in checked:s['label']=labels[s['id']]
 symbols,_=measure_transfer_symbols(image,symbols)
 for name,value in [('line-colors.json',colors),('station-symbols.json',symbols),('station-labels.json',labels),('station-english.json',english),('planned-stations.json',planned),('basemap.json',{'base':'https://tiles.versatiles.org','tileset':'https://tiles.versatiles.org/tiles/osm/tiles.json','theme':'muted','attribution':'<a href="https://versatiles.org/">© VersaTiles</a>','maxZoom':14}),('transport-transfers.json',{'火车站':[{'mode':'rail','destination':'绍兴站','access':'direct','railways':['萧甬铁路']}],'绍兴北站':[{'mode':'highSpeedRail','destination':'绍兴北站','access':'direct','railways':['杭甬高速铁路','杭台高速铁路']}]})]:write(DATA/name,value)

@@ -18,6 +18,8 @@ from importlib import import_module
 import cv2
 import numpy as np
 from PIL import Image
+sys.path.insert(0, str(ROOT.parent / "shenzhen/scripts"))
+from align_station_parts import run as align_parts
 from route_curves import make_curve
 from station_routes import centering_weight, repair_stations
 from tram_refinements import fit_refinements, refine_curve
@@ -353,6 +355,7 @@ export const plannedStations: Station[] = planned;
         if not target.exists():
             write(target, defaults)
     write(DATA / "route-paths.json", routes)
+    align_parts("wuhan", write=True)
 
 
 if __name__ == "__main__":

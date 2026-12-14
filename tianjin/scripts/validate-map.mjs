@@ -1,3 +1,5 @@
+import { alignStations } from '../../beijing/scripts/align-stations.mjs';
+import { stationData } from './build-map.mjs';
 import assert from 'node:assert/strict';
 import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
@@ -108,7 +110,11 @@ export async function validateMap() {
     if(!virtualConnections.has(from))virtualConnections.set(from,[]);
     virtualConnections.get(from).push({x1,y1,x2,y2,kind:'out-of-station'});
   }
-  const mapXY=(x,y)=>[+(x-crop[0]).toFixed(3),+(y-crop[1]).toFixed(3)];
+  // Keep source measurements immutable and verify the complete projection
+  // (including each ring of a connected pair) against the final route knots.
+  const expectedData=stationData(paths,anchors);
+  alignStations(expectedData.stations,expectedData.symbols,routes,rr.paths,{midpoint:true});
+  assert.deepEqual(stations,expectedData.stations,'station centers');
   const positions=new Set();
   for(const s of stations){
     assert(inBounds([s.x,s.y]),s.id);
@@ -131,7 +137,7 @@ export async function validateMap() {
     assert.deepEqual([...shape.parts.flatMap(p=>p.lines)].sort(),s.lines.slice().sort(),s.id+' topology');
     for(const [i,p] of shape.parts.entries()){
       const sourcePart=anchors[s.id].parts[i];
-      assert(distance([p.x+crop[0],p.y+crop[1]],[sourcePart.x,sourcePart.y])<.0015,s.id+' source anchor');
+      assert.deepEqual(p,expectedData.symbols[s.id].parts[i],s.id+' aligned source anchor');
       const dimension=sourcePart.width/2;
       assert(inBounds([p.x-dimension,p.y-dimension])&&inBounds([p.x+dimension,p.y+dimension]),s.id+' symbol bounds');
       assert(p.width>=p.height&&p.height>=8&&p.width<=35&&Number.isFinite(p.angle),s.id+' outline');
@@ -142,11 +148,8 @@ export async function validateMap() {
     }
     const sourceConnections=anchors[s.id].connections??[];
     assert.equal(sourceConnections.length,shape.parts.length-1,s.id+' connection');
-    const expectedConnections=sourceConnections.map(({x1,y1,x2,y2,kind})=>{
-      const [a,b]=mapXY(x1,y1), [c,d]=mapXY(x2,y2);
-      assert(['in-station','out-of-station'].includes(kind),s.id+' connection kind');
-      return {x1:a,y1:b,x2:c,y2:d,kind};
-    });
+    const expectedConnections=expectedData.symbols[s.id].connections??[];
+    for(const link of expectedConnections)assert(['in-station','out-of-station'].includes(link.kind),s.id+' connection kind');
     assert.deepEqual(shape.connections??[],[...expectedConnections,...(virtualConnections.get(s.id)??[])],s.id+' connections');
     if(['海光寺','天塔'].includes(s.id))assert.equal(shape.connections[0]?.kind,'out-of-station',s.id);
 

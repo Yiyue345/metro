@@ -1,3 +1,4 @@
+import { alignStations } from './align-stations.mjs';
 import { writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { registerDiagram } from '../../shenzhen/src/data/map-registration.mjs';
@@ -137,6 +138,18 @@ export async function buildMap() {
     english[id]=record.english;
   }
 
+  const waypoints=await read(script('route-waypoints.json'));
+  const traced=traceNetwork(geometryInput,paths.map(path=>({...path,stops:path.stops.map(n=>({n}))})),anchors,waypoints,boundaries);
+  alignStraightTracks(traced.routes,traced.review,geometryInput,insetFit,symbols);
+  // Elevated S1 crosses above line 6 between Jin'anqiao and Pingguoyuan.
+  const [s1] = traced.routes.splice(traced.routes.findIndex(route => route.id === 's1'), 1);
+  traced.routes.splice(traced.routes.findIndex(route => route.id === '6') + 1, 0, s1);
+  for(const route of traced.routes)route.color=colors[route.id];
+  const transfers=await read(data('transport-transfers.json'));
+  const labels=placeLabels([...stations,...planned],symbols,anchors,english,traced.routes,transfers,mapHeight,{}, {prioritizeProximity:true});
+  alignStations([...stations,...planned],symbols,traced.routes,traced.review);
+  // Keep the corrected label closer to its own ring than to Xidan.
+  labels.positions['太平桥'].x-=1.5;
   const basemap=await read(data('basemap.json'));
   const virtualTransferConnections=Object.fromEntries(virtualTransfers.map(({stations:[source,destination],waypoints})=>{
     const [from,to]=[symbols[source].parts[0],symbols[destination].parts[0]];
@@ -148,15 +161,6 @@ export async function buildMap() {
     return [source,connection];
   }));
 
-  const waypoints=await read(script('route-waypoints.json'));
-  const traced=traceNetwork(geometryInput,paths.map(path=>({...path,stops:path.stops.map(n=>({n}))})),anchors,waypoints,boundaries);
-  alignStraightTracks(traced.routes,traced.review,geometryInput,insetFit,symbols);
-  // Elevated S1 crosses above line 6 between Jin'anqiao and Pingguoyuan.
-  const [s1] = traced.routes.splice(traced.routes.findIndex(route => route.id === 's1'), 1);
-  traced.routes.splice(traced.routes.findIndex(route => route.id === '6') + 1, 0, s1);
-  for(const route of traced.routes)route.color=colors[route.id];
-  const transfers=await read(data('transport-transfers.json'));
-  const labels=placeLabels([...stations,...planned],symbols,anchors,english,traced.routes,transfers,mapHeight,{}, {prioritizeProximity:true});
   const stationTS=[
     "import planned from './planned-stations.json';",
     "import roster from './operating-stations.json';",

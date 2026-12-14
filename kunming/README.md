@@ -21,3 +21,9 @@
 图片处理脚本复用本机 `shenzhen/.ocr-deps` 的 Pillow、OpenCV 和 RapidOCR，需要与这些本地依赖兼容的 Python 3.12。依次执行 `recognize-reference.py`、`build-map-data.py`、`build-station-coordinates.py`、`extract-route-paths.py`，最后执行 `node kunming/scripts/generate-line-badges.mjs`。普通重建保留已调整的站名坐标；只有显式传入 `build-map-data.py --refresh-labels` 才会用 OCR 坐标重置标签，随后需要重新核对中英文与交通标志的避让。
 
 斗南按原图“天地换乘站”图例和本站双瓣外圈，还原为两个相叠圆，整站使用连续红橙渐变；逻辑站ID、线路路径和站点锚点不变。复核参数由 `scripts/transfer-topology-overrides.json` 保存，生成脚本会应用该值，避免再次合并成单胶囊。环城南路白圈、东部汽车站长胶囊等按各自原图保持。
+
+### 站圈与线路中轴复核（2026-12-14）
+
+逐站复核按实际路径站序列出每个站符部件及所属线路，路径编号从 0 起。坐标为裁切后 SVG 原图像素；`beforePx`、`afterPx` 是圆心到所属路径三次 Bézier 的最近距离（含两端点和距离平方导数的所有区间内实根），不是采样顶点距离。多线共用轮廓（`shared`）的圆心不要求在线路上，分别看线芯接点 `contactX/Y` 和到圆角外轮廓的内侧余量 `clearancePx`。本次未改线路、真实经纬度、站圈宽高与角度。
+
+103 站、104 个部件、128 个路径站次（含 1 号线重叠主支段），调整 95 站的 96 个部件。原始普通站位和换乘测量分别从 `hotspots-draft.json`、`transfer-source-centers.json` 读取，重跑路径不会将显示修正反馈给描线。重新识别换乘站时须核实斗南两瓣原始测量。路径提取末尾自动调用 `align_stations.py`，也可在仓库根目录单独执行 `python -B kunming/scripts/align_stations.py`（NumPy）。斗南两圆分别对齐 1、4 号线并保留连续渐变。春融街主支路径在同一圈内已分离约 1.12 px，取两路径投影的中点，分别余 0.563、0.559 px；其余单线部件距各自路径均不足 0.02 px。

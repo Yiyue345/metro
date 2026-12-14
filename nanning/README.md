@@ -70,3 +70,9 @@ node scripts/build-vector-basemap.mjs --city=nanning --check
 ```
 
 首次获取缺少的历史底图缓存使用 `node scripts/build-vector-basemap.mjs --city=nanning --download`；显式更新瓦片快照使用 `--refresh`。不带下载参数可使用本地缓存重建。
+
+## 站圈居中复核（2026-12-14）
+
+95 个运营站及五象火车站，共 107 次分线接触。85 个独立圆中修正 76 个，含未开通站。最大偏差由金象的 1.578 px 降至全城小于 0.000057 px。11 个换乘胶囊保留分线接点，各线穿过对应轮廓。纯白底原图抽查金象、邕宾立交，放大对照金象修正前后的线路与圆圈。未改动之前复核的急弯。
+
+从原始锚点重建时，先按原顺序生成站符和线路。`extract-route-paths.py` 产出最终曲线后，在仓库根目录执行 `python shenzhen/scripts/align-route-circles.py nanning --write`（Python 3.10+、NumPy），去掉 `--write` 可只读复查。按站序和所属线路在局部三次曲线上求最近点，单圆站同步示意坐标，不改真实经纬度。逐部件前后坐标、到曲线距离及接点可按需使用 `--audit <路径>` 导出 CSV，单位为图面像素，非屏幕像素。

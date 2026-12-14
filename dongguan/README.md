@@ -39,3 +39,9 @@ node scripts/build-vector-basemap.mjs --city=dongguan --check
 ```
 
 首次获取缺少的历史底图缓存使用 `node scripts/build-vector-basemap.mjs --city=dongguan --download`；显式更新瓦片快照使用 `--refresh`。不带下载参数可使用本地缓存重建。
+
+## 站圈居中复核（2026-12-14）
+
+39 个站、40 次分线接触。38 个独立圆中修正 34 个，最大偏差由曲海的 1.776 px 降至全城小于 0.000053 px。市民中心保留双线共用胶囊，分线接点均在轮廓内。纯白底原图抽查曲海、东城，放大对照曲海修正前后的线路与圆圈。
+
+从原始锚点重建时，先按原顺序生成站符和线路。`extract-route-paths.py` 产出最终曲线后，在仓库根目录执行 `python shenzhen/scripts/align-route-circles.py dongguan --write`（Python 3.10+、NumPy），去掉 `--write` 可只读复查。按站序和所属线路在局部三次曲线上求最近点，单圆站同步示意坐标，不改真实经纬度。逐部件前后坐标、到曲线距离及接点可按需使用 `--audit <路径>` 导出 CSV，单位为图面像素，非屏幕像素。

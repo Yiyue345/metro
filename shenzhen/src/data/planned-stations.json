@@ -3,15 +3,15 @@
     "id": "西丽高铁站",
     "name": "西丽高铁站",
     "status": "planned",
-    "x": 1740.5,
-    "y": 2889.5,
+    "x": 1740.6034,
+    "y": 2889.4974,
     "lines": ["13"],
     "aliases": [],
     "englishName": "Xili High Speed Railway Station",
     "label": { "x": 1751, "y": 2894, "anchor": "start", "fontSize": 14 },
     "symbol": {
       "parts": [
-        { "x": 1740.5, "y": 2889.5, "width": 10.5, "height": 10.5, "angle": 0, "lines": ["13"], "transfer": false, "planned": true }
+        { "x": 1740.6034, "y": 2889.4974, "width": 10.5, "height": 10.5, "angle": 0, "lines": ["13"], "transfer": false, "planned": true }
       ]
     }
   }

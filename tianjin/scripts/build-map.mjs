@@ -1,3 +1,4 @@
+import { alignStations } from '../../beijing/scripts/align-stations.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
@@ -54,7 +55,7 @@ const altNames = {
   天津大学北洋园校区:['天津大学'], 南开大学津南校区:['南开大学'],
 };
 
-function stationData(paths, anchors) {
+export function stationData(paths, anchors) {
   const unique = new Map();
   for(const path of paths)for(const s of path.stops){
     if(!unique.has(s.n)) unique.set(s.n,{original:s,lines:[]});
@@ -130,14 +131,6 @@ export async function buildMap({decodeImage,encodeImage,redetect=false}={}) {
     }
   }
   const {stations,symbols,english,coordinates,provenance}=stationData(paths,anchors);
-  const {virtual}=await readJSON(dir,'transfer-link-research.json');
-  for(const [from,to] of virtual){
-    const source=symbols[from], destination=symbols[to];
-    if(source?.parts.length!==1 || destination?.parts.length!==1 || from===to)
-      throw new Error('Invalid Tianjin transfer link: '+from+' / '+to);
-    const [{x:x1,y:y1}]=source.parts, [{x:x2,y:y2}]=destination.parts;
-    (source.connections??=[]).push({x1,y1,x2,y2,kind:'out-of-station'});
-  }
   const {routes,review}=traceNetwork(geometry,paths,anchors);
   alignStraightTracks(geometry,routes,review,anchors);
   softenTransitions(routes,review);
@@ -161,6 +154,15 @@ export async function buildMap({decodeImage,encodeImage,redetect=false}={}) {
     controlsOfInterest:deviations.filter(({id})=>keyIds.includes(id)),
     residuals:deviations,
   };
+  alignStations(stations,symbols,routes,review,{midpoint:true});
+  const {virtual}=await readJSON(dir,'transfer-link-research.json');
+  for(const [from,to] of virtual){
+    const source=symbols[from], destination=symbols[to];
+    if(source?.parts.length!==1 || destination?.parts.length!==1 || from===to)
+      throw new Error('Invalid Tianjin transfer link: '+from+' / '+to);
+    const [{x:x1,y:y1}]=source.parts, [{x:x2,y:y2}]=destination.parts;
+    (source.connections??=[]).push({x1,y1,x2,y2,kind:'out-of-station'});
+  }
   const coverage=auditCoverage(geometry,routes,review,anchors);
   const cover=sum=>coverage.reduce((acc,v)=>acc+v[sum],0);
   const routeReview={referenceSHA256:meta.sourceSHA256.geometry,paths:review,

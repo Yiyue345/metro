@@ -134,6 +134,7 @@ export async function validateMap() {
         if(i>0)assert.notEqual(id,r.stops[i-1],service.key+' consecutive duplicate');
         const a=r.contacts[i],part=symbols[id].parts.find(p=>p.lines.includes(line.id));
         assert(part&&outlineDistance(a,part)<.025,service.key+'/'+id+' contact outside measured contour');
+        if(part.lines.length===1)assert(distance(a,[part.x,part.y])<=(line.id===airport ? .15 : .001),id+' off-axis ring');
         const segments=[...(ranges[i-1]??[]),...(ranges[i]??[])];
         const nearest=curveDistance(a,segments);
         maxStationDistance=Math.max(maxStationDistance,nearest);

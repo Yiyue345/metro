@@ -90,6 +90,11 @@ for s in draft:
     s['x'],s['y']=part['x'],part['y']
 symbols['环城南路']['parts'][0].update(width=10,height=14,angle=0,transfer=False)
 symbols.update(json.loads((SCRIPTS/'transfer-topology-overrides.json').read_text(encoding='utf-8')))
+# Keep the raw transfer measurements separate from the aligned display data.
+source_centers={n:[[p['x'],p['y']] for p in g['parts']] for n,g in symbols.items() if not g.get('joined') and len(g['parts'][0]['lines'])>1}
+previous=json.loads((SCRIPTS/'transfer-source-centers.json').read_text(encoding='utf-8'))
+source_centers.update({n:previous[n] for n,g in symbols.items() if g.get('joined')})
+write(SCRIPTS/'transfer-source-centers.json',source_centers)
 labels={s['id']:{'x':round(s['labelBox'][0],2),'y':round(s['labelBox'][1]+13,2),'anchor':'start','fontSize':14} for s in draft}
 english={}
 for line in source['l']:

@@ -73,8 +73,8 @@ export const stations: Station[] = [
   {
     "id": "刘园",
     "name": "刘园",
-    "x": 353,
-    "y": 798,
+    "x": 352.866,
+    "y": 798.083,
     "lines": [
       "1"
     ],
@@ -86,8 +86,8 @@ export const stations: Station[] = [
   {
     "id": "瑞景新苑",
     "name": "瑞景新苑",
-    "x": 390,
-    "y": 859,
+    "x": 389.72,
+    "y": 859.167,
     "lines": [
       "1"
     ],
@@ -99,8 +99,8 @@ export const stations: Station[] = [
   {
     "id": "佳园里",
     "name": "佳园里",
-    "x": 428,
-    "y": 923,
+    "x": 428.116,
+    "y": 923.018,
     "lines": [
       "1"
     ],
@@ -112,8 +112,8 @@ export const stations: Station[] = [
   {
     "id": "本溪路",
     "name": "本溪路",
-    "x": 494,
-    "y": 973,
+    "x": 494.261,
+    "y": 972.585,
     "lines": [
       "1"
     ],
@@ -125,8 +125,8 @@ export const stations: Station[] = [
   {
     "id": "勤俭道",
     "name": "勤俭道",
-    "x": 579,
-    "y": 1028,
+    "x": 579.042,
+    "y": 1027.939,
     "lines": [
       "1"
     ],
@@ -138,8 +138,8 @@ export const stations: Station[] = [
   {
     "id": "洪湖里",
     "name": "洪湖里",
-    "x": 630,
-    "y": 1085,
+    "x": 630.103,
+    "y": 1084.955,
     "lines": [
       "1"
     ],
@@ -151,8 +151,8 @@ export const stations: Station[] = [
   {
     "id": "西站",
     "name": "西站",
-    "x": 647.3,
-    "y": 1198.3,
+    "x": 646.654,
+    "y": 1198.6,
     "lines": [
       "1",
       "4",
@@ -166,8 +166,8 @@ export const stations: Station[] = [
   {
     "id": "西北角",
     "name": "西北角",
-    "x": 688,
-    "y": 1275,
+    "x": 688.907,
+    "y": 1274.746,
     "lines": [
       "1"
     ],
@@ -179,8 +179,8 @@ export const stations: Station[] = [
   {
     "id": "西南角",
     "name": "西南角",
-    "x": 690,
-    "y": 1344,
+    "x": 689.28,
+    "y": 1343.567,
     "lines": [
       "1",
       "2"
@@ -193,8 +193,8 @@ export const stations: Station[] = [
   {
     "id": "二纬路",
     "name": "二纬路",
-    "x": 706,
-    "y": 1396,
+    "x": 706.913,
+    "y": 1395.651,
     "lines": [
       "1"
     ],
@@ -206,8 +206,8 @@ export const stations: Station[] = [
   {
     "id": "海光寺",
     "name": "海光寺",
-    "x": 732.9,
-    "y": 1467.25,
+    "x": 732.942,
+    "y": 1466.538,
     "lines": [
       "1",
       "7"
@@ -220,8 +220,8 @@ export const stations: Station[] = [
   {
     "id": "鞍山道",
     "name": "鞍山道",
-    "x": 784,
-    "y": 1475,
+    "x": 784.098,
+    "y": 1474.283,
     "lines": [
       "1"
     ],
@@ -233,8 +233,8 @@ export const stations: Station[] = [
   {
     "id": "营口道",
     "name": "营口道",
-    "x": 841,
-    "y": 1486.5,
+    "x": 841.62,
+    "y": 1485.76,
     "lines": [
       "1",
       "3"
@@ -247,8 +247,8 @@ export const stations: Station[] = [
   {
     "id": "小白楼",
     "name": "小白楼",
-    "x": 948,
-    "y": 1513,
+    "x": 947.615,
+    "y": 1513.417,
     "lines": [
       "1"
     ],
@@ -260,8 +260,8 @@ export const stations: Station[] = [
   {
     "id": "下瓦房",
     "name": "下瓦房",
-    "x": 994,
-    "y": 1590,
+    "x": 992.968,
+    "y": 1589.599,
     "lines": [
       "1",
       "5",
@@ -275,8 +275,8 @@ export const stations: Station[] = [
   {
     "id": "南楼",
     "name": "南楼",
-    "x": 997,
-    "y": 1657,
+    "x": 997.166,
+    "y": 1656.95,
     "lines": [
       "1"
     ],
@@ -288,8 +288,8 @@ export const stations: Station[] = [
   {
     "id": "土城",
     "name": "土城",
-    "x": 1048,
-    "y": 1707.5,
+    "x": 1047.743,
+    "y": 1707.2,
     "lines": [
       "1",
       "8"
@@ -302,8 +302,8 @@ export const stations: Station[] = [
   {
     "id": "陈塘庄",
     "name": "陈塘庄",
-    "x": 1145,
-    "y": 1752,
+    "x": 1144.856,
+    "y": 1752.264,
     "lines": [
       "1"
     ],
@@ -315,8 +315,8 @@ export const stations: Station[] = [
   {
     "id": "复兴门",
     "name": "复兴门",
-    "x": 1214,
-    "y": 1802,
+    "x": 1214.201,
+    "y": 1801.762,
     "lines": [
       "1"
     ],
@@ -328,8 +328,8 @@ export const stations: Station[] = [
   {
     "id": "华山里",
     "name": "华山里",
-    "x": 1225,
-    "y": 1886,
+    "x": 1222.734,
+    "y": 1886.811,
     "lines": [
       "1"
     ],
@@ -341,8 +341,8 @@ export const stations: Station[] = [
   {
     "id": "财经大学",
     "name": "财经大学",
-    "x": 1315.33,
-    "y": 1901.094,
+    "x": 1315.475,
+    "y": 1900.623,
     "lines": [
       "1",
       "10"
@@ -355,8 +355,8 @@ export const stations: Station[] = [
   {
     "id": "双林",
     "name": "双林",
-    "x": 1404.24,
-    "y": 1955.62,
+    "x": 1403.895,
+    "y": 1955.841,
     "lines": [
       "1"
     ],
@@ -368,8 +368,8 @@ export const stations: Station[] = [
   {
     "id": "李楼",
     "name": "李楼",
-    "x": 1555,
-    "y": 1978,
+    "x": 1554.978,
+    "y": 1978.199,
     "lines": [
       "1"
     ],
@@ -381,8 +381,8 @@ export const stations: Station[] = [
   {
     "id": "洪泥河东",
     "name": "洪泥河东",
-    "x": 1720,
-    "y": 2027,
+    "x": 1720.131,
+    "y": 2026.699,
     "lines": [
       "1"
     ],
@@ -394,8 +394,8 @@ export const stations: Station[] = [
   {
     "id": "高庄子",
     "name": "高庄子",
-    "x": 1817,
-    "y": 2061,
+    "x": 1816.91,
+    "y": 2061.309,
     "lines": [
       "1"
     ],
@@ -407,8 +407,8 @@ export const stations: Station[] = [
   {
     "id": "国家会展中心",
     "name": "国家会展中心",
-    "x": 1952,
-    "y": 2169,
+    "x": 1952.44,
+    "y": 2168.677,
     "lines": [
       "1"
     ],
@@ -420,8 +420,8 @@ export const stations: Station[] = [
   {
     "id": "国瑞路",
     "name": "国瑞路",
-    "x": 1992,
-    "y": 2224,
+    "x": 1992.55,
+    "y": 2223.601,
     "lines": [
       "1"
     ],
@@ -433,8 +433,8 @@ export const stations: Station[] = [
   {
     "id": "东沽路",
     "name": "东沽路",
-    "x": 2101,
-    "y": 2301,
+    "x": 2101.087,
+    "y": 2300.786,
     "lines": [
       "1"
     ],
@@ -446,8 +446,8 @@ export const stations: Station[] = [
   {
     "id": "双桥河",
     "name": "双桥河",
-    "x": 2234,
-    "y": 2374,
+    "x": 2234.712,
+    "y": 2373.825,
     "lines": [
       "1"
     ],
@@ -459,8 +459,8 @@ export const stations: Station[] = [
   {
     "id": "滨海国际机场",
     "name": "滨海国际机场",
-    "x": 1819,
-    "y": 1373,
+    "x": 1818.862,
+    "y": 1372.701,
     "lines": [
       "2"
     ],
@@ -474,8 +474,8 @@ export const stations: Station[] = [
   {
     "id": "空港经济区",
     "name": "空港经济区",
-    "x": 1660,
-    "y": 1185,
+    "x": 1660.009,
+    "y": 1185.241,
     "lines": [
       "2"
     ],
@@ -487,8 +487,8 @@ export const stations: Station[] = [
   {
     "id": "国山路",
     "name": "国山路",
-    "x": 1515,
-    "y": 1212,
+    "x": 1515.164,
+    "y": 1212.553,
     "lines": [
       "2"
     ],
@@ -500,8 +500,8 @@ export const stations: Station[] = [
   {
     "id": "登州路",
     "name": "登州路",
-    "x": 1431,
-    "y": 1241,
+    "x": 1430.819,
+    "y": 1240.456,
     "lines": [
       "2"
     ],
@@ -527,8 +527,8 @@ export const stations: Station[] = [
   {
     "id": "翠阜新村",
     "name": "翠阜新村",
-    "x": 1198,
-    "y": 1289,
+    "x": 1197.936,
+    "y": 1288.631,
     "lines": [
       "2"
     ],
@@ -540,8 +540,8 @@ export const stations: Station[] = [
   {
     "id": "靖江路",
     "name": "靖江路",
-    "x": 1119,
-    "y": 1299.5,
+    "x": 1118.505,
+    "y": 1298.874,
     "lines": [
       "2",
       "5"
@@ -554,8 +554,8 @@ export const stations: Station[] = [
   {
     "id": "顺驰桥",
     "name": "顺驰桥",
-    "x": 1057,
-    "y": 1308,
+    "x": 1057.388,
+    "y": 1308.671,
     "lines": [
       "2"
     ],
@@ -567,8 +567,8 @@ export const stations: Station[] = [
   {
     "id": "远洋国际中心",
     "name": "远洋国际中心",
-    "x": 984,
-    "y": 1347,
+    "x": 984.621,
+    "y": 1348.302,
     "lines": [
       "2"
     ],
@@ -580,8 +580,8 @@ export const stations: Station[] = [
   {
     "id": "天津站",
     "name": "天津站",
-    "x": 911.897,
-    "y": 1339.256,
+    "x": 911.698,
+    "y": 1339.765,
     "lines": [
       "2",
       "3",
@@ -595,8 +595,8 @@ export const stations: Station[] = [
   {
     "id": "建国道意风区",
     "name": "建国道意风区",
-    "x": 861.38,
-    "y": 1333.24,
+    "x": 861.689,
+    "y": 1333.233,
     "lines": [
       "2"
     ],
@@ -609,8 +609,8 @@ export const stations: Station[] = [
   {
     "id": "东南角",
     "name": "东南角",
-    "x": 800.5,
-    "y": 1348,
+    "x": 799.923,
+    "y": 1347.661,
     "lines": [
       "2",
       "4"
@@ -623,8 +623,8 @@ export const stations: Station[] = [
   {
     "id": "鼓楼",
     "name": "鼓楼",
-    "x": 744.5,
-    "y": 1347,
+    "x": 744.256,
+    "y": 1346.716,
     "lines": [
       "2",
       "7"
@@ -637,8 +637,8 @@ export const stations: Station[] = [
   {
     "id": "广开四马路",
     "name": "广开四马路",
-    "x": 631,
-    "y": 1341,
+    "x": 631.012,
+    "y": 1340.563,
     "lines": [
       "2"
     ],
@@ -650,8 +650,8 @@ export const stations: Station[] = [
   {
     "id": "长虹公园",
     "name": "长虹公园",
-    "x": 555,
-    "y": 1339,
+    "x": 555.035,
+    "y": 1339.272,
     "lines": [
       "2",
       "6"
@@ -664,8 +664,8 @@ export const stations: Station[] = [
   {
     "id": "咸阳路",
     "name": "咸阳路",
-    "x": 477,
-    "y": 1338,
+    "x": 477.001,
+    "y": 1337.75,
     "lines": [
       "2"
     ],
@@ -677,8 +677,8 @@ export const stations: Station[] = [
   {
     "id": "芥园西道",
     "name": "芥园西道",
-    "x": 378,
-    "y": 1301,
+    "x": 378.17,
+    "y": 1300.842,
     "lines": [
       "2"
     ],
@@ -690,8 +690,8 @@ export const stations: Station[] = [
   {
     "id": "卞兴",
     "name": "卞兴",
-    "x": 314,
-    "y": 1272,
+    "x": 313.852,
+    "y": 1271.889,
     "lines": [
       "2"
     ],
@@ -703,8 +703,8 @@ export const stations: Station[] = [
   {
     "id": "曹庄",
     "name": "曹庄",
-    "x": 204,
-    "y": 1278,
+    "x": 204.252,
+    "y": 1275.478,
     "lines": [
       "2"
     ],
@@ -716,8 +716,8 @@ export const stations: Station[] = [
   {
     "id": "小淀",
     "name": "小淀",
-    "x": 1200,
-    "y": 560,
+    "x": 1199.951,
+    "y": 559.806,
     "lines": [
       "3"
     ],
@@ -729,8 +729,8 @@ export const stations: Station[] = [
   {
     "id": "丰产河",
     "name": "丰产河",
-    "x": 1069,
-    "y": 568,
+    "x": 1068.817,
+    "y": 567.684,
     "lines": [
       "3"
     ],
@@ -742,8 +742,8 @@ export const stations: Station[] = [
   {
     "id": "华北集团",
     "name": "华北集团",
-    "x": 1020,
-    "y": 650,
+    "x": 1019.799,
+    "y": 649.943,
     "lines": [
       "3"
     ],
@@ -755,8 +755,8 @@ export const stations: Station[] = [
   {
     "id": "天士力",
     "name": "天士力",
-    "x": 947,
-    "y": 819,
+    "x": 947.398,
+    "y": 818.701,
     "lines": [
       "3"
     ],
@@ -768,8 +768,8 @@ export const stations: Station[] = [
   {
     "id": "宜兴埠",
     "name": "宜兴埠",
-    "x": 969.27,
-    "y": 878.5,
+    "x": 968.454,
+    "y": 879.206,
     "lines": [
       "3"
     ],
@@ -781,8 +781,8 @@ export const stations: Station[] = [
   {
     "id": "张兴庄",
     "name": "张兴庄",
-    "x": 947,
-    "y": 926.5,
+    "x": 945.903,
+    "y": 925.747,
     "lines": [
       "3",
       "5"
@@ -795,8 +795,8 @@ export const stations: Station[] = [
   {
     "id": "铁东路",
     "name": "铁东路",
-    "x": 900,
-    "y": 1014,
+    "x": 898.84,
+    "y": 1014.166,
     "lines": [
       "3"
     ],
@@ -808,8 +808,8 @@ export const stations: Station[] = [
   {
     "id": "北站",
     "name": "北站",
-    "x": 902.5,
-    "y": 1117.5,
+    "x": 902.663,
+    "y": 1116.552,
     "lines": [
       "3",
       "6"
@@ -822,8 +822,8 @@ export const stations: Station[] = [
   {
     "id": "中山路",
     "name": "中山路",
-    "x": 889,
-    "y": 1154,
+    "x": 889.316,
+    "y": 1153.774,
     "lines": [
       "3"
     ],
@@ -835,8 +835,8 @@ export const stations: Station[] = [
   {
     "id": "金狮桥",
     "name": "金狮桥",
-    "x": 902.8,
-    "y": 1237.5,
+    "x": 902.945,
+    "y": 1237.343,
     "lines": [
       "3"
     ],
@@ -848,8 +848,8 @@ export const stations: Station[] = [
   {
     "id": "津湾广场",
     "name": "津湾广场",
-    "x": 902,
-    "y": 1383,
+    "x": 901.157,
+    "y": 1382.926,
     "lines": [
       "3"
     ],
@@ -861,8 +861,8 @@ export const stations: Station[] = [
   {
     "id": "和平路",
     "name": "和平路",
-    "x": 892.75,
-    "y": 1424.1,
+    "x": 892.773,
+    "y": 1421.999,
     "lines": [
       "3",
       "4"
@@ -875,8 +875,8 @@ export const stations: Station[] = [
   {
     "id": "西康路",
     "name": "西康路",
-    "x": 779,
-    "y": 1543,
+    "x": 777.35,
+    "y": 1542.215,
     "lines": [
       "3",
       "8"
@@ -889,8 +889,8 @@ export const stations: Station[] = [
   {
     "id": "吴家窑",
     "name": "吴家窑",
-    "x": 774,
-    "y": 1624,
+    "x": 773.483,
+    "y": 1623.684,
     "lines": [
       "3",
       "11"
@@ -903,8 +903,8 @@ export const stations: Station[] = [
   {
     "id": "天塔",
     "name": "天塔",
-    "x": 729.3,
-    "y": 1669.1,
+    "x": 729.38,
+    "y": 1668.718,
     "lines": [
       "3",
       "7"
@@ -917,8 +917,8 @@ export const stations: Station[] = [
   {
     "id": "周邓纪念馆",
     "name": "周邓纪念馆",
-    "x": 640,
-    "y": 1686,
+    "x": 639.972,
+    "y": 1685.66,
     "lines": [
       "3"
     ],
@@ -930,8 +930,8 @@ export const stations: Station[] = [
   {
     "id": "红旗南路",
     "name": "红旗南路",
-    "x": 554.5,
-    "y": 1683,
+    "x": 553.815,
+    "y": 1683.301,
     "lines": [
       "3",
       "6"
@@ -944,8 +944,8 @@ export const stations: Station[] = [
   {
     "id": "王顶堤",
     "name": "王顶堤",
-    "x": 492,
-    "y": 1685,
+    "x": 491.863,
+    "y": 1683.794,
     "lines": [
       "3"
     ],
@@ -957,8 +957,8 @@ export const stations: Station[] = [
   {
     "id": "华苑",
     "name": "华苑",
-    "x": 428,
-    "y": 1724,
+    "x": 428.236,
+    "y": 1724.39,
     "lines": [
       "3"
     ],
@@ -970,8 +970,8 @@ export const stations: Station[] = [
   {
     "id": "大学城",
     "name": "大学城",
-    "x": 333,
-    "y": 1836,
+    "x": 333.195,
+    "y": 1835.668,
     "lines": [
       "3"
     ],
@@ -983,8 +983,8 @@ export const stations: Station[] = [
   {
     "id": "高新区",
     "name": "高新区",
-    "x": 250,
-    "y": 1841,
+    "x": 249.971,
+    "y": 1840.191,
     "lines": [
       "3"
     ],
@@ -996,8 +996,8 @@ export const stations: Station[] = [
   {
     "id": "学府工业区",
     "name": "学府工业区",
-    "x": 131,
-    "y": 1844,
+    "x": 130.965,
+    "y": 1843.472,
     "lines": [
       "3"
     ],
@@ -1009,8 +1009,8 @@ export const stations: Station[] = [
   {
     "id": "杨伍庄",
     "name": "杨伍庄",
-    "x": 78,
-    "y": 1874,
+    "x": 77.531,
+    "y": 1873.555,
     "lines": [
       "3"
     ],
@@ -1022,8 +1022,8 @@ export const stations: Station[] = [
   {
     "id": "南站",
     "name": "南站",
-    "x": 34,
-    "y": 1959,
+    "x": 33.613,
+    "y": 1958.942,
     "lines": [
       "3"
     ],
@@ -1035,8 +1035,8 @@ export const stations: Station[] = [
   {
     "id": "金街",
     "name": "金街",
-    "x": 808,
-    "y": 1385,
+    "x": 806.823,
+    "y": 1385.777,
     "lines": [
       "4"
     ],
@@ -1048,8 +1048,8 @@ export const stations: Station[] = [
   {
     "id": "徐州道",
     "name": "徐州道",
-    "x": 968,
-    "y": 1510,
+    "x": 966.748,
+    "y": 1511.641,
     "lines": [
       "4"
     ],
@@ -1061,8 +1061,8 @@ export const stations: Station[] = [
   {
     "id": "六纬路",
     "name": "六纬路",
-    "x": 1016,
-    "y": 1508,
+    "x": 1015.594,
+    "y": 1507.435,
     "lines": [
       "4"
     ],
@@ -1074,8 +1074,8 @@ export const stations: Station[] = [
   {
     "id": "成林道",
     "name": "成林道",
-    "x": 1127.5,
-    "y": 1394,
+    "x": 1127.557,
+    "y": 1393.7,
     "lines": [
       "4",
       "5"
@@ -1088,8 +1088,8 @@ export const stations: Station[] = [
   {
     "id": "泰昌路",
     "name": "泰昌路",
-    "x": 1191,
-    "y": 1455,
+    "x": 1191.268,
+    "y": 1454.967,
     "lines": [
       "4"
     ],
@@ -1101,8 +1101,8 @@ export const stations: Station[] = [
   {
     "id": "万东路",
     "name": "万东路",
-    "x": 1260,
-    "y": 1480,
+    "x": 1260.203,
+    "y": 1479.552,
     "lines": [
       "4"
     ],
@@ -1114,8 +1114,8 @@ export const stations: Station[] = [
   {
     "id": "沙柳南路",
     "name": "沙柳南路",
-    "x": 1387.5,
-    "y": 1496,
+    "x": 1387.211,
+    "y": 1495.258,
     "lines": [
       "4",
       "10"
@@ -1128,8 +1128,8 @@ export const stations: Station[] = [
   {
     "id": "登州南路",
     "name": "登州南路",
-    "x": 1485,
-    "y": 1503,
+    "x": 1484.995,
+    "y": 1502.83,
     "lines": [
       "4"
     ],
@@ -1141,8 +1141,8 @@ export const stations: Station[] = [
   {
     "id": "跃进北路",
     "name": "跃进北路",
-    "x": 1564,
-    "y": 1518,
+    "x": 1564.034,
+    "y": 1517.853,
     "lines": [
       "4"
     ],
@@ -1154,8 +1154,8 @@ export const stations: Station[] = [
   {
     "id": "航双路",
     "name": "航双路",
-    "x": 1654,
-    "y": 1540,
+    "x": 1654.165,
+    "y": 1539.257,
     "lines": [
       "4"
     ],
@@ -1167,8 +1167,8 @@ export const stations: Station[] = [
   {
     "id": "民航大学",
     "name": "民航大学",
-    "x": 1746,
-    "y": 1559,
+    "x": 1746.093,
+    "y": 1558.359,
     "lines": [
       "4"
     ],
@@ -1180,8 +1180,8 @@ export const stations: Station[] = [
   {
     "id": "新兴村",
     "name": "新兴村",
-    "x": 1874,
-    "y": 1615,
+    "x": 1874.868,
+    "y": 1613.568,
     "lines": [
       "4"
     ],
@@ -1193,8 +1193,8 @@ export const stations: Station[] = [
   {
     "id": "小街",
     "name": "小街",
-    "x": 245,
-    "y": 52,
+    "x": 245.326,
+    "y": 51.875,
     "lines": [
       "4"
     ],
@@ -1206,8 +1206,8 @@ export const stations: Station[] = [
   {
     "id": "郎园",
     "name": "郎园",
-    "x": 289,
-    "y": 214,
+    "x": 288.894,
+    "y": 214.018,
     "lines": [
       "4"
     ],
@@ -1219,8 +1219,8 @@ export const stations: Station[] = [
   {
     "id": "柴楼",
     "name": "柴楼",
-    "x": 304,
-    "y": 307,
+    "x": 304.587,
+    "y": 306.865,
     "lines": [
       "4"
     ],
@@ -1232,8 +1232,8 @@ export const stations: Station[] = [
   {
     "id": "双街",
     "name": "双街",
-    "x": 323,
-    "y": 379,
+    "x": 322.796,
+    "y": 379.059,
     "lines": [
       "4"
     ],
@@ -1245,8 +1245,8 @@ export const stations: Station[] = [
   {
     "id": "西赵庄",
     "name": "西赵庄",
-    "x": 354,
-    "y": 461,
+    "x": 353.694,
+    "y": 461.105,
     "lines": [
       "4"
     ],
@@ -1258,8 +1258,8 @@ export const stations: Station[] = [
   {
     "id": "延吉道",
     "name": "延吉道",
-    "x": 402,
-    "y": 606,
+    "x": 401.212,
+    "y": 606.291,
     "lines": [
       "4"
     ],
@@ -1271,8 +1271,8 @@ export const stations: Station[] = [
   {
     "id": "北仓",
     "name": "北仓",
-    "x": 440,
-    "y": 689,
+    "x": 439.884,
+    "y": 688.876,
     "lines": [
       "4"
     ],
@@ -1284,8 +1284,8 @@ export const stations: Station[] = [
   {
     "id": "果园南道",
     "name": "果园南道",
-    "x": 486,
-    "y": 747,
+    "x": 485.856,
+    "y": 747.107,
     "lines": [
       "4"
     ],
@@ -1297,8 +1297,8 @@ export const stations: Station[] = [
   {
     "id": "南仓",
     "name": "南仓",
-    "x": 521,
-    "y": 802,
+    "x": 520.856,
+    "y": 802.09,
     "lines": [
       "4"
     ],
@@ -1310,8 +1310,8 @@ export const stations: Station[] = [
   {
     "id": "天穆",
     "name": "天穆",
-    "x": 571,
-    "y": 874,
+    "x": 570.876,
+    "y": 874.099,
     "lines": [
       "4"
     ],
@@ -1323,8 +1323,8 @@ export const stations: Station[] = [
   {
     "id": "柳滩",
     "name": "柳滩",
-    "x": 644,
-    "y": 956,
+    "x": 644.049,
+    "y": 955.976,
     "lines": [
       "4"
     ],
@@ -1336,8 +1336,8 @@ export const stations: Station[] = [
   {
     "id": "白庙",
     "name": "白庙",
-    "x": 690,
-    "y": 990,
+    "x": 690.118,
+    "y": 989.892,
     "lines": [
       "4"
     ],
@@ -1349,8 +1349,8 @@ export const stations: Station[] = [
   {
     "id": "北洋桥",
     "name": "北洋桥",
-    "x": 735,
-    "y": 1035,
+    "x": 735.225,
+    "y": 1035.004,
     "lines": [
       "4"
     ],
@@ -1362,8 +1362,8 @@ export const stations: Station[] = [
   {
     "id": "西沽公园",
     "name": "西沽公园",
-    "x": 686,
-    "y": 1076,
+    "x": 685.761,
+    "y": 1075.202,
     "lines": [
       "4"
     ],
@@ -1388,8 +1388,8 @@ export const stations: Station[] = [
   {
     "id": "京华东道",
     "name": "京华东道",
-    "x": 602.2,
-    "y": 2156.2,
+    "x": 602.33,
+    "y": 2158.783,
     "lines": [
       "5",
       "jinjing"
@@ -1402,8 +1402,8 @@ export const stations: Station[] = [
   {
     "id": "李七庄南",
     "name": "李七庄南",
-    "x": 682,
-    "y": 2116,
+    "x": 682.298,
+    "y": 2116.672,
     "lines": [
       "5"
     ],
@@ -1415,8 +1415,8 @@ export const stations: Station[] = [
   {
     "id": "中医一附院",
     "name": "中医一附院",
-    "x": 765,
-    "y": 2038,
+    "x": 764.372,
+    "y": 2037.951,
     "lines": [
       "5"
     ],
@@ -1428,8 +1428,8 @@ export const stations: Station[] = [
   {
     "id": "昌凌路",
     "name": "昌凌路",
-    "x": 763.5,
-    "y": 1955.5,
+    "x": 763.27,
+    "y": 1953.422,
     "lines": [
       "5",
       "10"
@@ -1442,8 +1442,8 @@ export const stations: Station[] = [
   {
     "id": "凌宾路",
     "name": "凌宾路",
-    "x": 689,
-    "y": 1875,
+    "x": 689.406,
+    "y": 1875.021,
     "lines": [
       "5"
     ],
@@ -1455,8 +1455,8 @@ export const stations: Station[] = [
   {
     "id": "体育中心",
     "name": "体育中心",
-    "x": 692,
-    "y": 1825,
+    "x": 692.397,
+    "y": 1825.081,
     "lines": [
       "5"
     ],
@@ -1468,8 +1468,8 @@ export const stations: Station[] = [
   {
     "id": "肿瘤医院",
     "name": "肿瘤医院",
-    "x": 754.953,
-    "y": 1791.54,
+    "x": 754.042,
+    "y": 1793.122,
     "lines": [
       "5",
       "6",
@@ -1483,8 +1483,8 @@ export const stations: Station[] = [
   {
     "id": "天津宾馆",
     "name": "天津宾馆",
-    "x": 851.2,
-    "y": 1744.5,
+    "x": 850.844,
+    "y": 1744.012,
     "lines": [
       "5",
       "6"
@@ -1497,8 +1497,8 @@ export const stations: Station[] = [
   {
     "id": "文化中心",
     "name": "文化中心",
-    "x": 896.8,
-    "y": 1720.55,
+    "x": 896.573,
+    "y": 1719.597,
     "lines": [
       "5",
       "6",
@@ -1512,8 +1512,8 @@ export const stations: Station[] = [
   {
     "id": "西南楼",
     "name": "西南楼",
-    "x": 952,
-    "y": 1661,
+    "x": 951.9,
+    "y": 1661.003,
     "lines": [
       "5"
     ],
@@ -1525,8 +1525,8 @@ export const stations: Station[] = [
   {
     "id": "直沽",
     "name": "直沽",
-    "x": 1057,
-    "y": 1541,
+    "x": 1056.948,
+    "y": 1540.602,
     "lines": [
       "5",
       "9"
@@ -1539,8 +1539,8 @@ export const stations: Station[] = [
   {
     "id": "津塘路",
     "name": "津塘路",
-    "x": 1106,
-    "y": 1496,
+    "x": 1107.324,
+    "y": 1496.683,
     "lines": [
       "5"
     ],
@@ -1552,8 +1552,8 @@ export const stations: Station[] = [
   {
     "id": "幸福公园",
     "name": "幸福公园",
-    "x": 1119,
-    "y": 1211,
+    "x": 1118.936,
+    "y": 1210.998,
     "lines": [
       "5"
     ],
@@ -1565,8 +1565,8 @@ export const stations: Station[] = [
   {
     "id": "月牙河",
     "name": "月牙河",
-    "x": 1128,
-    "y": 1129,
+    "x": 1128.048,
+    "y": 1128.978,
     "lines": [
       "5"
     ],
@@ -1578,8 +1578,8 @@ export const stations: Station[] = [
   {
     "id": "金钟河大街",
     "name": "金钟河大街",
-    "x": 1108.5,
-    "y": 1076.5,
+    "x": 1107.233,
+    "y": 1075.706,
     "lines": [
       "5",
       "6"
@@ -1592,8 +1592,8 @@ export const stations: Station[] = [
   {
     "id": "建昌道",
     "name": "建昌道",
-    "x": 1062,
-    "y": 1014,
+    "x": 1062.095,
+    "y": 1013.926,
     "lines": [
       "5"
     ],
@@ -1605,8 +1605,8 @@ export const stations: Station[] = [
   {
     "id": "思源路",
     "name": "思源路",
-    "x": 1023,
-    "y": 986,
+    "x": 1023.002,
+    "y": 986.073,
     "lines": [
       "5"
     ],
@@ -1618,8 +1618,8 @@ export const stations: Station[] = [
   {
     "id": "志成路",
     "name": "志成路",
-    "x": 970,
-    "y": 959,
+    "x": 970.586,
+    "y": 958.421,
     "lines": [
       "5"
     ],
@@ -1631,8 +1631,8 @@ export const stations: Station[] = [
   {
     "id": "宜兴埠北",
     "name": "宜兴埠北",
-    "x": 888,
-    "y": 839,
+    "x": 887.864,
+    "y": 839.083,
     "lines": [
       "5"
     ],
@@ -1644,8 +1644,8 @@ export const stations: Station[] = [
   {
     "id": "辽河北道",
     "name": "辽河北道",
-    "x": 855,
-    "y": 788,
+    "x": 855.846,
+    "y": 787.462,
     "lines": [
       "5"
     ],
@@ -1657,8 +1657,8 @@ export const stations: Station[] = [
   {
     "id": "淮河道",
     "name": "淮河道",
-    "x": 812,
-    "y": 721,
+    "x": 811.553,
+    "y": 721.296,
     "lines": [
       "5"
     ],
@@ -1670,8 +1670,8 @@ export const stations: Station[] = [
   {
     "id": "职业大学",
     "name": "职业大学",
-    "x": 750,
-    "y": 629,
+    "x": 750.309,
+    "y": 628.795,
     "lines": [
       "5"
     ],
@@ -1683,8 +1683,8 @@ export const stations: Station[] = [
   {
     "id": "北辰道",
     "name": "北辰道",
-    "x": 699,
-    "y": 552,
+    "x": 699.324,
+    "y": 551.788,
     "lines": [
       "5"
     ],
@@ -1696,8 +1696,8 @@ export const stations: Station[] = [
   {
     "id": "丹河北道",
     "name": "丹河北道",
-    "x": 638,
-    "y": 460,
+    "x": 638.384,
+    "y": 459.744,
     "lines": [
       "5"
     ],
@@ -1709,8 +1709,8 @@ export const stations: Station[] = [
   {
     "id": "北辰科技园北",
     "name": "北辰科技园北",
-    "x": 557,
-    "y": 341,
+    "x": 557.137,
+    "y": 340.907,
     "lines": [
       "5"
     ],
@@ -1722,8 +1722,8 @@ export const stations: Station[] = [
   {
     "id": "南孙庄",
     "name": "南孙庄",
-    "x": 1563,
-    "y": 814,
+    "x": 1563.019,
+    "y": 813.251,
     "lines": [
       "6"
     ],
@@ -1735,8 +1735,8 @@ export const stations: Station[] = [
   {
     "id": "南何庄",
     "name": "南何庄",
-    "x": 1400,
-    "y": 817,
+    "x": 1400.055,
+    "y": 817.168,
     "lines": [
       "6"
     ],
@@ -1748,8 +1748,8 @@ export const stations: Station[] = [
   {
     "id": "大毕庄",
     "name": "大毕庄",
-    "x": 1325,
-    "y": 839,
+    "x": 1325.04,
+    "y": 839.141,
     "lines": [
       "6"
     ],
@@ -1761,8 +1761,8 @@ export const stations: Station[] = [
   {
     "id": "金钟街",
     "name": "金钟街",
-    "x": 1247,
-    "y": 863,
+    "x": 1246.552,
+    "y": 861.812,
     "lines": [
       "6"
     ],
@@ -1774,8 +1774,8 @@ export const stations: Station[] = [
   {
     "id": "徐庄子",
     "name": "徐庄子",
-    "x": 1178,
-    "y": 929,
+    "x": 1178.813,
+    "y": 929.134,
     "lines": [
       "6"
     ],
@@ -1787,8 +1787,8 @@ export const stations: Station[] = [
   {
     "id": "民权门",
     "name": "民权门",
-    "x": 1059,
-    "y": 1098,
+    "x": 1058.971,
+    "y": 1098.085,
     "lines": [
       "6"
     ],
@@ -1800,8 +1800,8 @@ export const stations: Station[] = [
   {
     "id": "北宁公园",
     "name": "北宁公园",
-    "x": 993,
-    "y": 1119,
+    "x": 992.939,
+    "y": 1118.466,
     "lines": [
       "6"
     ],
@@ -1813,8 +1813,8 @@ export const stations: Station[] = [
   {
     "id": "新开河",
     "name": "新开河",
-    "x": 872,
-    "y": 1101,
+    "x": 872.173,
+    "y": 1100.706,
     "lines": [
       "6"
     ],
@@ -1826,8 +1826,8 @@ export const stations: Station[] = [
   {
     "id": "外院附中",
     "name": "外院附中",
-    "x": 809,
-    "y": 1083,
+    "x": 808.609,
+    "y": 1081.578,
     "lines": [
       "6"
     ],
@@ -1839,8 +1839,8 @@ export const stations: Station[] = [
   {
     "id": "天泰路",
     "name": "天泰路",
-    "x": 760,
-    "y": 1106,
+    "x": 760.487,
+    "y": 1106.893,
     "lines": [
       "6"
     ],
@@ -1852,8 +1852,8 @@ export const stations: Station[] = [
   {
     "id": "北运河",
     "name": "北运河",
-    "x": 728,
-    "y": 1135,
+    "x": 727.318,
+    "y": 1134.463,
     "lines": [
       "6"
     ],
@@ -1865,8 +1865,8 @@ export const stations: Station[] = [
   {
     "id": "北竹林",
     "name": "北竹林",
-    "x": 696,
-    "y": 1168,
+    "x": 695.955,
+    "y": 1167.871,
     "lines": [
       "6"
     ],
@@ -1878,8 +1878,8 @@ export const stations: Station[] = [
   {
     "id": "复兴路",
     "name": "复兴路",
-    "x": 607,
-    "y": 1203,
+    "x": 606.984,
+    "y": 1202.477,
     "lines": [
       "6"
     ],
@@ -1891,8 +1891,8 @@ export const stations: Station[] = [
   {
     "id": "人民医院",
     "name": "人民医院",
-    "x": 556,
-    "y": 1271,
+    "x": 555.989,
+    "y": 1271.001,
     "lines": [
       "6"
     ],
@@ -1904,7 +1904,7 @@ export const stations: Station[] = [
   {
     "id": "宜宾道",
     "name": "宜宾道",
-    "x": 554,
+    "x": 554.776,
     "y": 1422,
     "lines": [
       "6"
@@ -1917,8 +1917,8 @@ export const stations: Station[] = [
   {
     "id": "鞍山西道",
     "name": "鞍山西道",
-    "x": 555,
-    "y": 1501.5,
+    "x": 553.788,
+    "y": 1500.188,
     "lines": [
       "6",
       "8"
@@ -1931,7 +1931,7 @@ export const stations: Station[] = [
   {
     "id": "天拖",
     "name": "天拖",
-    "x": 554,
+    "x": 553.796,
     "y": 1557,
     "lines": [
       "6"
@@ -1944,8 +1944,8 @@ export const stations: Station[] = [
   {
     "id": "一中心医院",
     "name": "一中心医院",
-    "x": 554,
-    "y": 1599,
+    "x": 553.802,
+    "y": 1598.999,
     "lines": [
       "6"
     ],
@@ -1957,7 +1957,7 @@ export const stations: Station[] = [
   {
     "id": "迎风道",
     "name": "迎风道",
-    "x": 554,
+    "x": 553.822,
     "y": 1732,
     "lines": [
       "6"
@@ -1970,8 +1970,8 @@ export const stations: Station[] = [
   {
     "id": "南翠屏",
     "name": "南翠屏",
-    "x": 610,
-    "y": 1783,
+    "x": 609.793,
+    "y": 1783.711,
     "lines": [
       "6"
     ],
@@ -1983,8 +1983,8 @@ export const stations: Station[] = [
   {
     "id": "水上公园东路",
     "name": "水上公园东路",
-    "x": 695,
-    "y": 1788,
+    "x": 695.017,
+    "y": 1787.699,
     "lines": [
       "6"
     ],
@@ -1996,8 +1996,8 @@ export const stations: Station[] = [
   {
     "id": "乐园道",
     "name": "乐园道",
-    "x": 959.3,
-    "y": 1693.4,
+    "x": 959.301,
+    "y": 1693.097,
     "lines": [
       "6"
     ],
@@ -2009,8 +2009,8 @@ export const stations: Station[] = [
   {
     "id": "尖山路",
     "name": "尖山路",
-    "x": 998.5,
-    "y": 1725,
+    "x": 998.689,
+    "y": 1724.867,
     "lines": [
       "6"
     ],
@@ -2022,8 +2022,8 @@ export const stations: Station[] = [
   {
     "id": "医大二院",
     "name": "医大二院",
-    "x": 998.5,
-    "y": 1769,
+    "x": 998.422,
+    "y": 1770.536,
     "lines": [
       "6",
       "11"
@@ -2036,8 +2036,8 @@ export const stations: Station[] = [
   {
     "id": "梅江道",
     "name": "梅江道",
-    "x": 1007,
-    "y": 1863,
+    "x": 1008.311,
+    "y": 1863.053,
     "lines": [
       "6"
     ],
@@ -2049,8 +2049,8 @@ export const stations: Station[] = [
   {
     "id": "左江道",
     "name": "左江道",
-    "x": 959,
-    "y": 1934,
+    "x": 958.692,
+    "y": 1933.793,
     "lines": [
       "6"
     ],
@@ -2062,8 +2062,8 @@ export const stations: Station[] = [
   {
     "id": "梅江公园",
     "name": "梅江公园",
-    "x": 959,
-    "y": 1993,
+    "x": 959.218,
+    "y": 1992.996,
     "lines": [
       "6"
     ],
@@ -2075,8 +2075,8 @@ export const stations: Station[] = [
   {
     "id": "梅江会展中心",
     "name": "梅江会展中心",
-    "x": 959,
-    "y": 2051,
+    "x": 959.506,
+    "y": 2051.211,
     "lines": [
       "6"
     ],
@@ -2088,8 +2088,8 @@ export const stations: Station[] = [
   {
     "id": "解放南路",
     "name": "解放南路",
-    "x": 1058,
-    "y": 2078,
+    "x": 1057.936,
+    "y": 2077.785,
     "lines": [
       "6"
     ],
@@ -2101,8 +2101,8 @@ export const stations: Station[] = [
   {
     "id": "洞庭路",
     "name": "洞庭路",
-    "x": 1127,
-    "y": 2057,
+    "x": 1127.076,
+    "y": 2057.27,
     "lines": [
       "6"
     ],
@@ -2114,8 +2114,8 @@ export const stations: Station[] = [
   {
     "id": "梅林路",
     "name": "梅林路",
-    "x": 1181,
-    "y": 2047,
+    "x": 1180.973,
+    "y": 2046.801,
     "lines": [
       "6"
     ],
@@ -2127,8 +2127,8 @@ export const stations: Station[] = [
   {
     "id": "渌水道",
     "name": "渌水道",
-    "x": 1272.5,
-    "y": 2044,
+    "x": 1272.784,
+    "y": 2044.146,
     "lines": [
       "6",
       "8"
@@ -2142,8 +2142,8 @@ export const stations: Station[] = [
   {
     "id": "福安大街",
     "name": "福安大街",
-    "x": 740,
-    "y": 1409,
+    "x": 740.561,
+    "y": 1409.038,
     "lines": [
       "7"
     ],
@@ -2155,8 +2155,8 @@ export const stations: Station[] = [
   {
     "id": "天津大学六里台",
     "name": "天津大学六里台",
-    "x": 731.85,
-    "y": 1524.75,
+    "x": 731.497,
+    "y": 1524.478,
     "lines": [
       "7",
       "8"
@@ -2170,8 +2170,8 @@ export const stations: Station[] = [
   {
     "id": "南开大学八里台",
     "name": "南开大学八里台",
-    "x": 733.5,
-    "y": 1616,
+    "x": 733.359,
+    "y": 1617.242,
     "lines": [
       "7",
       "11"
@@ -2185,8 +2185,8 @@ export const stations: Station[] = [
   {
     "id": "丽江道",
     "name": "丽江道",
-    "x": 808.5,
-    "y": 1914.5,
+    "x": 807.795,
+    "y": 1913.177,
     "lines": [
       "7",
       "10"
@@ -2199,8 +2199,8 @@ export const stations: Station[] = [
   {
     "id": "王兰庄",
     "name": "王兰庄",
-    "x": 827,
-    "y": 2010,
+    "x": 826.945,
+    "y": 2010.002,
     "lines": [
       "7"
     ],
@@ -2212,8 +2212,8 @@ export const stations: Station[] = [
   {
     "id": "梅江会展中心南",
     "name": "梅江会展中心南",
-    "x": 899,
-    "y": 2115,
+    "x": 899.01,
+    "y": 2114.947,
     "lines": [
       "7"
     ],
@@ -2225,8 +2225,8 @@ export const stations: Station[] = [
   {
     "id": "张道口",
     "name": "张道口",
-    "x": 962,
-    "y": 2175,
+    "x": 961.453,
+    "y": 2175.121,
     "lines": [
       "7"
     ],
@@ -2238,8 +2238,8 @@ export const stations: Station[] = [
   {
     "id": "兴华道",
     "name": "兴华道",
-    "x": 951,
-    "y": 2244,
+    "x": 951.029,
+    "y": 2243.993,
     "lines": [
       "7"
     ],
@@ -2251,8 +2251,8 @@ export const stations: Station[] = [
   {
     "id": "宏源道",
     "name": "宏源道",
-    "x": 986.57,
-    "y": 2337.9,
+    "x": 986.615,
+    "y": 2337.417,
     "lines": [
       "7"
     ],
@@ -2264,8 +2264,8 @@ export const stations: Station[] = [
   {
     "id": "芦北路",
     "name": "芦北路",
-    "x": 1030,
-    "y": 2455,
+    "x": 1030.284,
+    "y": 2455.027,
     "lines": [
       "7"
     ],
@@ -2277,8 +2277,8 @@ export const stations: Station[] = [
   {
     "id": "赛达路",
     "name": "赛达路",
-    "x": 1049,
-    "y": 2530,
+    "x": 1048.156,
+    "y": 2530.859,
     "lines": [
       "7"
     ],
@@ -2290,8 +2290,8 @@ export const stations: Station[] = [
   {
     "id": "中北",
     "name": "中北",
-    "x": 203,
-    "y": 1432,
+    "x": 203.053,
+    "y": 1432.518,
     "lines": [
       "8"
     ],
@@ -2303,8 +2303,8 @@ export const stations: Station[] = [
   {
     "id": "福姜路",
     "name": "福姜路",
-    "x": 289,
-    "y": 1405,
+    "x": 288.92,
+    "y": 1404.921,
     "lines": [
       "8"
     ],
@@ -2316,8 +2316,8 @@ export const stations: Station[] = [
   {
     "id": "南泥湾路",
     "name": "南泥湾路",
-    "x": 363,
-    "y": 1378,
+    "x": 362.867,
+    "y": 1378.221,
     "lines": [
       "8"
     ],
@@ -2329,8 +2329,8 @@ export const stations: Station[] = [
   {
     "id": "乐山道",
     "name": "乐山道",
-    "x": 404,
-    "y": 1424,
+    "x": 404.588,
+    "y": 1423.446,
     "lines": [
       "8"
     ],
@@ -2342,8 +2342,8 @@ export const stations: Station[] = [
   {
     "id": "绿水公园",
     "name": "绿水公园",
-    "x": 448,
-    "y": 1469,
+    "x": 447.569,
+    "y": 1468.8,
     "lines": [
       "8"
     ],
@@ -2355,8 +2355,8 @@ export const stations: Station[] = [
   {
     "id": "兰坪路",
     "name": "兰坪路",
-    "x": 492,
-    "y": 1509,
+    "x": 492.008,
+    "y": 1508.787,
     "lines": [
       "8"
     ],
@@ -2368,8 +2368,8 @@ export const stations: Station[] = [
   {
     "id": "南丰路",
     "name": "南丰路",
-    "x": 644,
-    "y": 1519,
+    "x": 644.013,
+    "y": 1518.553,
     "lines": [
       "8"
     ],
@@ -2381,8 +2381,8 @@ export const stations: Station[] = [
   {
     "id": "成都道",
     "name": "成都道",
-    "x": 806,
-    "y": 1580,
+    "x": 806.34,
+    "y": 1579.783,
     "lines": [
       "8"
     ],
@@ -2394,8 +2394,8 @@ export const stations: Station[] = [
   {
     "id": "马场道",
     "name": "马场道",
-    "x": 875,
-    "y": 1587,
+    "x": 874.353,
+    "y": 1585.155,
     "lines": [
       "8"
     ],
@@ -2408,7 +2408,7 @@ export const stations: Station[] = [
     "id": "人民公园",
     "name": "人民公园",
     "x": 942,
-    "y": 1599,
+    "y": 1600.133,
     "lines": [
       "8"
     ],
@@ -2420,8 +2420,8 @@ export const stations: Station[] = [
   {
     "id": "湘江道",
     "name": "湘江道",
-    "x": 1043,
-    "y": 1631,
+    "x": 1042.964,
+    "y": 1631.025,
     "lines": [
       "8"
     ],
@@ -2433,8 +2433,8 @@ export const stations: Station[] = [
   {
     "id": "澧水道",
     "name": "澧水道",
-    "x": 1047.5,
-    "y": 1758,
+    "x": 1047.861,
+    "y": 1757.882,
     "lines": [
       "8",
       "11"
@@ -2447,7 +2447,7 @@ export const stations: Station[] = [
   {
     "id": "梅江道东",
     "name": "梅江道东",
-    "x": 1047,
+    "x": 1046.75,
     "y": 1859,
     "lines": [
       "8"
@@ -2460,8 +2460,8 @@ export const stations: Station[] = [
   {
     "id": "南珠桥",
     "name": "南珠桥",
-    "x": 1046.5,
-    "y": 1904,
+    "x": 1046.75,
+    "y": 1903.19,
     "lines": [
       "8",
       "10"
@@ -2474,8 +2474,8 @@ export const stations: Station[] = [
   {
     "id": "沂山路",
     "name": "沂山路",
-    "x": 1093,
-    "y": 1979,
+    "x": 1093.04,
+    "y": 1978.529,
     "lines": [
       "8"
     ],
@@ -2487,8 +2487,8 @@ export const stations: Station[] = [
   {
     "id": "长泰河东",
     "name": "长泰河东",
-    "x": 1166,
-    "y": 1983,
+    "x": 1166.009,
+    "y": 1983.12,
     "lines": [
       "8"
     ],
@@ -2500,8 +2500,8 @@ export const stations: Station[] = [
   {
     "id": "双港",
     "name": "双港",
-    "x": 1318,
-    "y": 2160,
+    "x": 1318.24,
+    "y": 2159.887,
     "lines": [
       "8"
     ],
@@ -2513,8 +2513,8 @@ export const stations: Station[] = [
   {
     "id": "景荷道",
     "name": "景荷道",
-    "x": 1360,
-    "y": 2246,
+    "x": 1359.775,
+    "y": 2246.108,
     "lines": [
       "8"
     ],
@@ -2526,8 +2526,8 @@ export const stations: Station[] = [
   {
     "id": "景荔道",
     "name": "景荔道",
-    "x": 1390,
-    "y": 2307,
+    "x": 1389.275,
+    "y": 2307.349,
     "lines": [
       "8"
     ],
@@ -2539,8 +2539,8 @@ export const stations: Station[] = [
   {
     "id": "天津大学北洋园校区",
     "name": "天津大学北洋园校区",
-    "x": 1504,
-    "y": 2449,
+    "x": 1503.88,
+    "y": 2449.323,
     "lines": [
       "8"
     ],
@@ -2553,8 +2553,8 @@ export const stations: Station[] = [
   {
     "id": "海河教育园区",
     "name": "海河教育园区",
-    "x": 1586,
-    "y": 2478,
+    "x": 1586.071,
+    "y": 2477.786,
     "lines": [
       "8"
     ],
@@ -2566,8 +2566,8 @@ export const stations: Station[] = [
   {
     "id": "南开大学津南校区",
     "name": "南开大学津南校区",
-    "x": 1701,
-    "y": 2522,
+    "x": 1701.034,
+    "y": 2521.845,
     "lines": [
       "8"
     ],
@@ -2580,8 +2580,8 @@ export const stations: Station[] = [
   {
     "id": "和慧南路",
     "name": "和慧南路",
-    "x": 1812,
-    "y": 2533,
+    "x": 1812.042,
+    "y": 2532.465,
     "lines": [
       "8"
     ],
@@ -2593,8 +2593,8 @@ export const stations: Station[] = [
   {
     "id": "咸水沽西",
     "name": "咸水沽西",
-    "x": 1892,
-    "y": 2539,
+    "x": 1891.97,
+    "y": 2539.234,
     "lines": [
       "8"
     ],
@@ -2606,8 +2606,8 @@ export const stations: Station[] = [
   {
     "id": "东海路",
     "name": "东海路",
-    "x": 4060,
-    "y": 2078,
+    "x": 4059.8,
+    "y": 2077.955,
     "lines": [
       "9"
     ],
@@ -2619,8 +2619,8 @@ export const stations: Station[] = [
   {
     "id": "会展中心",
     "name": "会展中心",
-    "x": 4025.38,
-    "y": 2161.25,
+    "x": 4025.471,
+    "y": 2161.536,
     "lines": [
       "9"
     ],
@@ -2632,8 +2632,8 @@ export const stations: Station[] = [
   {
     "id": "太湖路",
     "name": "太湖路",
-    "x": 3977,
-    "y": 2238,
+    "x": 3977.199,
+    "y": 2238.1,
     "lines": [
       "9"
     ],
@@ -2645,8 +2645,8 @@ export const stations: Station[] = [
   {
     "id": "市民广场",
     "name": "市民广场",
-    "x": 3857,
-    "y": 2252,
+    "x": 3857.071,
+    "y": 2251.847,
     "lines": [
       "9"
     ],
@@ -2658,8 +2658,8 @@ export const stations: Station[] = [
   {
     "id": "泰达",
     "name": "泰达",
-    "x": 3716,
-    "y": 2199,
+    "x": 3715.98,
+    "y": 2199.034,
     "lines": [
       "9"
     ],
@@ -2671,8 +2671,8 @@ export const stations: Station[] = [
   {
     "id": "塘沽",
     "name": "塘沽",
-    "x": 3608,
-    "y": 2169,
+    "x": 3607.969,
+    "y": 2169.106,
     "lines": [
       "9"
     ],
@@ -2684,8 +2684,8 @@ export const stations: Station[] = [
   {
     "id": "胡家园",
     "name": "胡家园",
-    "x": 3286,
-    "y": 2080,
+    "x": 3285.943,
+    "y": 2080.446,
     "lines": [
       "9"
     ],
@@ -2697,8 +2697,8 @@ export const stations: Station[] = [
   {
     "id": "钢管公司",
     "name": "钢管公司",
-    "x": 2668,
-    "y": 2088,
+    "x": 2668.207,
+    "y": 2087.461,
     "lines": [
       "9"
     ],
@@ -2710,8 +2710,8 @@ export const stations: Station[] = [
   {
     "id": "军粮城",
     "name": "军粮城",
-    "x": 2385,
-    "y": 2024,
+    "x": 2384.937,
+    "y": 2024.333,
     "lines": [
       "9"
     ],
@@ -2723,8 +2723,8 @@ export const stations: Station[] = [
   {
     "id": "小东庄",
     "name": "小东庄",
-    "x": 2070,
-    "y": 1902,
+    "x": 2070.098,
+    "y": 1901.772,
     "lines": [
       "9"
     ],
@@ -2736,8 +2736,8 @@ export const stations: Station[] = [
   {
     "id": "东丽开发区",
     "name": "东丽开发区",
-    "x": 1796,
-    "y": 1784,
+    "x": 1796.018,
+    "y": 1783.958,
     "lines": [
       "9"
     ],
@@ -2749,8 +2749,8 @@ export const stations: Station[] = [
   {
     "id": "新立",
     "name": "新立",
-    "x": 1667,
-    "y": 1735,
+    "x": 1666.864,
+    "y": 1735.493,
     "lines": [
       "9"
     ],
@@ -2762,8 +2762,8 @@ export const stations: Station[] = [
   {
     "id": "张贵庄",
     "name": "张贵庄",
-    "x": 1501,
-    "y": 1691,
+    "x": 1501.111,
+    "y": 1690.622,
     "lines": [
       "9"
     ],
@@ -2775,8 +2775,8 @@ export const stations: Station[] = [
   {
     "id": "二号桥",
     "name": "二号桥",
-    "x": 1411,
-    "y": 1667,
+    "x": 1411.03,
+    "y": 1666.943,
     "lines": [
       "9"
     ],
@@ -2788,8 +2788,8 @@ export const stations: Station[] = [
   {
     "id": "一号桥",
     "name": "一号桥",
-    "x": 1351,
-    "y": 1659,
+    "x": 1350.974,
+    "y": 1659.319,
     "lines": [
       "9"
     ],
@@ -2801,8 +2801,8 @@ export const stations: Station[] = [
   {
     "id": "中山门",
     "name": "中山门",
-    "x": 1241,
-    "y": 1621,
+    "x": 1240.809,
+    "y": 1621.402,
     "lines": [
       "9"
     ],
@@ -2814,8 +2814,8 @@ export const stations: Station[] = [
   {
     "id": "东兴路",
     "name": "东兴路",
-    "x": 1110,
-    "y": 1599,
+    "x": 1109.942,
+    "y": 1599.59,
     "lines": [
       "9"
     ],
@@ -2827,8 +2827,8 @@ export const stations: Station[] = [
   {
     "id": "十一经路",
     "name": "十一经路",
-    "x": 997,
-    "y": 1461,
+    "x": 997.443,
+    "y": 1460.669,
     "lines": [
       "9"
     ],
@@ -2840,8 +2840,8 @@ export const stations: Station[] = [
   {
     "id": "大王庄",
     "name": "大王庄",
-    "x": 966,
-    "y": 1418,
+    "x": 965.223,
+    "y": 1418.631,
     "lines": [
       "9"
     ],
@@ -2853,8 +2853,8 @@ export const stations: Station[] = [
   {
     "id": "崂山道",
     "name": "崂山道",
-    "x": 1355,
-    "y": 1333,
+    "x": 1354.933,
+    "y": 1333.023,
     "lines": [
       "10"
     ],
@@ -2866,8 +2866,8 @@ export const stations: Station[] = [
   {
     "id": "香山道",
     "name": "香山道",
-    "x": 1372,
-    "y": 1387,
+    "x": 1372.97,
+    "y": 1386.792,
     "lines": [
       "10"
     ],
@@ -2879,8 +2879,8 @@ export const stations: Station[] = [
   {
     "id": "万山道",
     "name": "万山道",
-    "x": 1379,
-    "y": 1439,
+    "x": 1378.605,
+    "y": 1439.041,
     "lines": [
       "10"
     ],
@@ -2892,8 +2892,8 @@ export const stations: Station[] = [
   {
     "id": "方山道",
     "name": "方山道",
-    "x": 1390,
-    "y": 1552,
+    "x": 1389.627,
+    "y": 1551.867,
     "lines": [
       "10"
     ],
@@ -2905,8 +2905,8 @@ export const stations: Station[] = [
   {
     "id": "金贸产业园",
     "name": "金贸产业园",
-    "x": 1381,
-    "y": 1602,
+    "x": 1381.666,
+    "y": 1602.053,
     "lines": [
       "10"
     ],
@@ -2918,8 +2918,8 @@ export const stations: Station[] = [
   {
     "id": "龙涵道",
     "name": "龙涵道",
-    "x": 1375,
-    "y": 1674,
+    "x": 1375.222,
+    "y": 1674.022,
     "lines": [
       "10"
     ],
@@ -2931,8 +2931,8 @@ export const stations: Station[] = [
   {
     "id": "环宇道",
     "name": "环宇道",
-    "x": 1369,
-    "y": 1743,
+    "x": 1368.864,
+    "y": 1743.253,
     "lines": [
       "10",
       "11"
@@ -2945,8 +2945,8 @@ export const stations: Station[] = [
   {
     "id": "柳林路",
     "name": "柳林路",
-    "x": 1362,
-    "y": 1844,
+    "x": 1362.803,
+    "y": 1843.999,
     "lines": [
       "10"
     ],
@@ -2958,8 +2958,8 @@ export const stations: Station[] = [
   {
     "id": "微山路",
     "name": "微山路",
-    "x": 1213,
-    "y": 1911,
+    "x": 1213.027,
+    "y": 1910.593,
     "lines": [
       "10"
     ],
@@ -2971,8 +2971,8 @@ export const stations: Station[] = [
   {
     "id": "玛钢厂",
     "name": "玛钢厂",
-    "x": 1167,
-    "y": 1913,
+    "x": 1167.014,
+    "y": 1913.113,
     "lines": [
       "10"
     ],
@@ -2984,8 +2984,8 @@ export const stations: Station[] = [
   {
     "id": "春海路",
     "name": "春海路",
-    "x": 1111,
-    "y": 1908,
+    "x": 1110.959,
+    "y": 1908.227,
     "lines": [
       "10"
     ],
@@ -2997,8 +2997,8 @@ export const stations: Station[] = [
   {
     "id": "友谊南路",
     "name": "友谊南路",
-    "x": 961,
-    "y": 1904,
+    "x": 960.781,
+    "y": 1904.338,
     "lines": [
       "10"
     ],
@@ -3010,8 +3010,8 @@ export const stations: Station[] = [
   {
     "id": "江湾二支路",
     "name": "江湾二支路",
-    "x": 894,
-    "y": 1905,
+    "x": 894.035,
+    "y": 1905.71,
     "lines": [
       "10"
     ],
@@ -3023,8 +3023,8 @@ export const stations: Station[] = [
   {
     "id": "瑶环路",
     "name": "瑶环路",
-    "x": 710,
-    "y": 1975,
+    "x": 710.105,
+    "y": 1975.326,
     "lines": [
       "10"
     ],
@@ -3036,8 +3036,8 @@ export const stations: Station[] = [
   {
     "id": "于台",
     "name": "于台",
-    "x": 632,
-    "y": 2039,
+    "x": 632.916,
+    "y": 2039.4,
     "lines": [
       "10"
     ],
@@ -3049,8 +3049,8 @@ export const stations: Station[] = [
   {
     "id": "水上公园西路",
     "name": "水上公园西路",
-    "x": 658,
-    "y": 1630,
+    "x": 657.981,
+    "y": 1629.183,
     "lines": [
       "11"
     ],
@@ -3062,8 +3062,8 @@ export const stations: Station[] = [
   {
     "id": "佟楼",
     "name": "佟楼",
-    "x": 847,
-    "y": 1631,
+    "x": 846.909,
+    "y": 1631.413,
     "lines": [
       "11"
     ],
@@ -3075,8 +3075,8 @@ export const stations: Station[] = [
   {
     "id": "迎宾馆",
     "name": "迎宾馆",
-    "x": 875,
-    "y": 1674,
+    "x": 875.138,
+    "y": 1673.9,
     "lines": [
       "11"
     ],
@@ -3088,7 +3088,7 @@ export const stations: Station[] = [
   {
     "id": "内江路",
     "name": "内江路",
-    "x": 1127,
+    "x": 1127.048,
     "y": 1797,
     "lines": [
       "11"
@@ -3101,8 +3101,8 @@ export const stations: Station[] = [
   {
     "id": "陈塘",
     "name": "陈塘",
-    "x": 1151,
-    "y": 1850,
+    "x": 1150.6,
+    "y": 1850.558,
     "lines": [
       "11"
     ],
@@ -3114,8 +3114,8 @@ export const stations: Station[] = [
   {
     "id": "东江道",
     "name": "东江道",
-    "x": 1205,
-    "y": 1869,
+    "x": 1204.915,
+    "y": 1869.645,
     "lines": [
       "11"
     ],
@@ -3127,8 +3127,8 @@ export const stations: Station[] = [
   {
     "id": "学苑北路",
     "name": "学苑北路",
-    "x": 1285,
-    "y": 1822,
+    "x": 1285.162,
+    "y": 1822.076,
     "lines": [
       "11"
     ],
@@ -3140,8 +3140,8 @@ export const stations: Station[] = [
   {
     "id": "海河东路",
     "name": "海河东路",
-    "x": 1312.1,
-    "y": 1760.43,
+    "x": 1312.319,
+    "y": 1760.095,
     "lines": [
       "11"
     ],
@@ -3153,8 +3153,8 @@ export const stations: Station[] = [
   {
     "id": "雪莲南路",
     "name": "雪莲南路",
-    "x": 1462,
-    "y": 1763,
+    "x": 1461.894,
+    "y": 1763.316,
     "lines": [
       "11"
     ],
@@ -3166,8 +3166,8 @@ export const stations: Station[] = [
   {
     "id": "招远路",
     "name": "招远路",
-    "x": 1517,
-    "y": 1776,
+    "x": 1517.022,
+    "y": 1776.043,
     "lines": [
       "11"
     ],
@@ -3179,8 +3179,8 @@ export const stations: Station[] = [
   {
     "id": "东丽文体中心",
     "name": "东丽文体中心",
-    "x": 1625,
-    "y": 1788,
+    "x": 1625.127,
+    "y": 1787.668,
     "lines": [
       "11"
     ],
@@ -3192,8 +3192,8 @@ export const stations: Station[] = [
   {
     "id": "驯海路",
     "name": "驯海路",
-    "x": 1683,
-    "y": 1806,
+    "x": 1682.961,
+    "y": 1806.137,
     "lines": [
       "11"
     ],
@@ -3205,8 +3205,8 @@ export const stations: Station[] = [
   {
     "id": "东丽一经路",
     "name": "东丽一经路",
-    "x": 1749,
-    "y": 1829,
+    "x": 1748.764,
+    "y": 1829.536,
     "lines": [
       "11"
     ],
@@ -3218,8 +3218,8 @@ export const stations: Station[] = [
   {
     "id": "东丽三经路",
     "name": "东丽三经路",
-    "x": 1800,
-    "y": 1851,
+    "x": 1799.804,
+    "y": 1851.459,
     "lines": [
       "11"
     ],
@@ -3231,8 +3231,8 @@ export const stations: Station[] = [
   {
     "id": "东丽六经路",
     "name": "东丽六经路",
-    "x": 1896,
-    "y": 1892,
+    "x": 1895.466,
+    "y": 1893.083,
     "lines": [
       "11"
     ],
@@ -3244,8 +3244,8 @@ export const stations: Station[] = [
   {
     "id": "寨上",
     "name": "寨上",
-    "x": 4536,
-    "y": 653,
+    "x": 4539.308,
+    "y": 651.343,
     "lines": [
       "z4"
     ],
@@ -3257,8 +3257,8 @@ export const stations: Station[] = [
   {
     "id": "汉沽医院",
     "name": "汉沽医院",
-    "x": 4612,
-    "y": 699,
+    "x": 4612.231,
+    "y": 698.312,
     "lines": [
       "z4"
     ],
@@ -3270,8 +3270,8 @@ export const stations: Station[] = [
   {
     "id": "中心渔港",
     "name": "中心渔港",
-    "x": 4734,
-    "y": 791,
+    "x": 4733.697,
+    "y": 791.124,
     "lines": [
       "z4"
     ],
@@ -3283,8 +3283,8 @@ export const stations: Station[] = [
   {
     "id": "玉砂道",
     "name": "玉砂道",
-    "x": 4544,
-    "y": 989,
+    "x": 4544.305,
+    "y": 989.469,
     "lines": [
       "z4"
     ],
@@ -3296,8 +3296,8 @@ export const stations: Station[] = [
   {
     "id": "航母公园",
     "name": "航母公园",
-    "x": 4440,
-    "y": 1125,
+    "x": 4440.337,
+    "y": 1125.156,
     "lines": [
       "z4"
     ],
@@ -3309,8 +3309,8 @@ export const stations: Station[] = [
   {
     "id": "软件园",
     "name": "软件园",
-    "x": 4385.4,
-    "y": 1243.6,
+    "x": 4385.163,
+    "y": 1243.49,
     "lines": [
       "z4"
     ],
@@ -3322,8 +3322,8 @@ export const stations: Station[] = [
   {
     "id": "绿创园",
     "name": "绿创园",
-    "x": 4309,
-    "y": 1360,
+    "x": 4309.562,
+    "y": 1360.434,
     "lines": [
       "z4"
     ],
@@ -3335,8 +3335,8 @@ export const stations: Station[] = [
   {
     "id": "和顺路",
     "name": "和顺路",
-    "x": 4214,
-    "y": 1484,
+    "x": 4214.164,
+    "y": 1484.127,
     "lines": [
       "z4"
     ],
@@ -3348,8 +3348,8 @@ export const stations: Station[] = [
   {
     "id": "中新生态城",
     "name": "中新生态城",
-    "x": 4150,
-    "y": 1565,
+    "x": 4150.041,
+    "y": 1565.021,
     "lines": [
       "z4"
     ],
@@ -3361,8 +3361,8 @@ export const stations: Station[] = [
   {
     "id": "北塘",
     "name": "北塘",
-    "x": 3977,
-    "y": 1677,
+    "x": 3977.148,
+    "y": 1677.319,
     "lines": [
       "z4"
     ],
@@ -3374,8 +3374,8 @@ export const stations: Station[] = [
   {
     "id": "精武",
     "name": "精武",
-    "x": 406,
-    "y": 2228,
+    "x": 407.401,
+    "y": 2228.018,
     "lines": [
       "jinjing"
     ],
@@ -3400,8 +3400,8 @@ export const stations: Station[] = [
   {
     "id": "团泊医学园",
     "name": "团泊医学园",
-    "x": 139,
-    "y": 2773,
+    "x": 140.894,
+    "y": 2772.832,
     "lines": [
       "jinjing"
     ],

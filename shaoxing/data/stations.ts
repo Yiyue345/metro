@@ -1,5 +1,5 @@
 export interface Station { id: string; name: string; x: number; y: number; lines: string[]; aliases?: string[]; status?: 'planned' }
-export const plannedStations: Station[] = [{"id": "张墅", "name": "张墅", "lines": ["1"], "aliases": [], "x": 1412, "y": 848, "status": "planned"}];
+export const plannedStations: Station[] = [{"id": "张墅", "name": "张墅", "lines": ["1"], "aliases": [], "x": 1411.1388, "y": 846.2749, "status": "planned"}];
 export interface MetroLine { id: string; name: string; color: string }
 export const mapMeta = { width: 2140, height: 1810, image: '/shaoxing/maps/shaoxing-reference.jpg', edition: '2026.05' };
 export const lines: MetroLine[] = [{"id": "1", "name": "1号线", "color": "#bd0044"}, {"id": "2", "name": "2号线", "color": "#293d86"}];
@@ -21,8 +21,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 330.95,
-    "y": 135.9
+    "x": 330.2138,
+    "y": 136.0757
   },
   {
     "id": "杨汛桥",
@@ -31,8 +31,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 361.56,
-    "y": 260.5
+    "x": 361.7689,
+    "y": 260.3634
   },
   {
     "id": "前梅",
@@ -41,8 +41,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 521.6,
-    "y": 391.4
+    "x": 521.6078,
+    "y": 391.9421
   },
   {
     "id": "钱清",
@@ -51,8 +51,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 621.5,
-    "y": 403.71
+    "x": 621.4931,
+    "y": 403.7581
   },
   {
     "id": "西沙路",
@@ -61,8 +61,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 704.86,
-    "y": 434.5
+    "x": 704.8945,
+    "y": 434.4068
   },
   {
     "id": "临杭大道",
@@ -71,8 +71,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 785.0,
-    "y": 479.17
+    "x": 784.3734,
+    "y": 479.8503
   },
   {
     "id": "鉴水路",
@@ -81,8 +81,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 871.59,
-    "y": 553.12
+    "x": 871.5405,
+    "y": 553.1883
   },
   {
     "id": "越州大道",
@@ -91,8 +91,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 999.5,
-    "y": 621.5
+    "x": 999.4871,
+    "y": 621.5129
   },
   {
     "id": "中国轻纺城",
@@ -101,8 +101,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1052.16,
-    "y": 657.84
+    "x": 1052.0931,
+    "y": 658.004
   },
   {
     "id": "明珠广场",
@@ -111,8 +111,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1088.11,
-    "y": 675.72
+    "x": 1088.0123,
+    "y": 675.9678
   },
   {
     "id": "瓜渚湖",
@@ -121,8 +121,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1161.89,
-    "y": 708.28
+    "x": 1161.4284,
+    "y": 709.1547
   },
   {
     "id": "镜水路",
@@ -131,8 +131,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1230.94,
-    "y": 746.22
+    "x": 1230.8975,
+    "y": 746.3357
   },
   {
     "id": "黄酒小镇",
@@ -151,8 +151,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1499.0,
-    "y": 823.79
+    "x": 1499.0455,
+    "y": 824.0976
   },
   {
     "id": "梅山广场",
@@ -172,8 +172,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1563.5,
-    "y": 945.5
+    "x": 1563.6186,
+    "y": 945.4637
   },
   {
     "id": "大滩",
@@ -182,8 +182,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1569.12,
-    "y": 1031.41
+    "x": 1569.6934,
+    "y": 1031.5304
   },
   {
     "id": "火车站",
@@ -194,8 +194,8 @@ export const stations: Station[] = [
     "aliases": [
       "绍兴站"
     ],
-    "x": 1563.16,
-    "y": 1098.84
+    "x": 1563.383,
+    "y": 1098.8177
   },
   {
     "id": "城市广场",
@@ -204,8 +204,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1561.76,
-    "y": 1157.76
+    "x": 1561.6546,
+    "y": 1157.75
   },
   {
     "id": "鲁迅故里",
@@ -214,8 +214,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1557.76,
-    "y": 1233.76
+    "x": 1558.0037,
+    "y": 1233.7564
   },
   {
     "id": "城南大道",
@@ -224,8 +224,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1557.11,
-    "y": 1333.72
+    "x": 1557.4844,
+    "y": 1333.7708
   },
   {
     "id": "凤凰山",
@@ -234,8 +234,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1542.12,
-    "y": 1419.41
+    "x": 1541.79,
+    "y": 1419.3793
   },
   {
     "id": "劳家葑",
@@ -244,8 +244,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1537.5,
-    "y": 1487.5
+    "x": 1537.5744,
+    "y": 1487.5048
   },
   {
     "id": "南池",
@@ -254,8 +254,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1532.0,
-    "y": 1567.79
+    "x": 1531.6129,
+    "y": 1567.7655
   },
   {
     "id": "栖湖",
@@ -264,8 +264,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1529.62,
-    "y": 1633.75
+    "x": 1529.977,
+    "y": 1633.7494
   },
   {
     "id": "芳泉",
@@ -284,8 +284,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1322.5,
-    "y": 755.8
+    "x": 1322.428,
+    "y": 755.8044
   },
   {
     "id": "湖西",
@@ -296,8 +296,8 @@ export const stations: Station[] = [
     "aliases": [
       "越秀"
     ],
-    "x": 1323.0,
-    "y": 683.5
+    "x": 1323.1145,
+    "y": 683.4991
   },
   {
     "id": "大庆寺",
@@ -306,8 +306,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1323.5,
-    "y": 619.5
+    "x": 1323.6507,
+    "y": 619.5135
   },
   {
     "id": "绍兴北站",
@@ -316,8 +316,8 @@ export const stations: Station[] = [
       "1"
     ],
     "aliases": [],
-    "x": 1322.63,
-    "y": 553.47
+    "x": 1322.0899,
+    "y": 554.8318
   },
   {
     "id": "会展中心",
@@ -348,8 +348,8 @@ export const stations: Station[] = [
       "2"
     ],
     "aliases": [],
-    "x": 1608.62,
-    "y": 864.24
+    "x": 1608.6379,
+    "y": 864.1135
   },
   {
     "id": "袍谷",
@@ -358,8 +358,8 @@ export const stations: Station[] = [
       "2"
     ],
     "aliases": [],
-    "x": 1673.0,
-    "y": 865.0
+    "x": 1672.9645,
+    "y": 864.4517
   },
   {
     "id": "袍中路",
@@ -369,7 +369,7 @@ export const stations: Station[] = [
     ],
     "aliases": [],
     "x": 1734.0,
-    "y": 864.0
+    "y": 863.9998
   },
   {
     "id": "洋泾湖",
@@ -378,8 +378,8 @@ export const stations: Station[] = [
       "2"
     ],
     "aliases": [],
-    "x": 1818.62,
-    "y": 865.24
+    "x": 1818.6018,
+    "y": 865.5732
   },
   {
     "id": "恂南",
@@ -388,8 +388,8 @@ export const stations: Station[] = [
       "2"
     ],
     "aliases": [],
-    "x": 1878.62,
-    "y": 869.76
+    "x": 1878.6345,
+    "y": 869.5653
   },
   {
     "id": "豆姜",
@@ -398,8 +398,8 @@ export const stations: Station[] = [
       "2"
     ],
     "aliases": [],
-    "x": 1940.0,
-    "y": 881.0
+    "x": 1940.1955,
+    "y": 880.1134
   },
   {
     "id": "檀渎",

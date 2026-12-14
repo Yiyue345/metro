@@ -17,6 +17,9 @@ sys.path.insert(0,str(ROOT.parent/'hangzhou/scripts'))
 from route_curves import make_curve, resample
 from route_corridors import reviewed_centering_weight, splice_corridors, tianfu_bridge
 
+sys.path.insert(0, str(ROOT.parent/'shenzhen/scripts'))
+from align_station_parts import restore_sources, run as align_parts
+
 SCALE=2
 source=Image.open(ROOT/'public/maps/chengdu-reference.jpg').convert('RGB')
 pure=ROOT/'public/maps/chengdu-reference-pure.jpg'
@@ -29,6 +32,8 @@ colors=json.loads((ROOT/'data/line-colors.json').read_text(encoding='utf-8'))
 source_meta=json.loads((ROOT/'data/source-meta.json').read_text(encoding='utf-8'))
 s3_review=json.loads((ROOT/'scripts/s3-geometry-review.json').read_text(encoding='utf-8'))
 symbols=json.loads((ROOT/'data/station-symbols.json').read_text(encoding='utf-8'))
+# The displayed projection is not an input to a subsequent trace.
+restore_sources(ROOT, symbols)
 text=(ROOT/'data/stations.ts').read_text(encoding='utf-8')
 stations=json.loads(text.split('export const stations: Station[] = ')[1].rstrip(';\n'))
 byname={s['id']:s for s in stations}
@@ -210,6 +215,7 @@ line19['terminalMarkers']=[{'x':branch_points[-1][0],'y':branch_points[-1][1],'r
 (ROOT/'scripts/inactive-route-polylines.json').write_text(json.dumps(inactive_polylines,ensure_ascii=False)+'\n',encoding='utf-8')
 
 
+align_parts('chengdu', write=True)
 print(f'Exported {len(routes)} lines and {sum(r["segmentCount"] for r in report)} ordered segments.',flush=True)
 
 

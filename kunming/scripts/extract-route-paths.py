@@ -13,6 +13,7 @@ import cv2
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 from route_curves import make_curve
+from align_stations import align, restore_centers
 
 SCALE=2
 source=Image.open(ROOT/'public/maps/kunming-reference.jpg').convert('RGB')
@@ -24,6 +25,7 @@ full_image=np.asarray(trace_source).astype(np.float32)
 roster=json.loads((ROOT/'data/official-roster.json').read_text(encoding='utf-8'))
 colors=json.loads((ROOT/'data/line-colors.json').read_text(encoding='utf-8'))
 symbols=json.loads((ROOT/'data/station-symbols.json').read_text(encoding='utf-8'))
+restore_centers(symbols)
 text=(ROOT/'data/stations.ts').read_text(encoding='utf-8')
 stations=json.loads(text.split('export const stations: Station[] = ')[1].rstrip(';\n'))
 byname={s['name']:s for s in stations}
@@ -133,6 +135,7 @@ for sequence_index,line in enumerate(sequences):
 (ROOT/'scripts/route-polylines.json').write_text(json.dumps(polylines,ensure_ascii=False)+'\n',encoding='utf-8')
 
 
+align()
 print(f'Exported {len(routes)} lines and {sum(r["segmentCount"] for r in report)} ordered segments.',flush=True)
 
 

@@ -35,3 +35,9 @@
 仓库根目录运行 `node dalian/scripts/build-map.mjs`，由站表和 geometry.json 重建。仅在文件不存在时初始化到访及说明配置。更新图像时先执行 `python -B dalian/scripts/trace.py $referenceDirectory`，重建后执行 `python -B dalian/scripts/audit.py $referenceDirectory`。依赖 Pillow、NumPy、OpenCV、SciPy，复用了沈阳色带追踪函数，抽取前后沈阳 geometry.json 哈希相同。线徽用 `python dalian/scripts/badges.py` 重建后运行共享 refresh-line-badge-colors.mjs。
 
 已通过线路标识、接驳、换乘拓扑和城市导航验证，Astro check 无错误或警告，静态构建 13 页。dist/dalian 仅有页面、6 枚线徽和 2 枚运营图标。本地 Edge 无头预览 `http://127.0.0.1:4387/dalian/`，320×568、375×667、414×896、768×360、1280×720 检查选线和取消、贯通高亮、弹窗边界和城市统计。桌面实测中文、机场别名、英文、后盐点击、各端点定位、港口机场及铁路信息、跨城及关于页返回。渲染后逐行标签和徽标未与站圈相交，未发现异站文字重叠。截图和叠图在本地 output/playwright/dalian，未测试实体手机或线上部署。
+
+### 站圈与线路中轴复核（2026-12-14）
+
+逐站复核按实际路径站序列出每个站符部件及所属线路，路径编号从 0 起。坐标为裁切后 SVG 原图像素；`beforePx`、`afterPx` 是圆心到所属路径三次 Bézier 的最近距离（含两端点和距离平方导数的所有区间内实根），不是采样顶点距离。多线共用轮廓（`shared`）的圆心不要求在线路上，分别看线芯接点 `contactX/Y` 和到圆角外轮廓的内侧余量 `clearancePx`。本次未改线路、真实经纬度、站圈宽高与角度。
+
+逐一核对 100 站、102 个部件、108 个路径站次，含开发区的 3 号线主线和支线，未发现需要移动的站圈。所有单线部件（含后盐、大连站双圆）均已落在所属路径上。西安路和大连北站的共用胶囊按各线独立接点验证，西安路两线各约偏离胶囊几何中心 4 px 是并行线间距，并非站圈偏心。
