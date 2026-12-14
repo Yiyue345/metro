@@ -1,0 +1,2995 @@
+{
+  "minGap": 6.3995624850454735,
+  "errors": [
+    [
+      "歇台子",
+      291.19
+    ],
+    [
+      "重庆东站",
+      210.09
+    ],
+    [
+      "大石坝",
+      200.48
+    ],
+    [
+      "江北机场T2航站楼",
+      175.03
+    ],
+    [
+      "江北机场T3航站楼",
+      166.19
+    ],
+    [
+      "朝天门",
+      160.15
+    ],
+    [
+      "鱼胡路",
+      157.46
+    ],
+    [
+      "大坪",
+      156.3
+    ],
+    [
+      "1号地铁站",
+      155.63
+    ],
+    [
+      "跳磴",
+      150.16
+    ],
+    [
+      "观音桥",
+      150.07
+    ],
+    [
+      "中央公园东",
+      146.95
+    ],
+    [
+      "盘溪",
+      144.92
+    ],
+    [
+      "四公里",
+      141.36
+    ],
+    [
+      "五里店",
+      140.67
+    ],
+    [
+      "仁济",
+      139.73
+    ],
+    [
+      "蚂蝗梁",
+      132.74
+    ],
+    [
+      "跳磴南",
+      132.49
+    ],
+    [
+      "铜梁西",
+      131.87
+    ],
+    [
+      "兴科大道",
+      131.09
+    ],
+    [
+      "重光",
+      131.02
+    ],
+    [
+      "重庆大学",
+      128.4
+    ],
+    [
+      "黄岭",
+      125.68
+    ],
+    [
+      "玉带山",
+      124.77
+    ],
+    [
+      "石林寺",
+      124.61
+    ],
+    [
+      "金建路",
+      121.02
+    ],
+    [
+      "重光立交",
+      120.24
+    ],
+    [
+      "杨家坪",
+      119.69
+    ],
+    [
+      "河边",
+      119.52
+    ],
+    [
+      "港城",
+      117.3
+    ],
+    [
+      "复盛",
+      116.16
+    ],
+    [
+      "中央公园西",
+      114.65
+    ],
+    [
+      "高堡湖",
+      113.31
+    ],
+    [
+      "秀湖公园",
+      113.2
+    ],
+    [
+      "丛岩寺",
+      112.61
+    ],
+    [
+      "石马河立交",
+      112.38
+    ],
+    [
+      "八公里",
+      111.74
+    ],
+    [
+      "刘家嘴",
+      110.76
+    ],
+    [
+      "麒龙",
+      109
+    ],
+    [
+      "工贸",
+      108.81
+    ],
+    [
+      "花卉园",
+      108.05
+    ],
+    [
+      "璧城",
+      108.04
+    ],
+    [
+      "沙坪坝",
+      107.17
+    ],
+    [
+      "谢家湾",
+      107.15
+    ],
+    [
+      "长河",
+      107.1
+    ],
+    [
+      "高观音",
+      106.61
+    ],
+    [
+      "百乐园",
+      106.34
+    ],
+    [
+      "三亚湾",
+      104.78
+    ],
+    [
+      "儿童公园",
+      104.35
+    ],
+    [
+      "双鱼",
+      104.14
+    ],
+    [
+      "三板溪",
+      103.63
+    ],
+    [
+      "刘家台",
+      103.13
+    ],
+    [
+      "马家岩",
+      103.1
+    ],
+    [
+      "学堂湾",
+      102.26
+    ],
+    [
+      "科创小镇",
+      102.21
+    ],
+    [
+      "华龙",
+      102.01
+    ],
+    [
+      "重庆图书馆",
+      101.83
+    ],
+    [
+      "礼嘉",
+      101.77
+    ],
+    [
+      "果园物流枢纽",
+      101.59
+    ],
+    [
+      "红岩村",
+      100.93
+    ],
+    [
+      "天堂堡",
+      100.91
+    ],
+    [
+      "双福",
+      98.26
+    ],
+    [
+      "江津高铁",
+      97.69
+    ],
+    [
+      "南湖",
+      97.34
+    ],
+    [
+      "雁坪",
+      97.25
+    ],
+    [
+      "半山",
+      96.99
+    ],
+    [
+      "青岗坪",
+      96.7
+    ],
+    [
+      "石船",
+      95.24
+    ],
+    [
+      "大山村",
+      94.95
+    ],
+    [
+      "江北城",
+      94.85
+    ],
+    [
+      "高石塔",
+      94.25
+    ],
+    [
+      "重庆北站南广场",
+      92.31
+    ],
+    [
+      "牛角沱",
+      91.93
+    ],
+    [
+      "大江",
+      90.41
+    ],
+    [
+      "南桥寺",
+      89.93
+    ],
+    [
+      "东岳公园",
+      89.59
+    ],
+    [
+      "动步公园",
+      89.17
+    ],
+    [
+      "聚金大道",
+      88.64
+    ],
+    [
+      "九公里",
+      88.62
+    ],
+    [
+      "成渝高铁站",
+      88.32
+    ],
+    [
+      "铜元局",
+      87.67
+    ],
+    [
+      "中梁山",
+      87.06
+    ],
+    [
+      "民安大道",
+      86.8
+    ],
+    [
+      "四川美术学院",
+      86.77
+    ],
+    [
+      "李家坪",
+      85.94
+    ],
+    [
+      "莲花湖",
+      85.63
+    ],
+    [
+      "沙坡",
+      85.37
+    ],
+    [
+      "花溪",
+      84.64
+    ],
+    [
+      "璧山",
+      84.35
+    ],
+    [
+      "悦港北路",
+      83.1
+    ],
+    [
+      "岔路口",
+      82.75
+    ],
+    [
+      "秀水湾",
+      82.38
+    ],
+    [
+      "桐梓林",
+      82.13
+    ],
+    [
+      "状元碑",
+      82.12
+    ],
+    [
+      "茶园",
+      81.71
+    ],
+    [
+      "圣泉寺",
+      80.96
+    ],
+    [
+      "白居寺",
+      80.56
+    ],
+    [
+      "景山路",
+      80.44
+    ],
+    [
+      "欢乐谷",
+      80.15
+    ],
+    [
+      "嘉州路",
+      79.33
+    ],
+    [
+      "九曲河",
+      79.02
+    ],
+    [
+      "石井坡",
+      78.34
+    ],
+    [
+      "烈士墓",
+      78.03
+    ],
+    [
+      "重庆西站",
+      77.48
+    ],
+    [
+      "上桥",
+      77.16
+    ],
+    [
+      "鹿栖",
+      76.98
+    ],
+    [
+      "上湾路",
+      76.71
+    ],
+    [
+      "大庆村",
+      76.44
+    ],
+    [
+      "渝北广场",
+      76.42
+    ],
+    [
+      "回兴",
+      76.34
+    ],
+    [
+      "华岩寺",
+      76.22
+    ],
+    [
+      "太平冲",
+      76.16
+    ],
+    [
+      "红岩坪",
+      75.72
+    ],
+    [
+      "临江门",
+      75.7
+    ],
+    [
+      "普福",
+      75.22
+    ],
+    [
+      "龙兴",
+      75.2
+    ],
+    [
+      "上浩",
+      75.1
+    ],
+    [
+      "双凤桥",
+      74.34
+    ],
+    [
+      "两江影视城",
+      74.12
+    ],
+    [
+      "空港广场",
+      73.9
+    ],
+    [
+      "刘家坪",
+      73.02
+    ],
+    [
+      "金山寺",
+      72.65
+    ],
+    [
+      "鹿山",
+      72.6
+    ],
+    [
+      "伏牛溪",
+      71.34
+    ],
+    [
+      "福惠大道",
+      71.13
+    ],
+    [
+      "双龙",
+      70.7
+    ],
+    [
+      "红土地",
+      70.5
+    ],
+    [
+      "西南政法大学",
+      70.34
+    ],
+    [
+      "曹家湾",
+      69.93
+    ],
+    [
+      "双碑",
+      69.4
+    ],
+    [
+      "金家湾",
+      68.85
+    ],
+    [
+      "奥体中心",
+      68.47
+    ],
+    [
+      "唐家沱",
+      68.45
+    ],
+    [
+      "后堡",
+      68.32
+    ],
+    [
+      "巴滨路湿地公园",
+      67.44
+    ],
+    [
+      "花溪工业园",
+      67.15
+    ],
+    [
+      "大龙山",
+      66.95
+    ],
+    [
+      "富华路",
+      66.06
+    ],
+    [
+      "郑家院子",
+      65.86
+    ],
+    [
+      "九龙园",
+      65.06
+    ],
+    [
+      "环山公园",
+      64.69
+    ],
+    [
+      "天星桥",
+      63.98
+    ],
+    [
+      "华成路",
+      63.85
+    ],
+    [
+      "滩子口",
+      63.71
+    ],
+    [
+      "黄茅坪",
+      63.5
+    ],
+    [
+      "金鳌山",
+      63.08
+    ],
+    [
+      "陈家坪",
+      63.05
+    ],
+    [
+      "鲤鱼池",
+      63
+    ],
+    [
+      "观月路",
+      62.42
+    ],
+    [
+      "二郎",
+      61.77
+    ],
+    [
+      "石桥铺",
+      61.43
+    ],
+    [
+      "万寿路",
+      61.27
+    ],
+    [
+      "莲花",
+      60.77
+    ],
+    [
+      "黄桷坪",
+      60.35
+    ],
+    [
+      "庆隆",
+      60.28
+    ],
+    [
+      "茄子溪",
+      60.25
+    ],
+    [
+      "石油路",
+      59.86
+    ],
+    [
+      "重庆北站北广场",
+      59.46
+    ],
+    [
+      "天梨路",
+      58.67
+    ],
+    [
+      "大礼堂",
+      58.32
+    ],
+    [
+      "唐家院子",
+      57.62
+    ],
+    [
+      "凤鸣山",
+      57.3
+    ],
+    [
+      "千层岩",
+      56.75
+    ],
+    [
+      "举人坝",
+      56.52
+    ],
+    [
+      "思源",
+      56.36
+    ],
+    [
+      "凤西路",
+      56.21
+    ],
+    [
+      "享堂",
+      55.66
+    ],
+    [
+      "黑石子",
+      55.53
+    ],
+    [
+      "石新路",
+      54.84
+    ],
+    [
+      "鱼嘴",
+      54.53
+    ],
+    [
+      "中央公园",
+      54.2
+    ],
+    [
+      "王家庄",
+      54.06
+    ],
+    [
+      "龙溪",
+      53.97
+    ],
+    [
+      "高义口",
+      53.51
+    ],
+    [
+      "较场口",
+      52.97
+    ],
+    [
+      "两路口",
+      52.88
+    ],
+    [
+      "七星岗",
+      52.6
+    ],
+    [
+      "国博中心",
+      52.58
+    ],
+    [
+      "天堡",
+      52.53
+    ],
+    [
+      "礼学路",
+      52.4
+    ],
+    [
+      "小龙坎",
+      52.37
+    ],
+    [
+      "冉家坝",
+      51.85
+    ],
+    [
+      "科创新城",
+      51.69
+    ],
+    [
+      "大学城",
+      50.88
+    ],
+    [
+      "清溪河",
+      50.57
+    ],
+    [
+      "巴山",
+      49.78
+    ],
+    [
+      "大溪沟",
+      49.51
+    ],
+    [
+      "宝圣湖",
+      48.9
+    ],
+    [
+      "洪湖东路",
+      48.22
+    ],
+    [
+      "花石沟",
+      47.84
+    ],
+    [
+      "六公里",
+      47.7
+    ],
+    [
+      "西南大学",
+      47.35
+    ],
+    [
+      "金竹",
+      47.05
+    ],
+    [
+      "尖顶坡",
+      46.77
+    ],
+    [
+      "何家梁",
+      46.74
+    ],
+    [
+      "复兴",
+      46.63
+    ],
+    [
+      "渝鲁",
+      46.24
+    ],
+    [
+      "杨公桥",
+      45.78
+    ],
+    [
+      "李家沱大桥",
+      45.76
+    ],
+    [
+      "陈家桥",
+      45.42
+    ],
+    [
+      "金童路",
+      45.18
+    ],
+    [
+      "华新街",
+      45.17
+    ],
+    [
+      "蔡家",
+      45.01
+    ],
+    [
+      "石河清",
+      44.14
+    ],
+    [
+      "民心佳园",
+      44.07
+    ],
+    [
+      "园博中心",
+      43.86
+    ],
+    [
+      "双龙湖",
+      43.37
+    ],
+    [
+      "长生桥",
+      43.23
+    ],
+    [
+      "铁山坪",
+      43.21
+    ],
+    [
+      "高滩岩",
+      42.95
+    ],
+    [
+      "沙河坝",
+      42.76
+    ],
+    [
+      "龙凤溪",
+      42.39
+    ],
+    [
+      "黄花园",
+      41.98
+    ],
+    [
+      "海峡路",
+      41.83
+    ],
+    [
+      "寸滩",
+      41.74
+    ],
+    [
+      "铜梁龙城天街",
+      41.45
+    ],
+    [
+      "保税港",
+      41.43
+    ],
+    [
+      "大路",
+      41.14
+    ],
+    [
+      "彩云湖",
+      40.76
+    ],
+    [
+      "土湾",
+      40.64
+    ],
+    [
+      "大竹林",
+      39.91
+    ],
+    [
+      "罗家坝",
+      38.76
+    ],
+    [
+      "刘家院子",
+      38.53
+    ],
+    [
+      "金福路",
+      38.36
+    ],
+    [
+      "建桥",
+      38.05
+    ],
+    [
+      "石盘河",
+      37.82
+    ],
+    [
+      "康庄",
+      37.41
+    ],
+    [
+      "高庙村",
+      36.72
+    ],
+    [
+      "新山村",
+      36.7
+    ],
+    [
+      "磁器口",
+      36.45
+    ],
+    [
+      "鱼洞",
+      36.32
+    ],
+    [
+      "甘悦大道",
+      35.75
+    ],
+    [
+      "龙港大道",
+      35.41
+    ],
+    [
+      "重庆理工大学",
+      34.84
+    ],
+    [
+      "曾家岩",
+      34.28
+    ],
+    [
+      "悦来",
+      33.5
+    ],
+    [
+      "幸福广场",
+      32.96
+    ],
+    [
+      "佛图关",
+      32.84
+    ],
+    [
+      "龙驿大道",
+      32.37
+    ],
+    [
+      "长福路",
+      31.65
+    ],
+    [
+      "悦港大道",
+      31.15
+    ],
+    [
+      "赖家桥",
+      30.68
+    ],
+    [
+      "玉河沟",
+      30.51
+    ],
+    [
+      "刘家坝",
+      29.53
+    ],
+    [
+      "重庆交通大学",
+      29.17
+    ],
+    [
+      "龙头寺",
+      28.8
+    ],
+    [
+      "兰桂大道",
+      27.95
+    ],
+    [
+      "电厂",
+      27.35
+    ],
+    [
+      "园博园",
+      27.11
+    ],
+    [
+      "鲁家沟",
+      27.01
+    ],
+    [
+      "果塘路",
+      26.65
+    ],
+    [
+      "黄泥塝",
+      26.58
+    ],
+    [
+      "童家院子",
+      26.15
+    ],
+    [
+      "上新街",
+      25.88
+    ],
+    [
+      "翠云",
+      25.8
+    ],
+    [
+      "大渡口",
+      24.62
+    ],
+    [
+      "平安",
+      24.13
+    ],
+    [
+      "碧津",
+      23.64
+    ],
+    [
+      "石坪桥",
+      23.35
+    ],
+    [
+      "光电园",
+      23.21
+    ],
+    [
+      "狮子坪",
+      23.16
+    ],
+    [
+      "小什字",
+      23.12
+    ],
+    [
+      "鹅岭",
+      22.71
+    ],
+    [
+      "湖霞街",
+      22.13
+    ],
+    [
+      "袁家岗",
+      21.97
+    ],
+    [
+      "大堰村",
+      21.89
+    ],
+    [
+      "体育公园",
+      20.18
+    ],
+    [
+      "头塘",
+      20.02
+    ],
+    [
+      "华岩中心",
+      19.21
+    ],
+    [
+      "涂山",
+      18.87
+    ],
+    [
+      "弹子石",
+      18.69
+    ],
+    [
+      "北碚",
+      18.47
+    ],
+    [
+      "春华大道",
+      18.23
+    ],
+    [
+      "人和",
+      17.74
+    ],
+    [
+      "溉澜溪",
+      17.26
+    ],
+    [
+      "马王场",
+      17.25
+    ],
+    [
+      "井口",
+      16.01
+    ],
+    [
+      "金渝",
+      15.98
+    ],
+    [
+      "兰花路",
+      14.7
+    ],
+    [
+      "南坪",
+      14.44
+    ],
+    [
+      "邱家湾",
+      14.18
+    ],
+    [
+      "李子坝",
+      13.21
+    ],
+    [
+      "椿萱大道",
+      12.62
+    ],
+    [
+      "重庆工商大学",
+      12.36
+    ],
+    [
+      "丹鹤",
+      12.23
+    ],
+    [
+      "龙头寺公园",
+      12.06
+    ],
+    [
+      "向家岗",
+      11.59
+    ],
+    [
+      "海棠溪",
+      10.83
+    ],
+    [
+      "忠恕沱",
+      10.79
+    ],
+    [
+      "大剧院",
+      10.67
+    ],
+    [
+      "微电园",
+      9.53
+    ],
+    [
+      "鸳鸯",
+      9.22
+    ],
+    [
+      "动物园",
+      7.46
+    ],
+    [
+      "红旗河沟",
+      6.17
+    ],
+    [
+      "化龙桥",
+      5.95
+    ],
+    [
+      "桃花桥",
+      4.48
+    ],
+    [
+      "和睦路",
+      2.07
+    ]
+  ],
+  "scores": {
+    "动物园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "重庆北站北广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 22.56,
+      "confusion": 0
+    },
+    "重庆西站": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.09,
+      "confusion": 0
+    },
+    "重庆北站南广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 20.27,
+      "confusion": 0
+    },
+    "江北机场T3航站楼": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.85,
+      "confusion": 0
+    },
+    "沙坪坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 25.66,
+      "confusion": 0
+    },
+    "江北机场T2航站楼": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 23,
+      "confusion": 0
+    },
+    "重庆东站": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "复盛": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.51,
+      "confusion": 0
+    },
+    "冉家坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 19.31,
+      "confusion": 0
+    },
+    "跳磴": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.54,
+      "confusion": 0
+    },
+    "民安大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 22.31,
+      "confusion": 0
+    },
+    "成渝高铁站": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "重庆图书馆": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "江津高铁": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "头塘": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.36,
+      "confusion": 0
+    },
+    "华岩中心": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "唐家沱": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "金建路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "西南政法大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "上桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "重庆工商大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "歇台子": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 20.01,
+      "confusion": 0
+    },
+    "五里店": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.65,
+      "confusion": 0
+    },
+    "中央公园西": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.56,
+      "confusion": 0
+    },
+    "中央公园东": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.35,
+      "confusion": 0
+    },
+    "重庆理工大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "铜梁龙城天街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "奥体中心": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.43,
+      "confusion": 0
+    },
+    "巴滨路湿地公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "重庆交通大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "四川美术学院": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "红旗河沟": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.5,
+      "confusion": 0
+    },
+    "果园物流枢纽": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "江北城": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.1,
+      "confusion": 0
+    },
+    "王家庄": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.96,
+      "confusion": 0
+    },
+    "较场口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.68,
+      "confusion": 0
+    },
+    "欢乐谷": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.95,
+      "confusion": 0
+    },
+    "小龙坎": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.92,
+      "confusion": 0
+    },
+    "杨家坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 22.3,
+      "confusion": 0
+    },
+    "观音桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 20.31,
+      "confusion": 0
+    },
+    "保税港": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.59,
+      "confusion": 0
+    },
+    "上新街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 15.75,
+      "confusion": 0
+    },
+    "两江影视城": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "花溪工业园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "七星岗": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.68,
+      "confusion": 0
+    },
+    "两路口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 14.2,
+      "confusion": 0
+    },
+    "曾家岩": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.99,
+      "confusion": 0
+    },
+    "牛角沱": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 14.5,
+      "confusion": 0
+    },
+    "花卉园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.94,
+      "confusion": 0
+    },
+    "大龙山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.1,
+      "confusion": 0
+    },
+    "红岩村": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.83,
+      "confusion": 0
+    },
+    "刘家坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 15.69,
+      "confusion": 0
+    },
+    "上湾路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.52,
+      "confusion": 0
+    },
+    "宝圣湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.51,
+      "confusion": 0
+    },
+    "小什字": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 19.5,
+      "confusion": 0
+    },
+    "石桥铺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.37,
+      "confusion": 0
+    },
+    "谢家湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.51,
+      "confusion": 0
+    },
+    "嘉州路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.45,
+      "confusion": 0
+    },
+    "金童路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 20.07,
+      "confusion": 0
+    },
+    "玉带山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 20.2,
+      "confusion": 0
+    },
+    "金山寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 15.86,
+      "confusion": 0
+    },
+    "四公里": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 15.5,
+      "confusion": 0
+    },
+    "红土地": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.31,
+      "confusion": 0
+    },
+    "白居寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.35,
+      "confusion": 0
+    },
+    "大石坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.31,
+      "confusion": 0
+    },
+    "富华路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 14.2,
+      "confusion": 0
+    },
+    "鲤鱼池": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.32,
+      "confusion": 0
+    },
+    "科创新城": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "顺水寺公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 12.5,
+      "confusion": 0
+    },
+    "李家沱大桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "国博中心": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "龙头寺公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "石马河立交": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.51,
+      "confusion": 0
+    },
+    "1号地铁站": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 9.25,
+      "confusion": 0
+    },
+    "园博中心": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.51,
+      "confusion": 0
+    },
+    "重光": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.31,
+      "confusion": 0
+    },
+    "西南大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "重庆大学": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "大礼堂": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "大坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.85,
+      "confusion": 0
+    },
+    "璧山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.38,
+      "confusion": 0
+    },
+    "鱼洞": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.68,
+      "confusion": 0
+    },
+    "悦来": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 18.1,
+      "confusion": 0
+    },
+    "重光立交": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "碧津": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.39,
+      "confusion": 0
+    },
+    "礼嘉": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 14.19,
+      "confusion": 0
+    },
+    "南湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.64,
+      "confusion": 0
+    },
+    "空港广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "儿童公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "郑家院子": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "唐家院子": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "童家院子": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "椿萱大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "幸福广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "民心佳园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "环山公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "龙港大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.14,
+      "confusion": 0
+    },
+    "科创小镇": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "悦港北路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "悦港大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "春华大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "渝北广场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.14,
+      "confusion": 0
+    },
+    "中央公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 17.28,
+      "confusion": 0
+    },
+    "刘家院子": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "洪湖东路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "东岳公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "聚金大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "龙驿大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "甘悦大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "兴科大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.5,
+      "confusion": 0
+    },
+    "兰桂大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "体育公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "动步公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "福惠大道": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "秀湖公园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "园博园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "中梁山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "长生桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "双凤桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "华岩寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "大剧院": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.51,
+      "confusion": 0
+    },
+    "光电园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "状元碑": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "景山路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "杨公桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "黄花园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "太平冲": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "向家岗": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 12.5,
+      "confusion": 0
+    },
+    "蚂蝗梁": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "青岗坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "双龙湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "黄桷坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "黄茅坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "天星桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 13.04,
+      "confusion": 0
+    },
+    "凤鸣山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "朝天门": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "微电园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "陈家桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "临江门": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "袁家岗": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "马王场": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "天堂堡": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "铁山坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "忠恕沱": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "黄泥塝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "化龙桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.51,
+      "confusion": 0
+    },
+    "跳磴南": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "石坪桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "红岩坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "陈家坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 15.74,
+      "confusion": 0
+    },
+    "九龙园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "圣泉寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "铜梁西": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "千层岩": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "高庙村": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.52,
+      "confusion": 0
+    },
+    "赖家桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "大学城": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "尖顶坡": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "新山村": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "学堂湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "铜元局": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "华成路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "龙凤溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.96,
+      "confusion": 0
+    },
+    "何家梁": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "金鳌山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "桃花桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "青龙湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "秀水湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "高观音": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 9.05,
+      "confusion": 0
+    },
+    "石井坡": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "金家湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "大山村": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "九公里": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "六公里": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "华新街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "狮子坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "龙头寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "长福路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "桐梓林": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "石河清": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "大庆村": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "邱家湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "曹家湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "高滩岩": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "李家坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "刘家台": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "丛岩寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "花石沟": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "万寿路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "果塘路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "观月路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "百乐园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "南桥寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "海棠溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "莲花湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "刘家嘴": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "石油路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "马家岩": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "烈士墓": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "佛图关": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 19.75,
+      "confusion": 0
+    },
+    "大堰村": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "刘家坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.14,
+      "confusion": 0
+    },
+    "岔路口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "八公里": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "高石塔": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "三板溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "黑石子": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "鲁家沟": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "湖霞街": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "石新路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 14.6,
+      "confusion": 0
+    },
+    "凤西路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "大竹林": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "天梨路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "溉澜溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "石盘河": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "兰花路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "三亚湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "滩子口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "高堡湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "清溪河": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "高义口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "弹子石": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "罗家坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "海峡路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "彩云湖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "石林寺": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "磁器口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "大溪沟": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.13,
+      "confusion": 0
+    },
+    "大渡口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "玉河沟": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "九曲河": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "金福路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "礼学路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "伏牛溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "茄子溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "举人坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "沙河坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "李子坝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 12.46,
+      "confusion": 0
+    },
+    "鱼胡路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "和睦路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "双龙": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 15.74,
+      "confusion": 0
+    },
+    "康庄": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "双碑": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "黄岭": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "港城": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "电厂": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "享堂": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "建桥": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "鸳鸯": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "石船": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "龙兴": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "上浩": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "双福": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "庆隆": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "双鱼": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 8.25,
+      "confusion": 0
+    },
+    "平安": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.49,
+      "confusion": 0
+    },
+    "大江": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "南坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 16.5,
+      "confusion": 0
+    },
+    "工贸": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "回兴": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "雁坪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "半山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "茶园": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "南坪（10号线）": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 9.25,
+      "confusion": 0
+    },
+    "长河": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "天堡": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "井口": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "莲花": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "华龙": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "璧城": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "金竹": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "麒龙": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "翠云": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "寸滩": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "龙溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "巴山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "蔡家": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "北碚": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "后堡": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "鹿山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "复兴": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "思源": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "涂山": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.85,
+      "confusion": 0
+    },
+    "二郎": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "河边": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "鹅岭": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "花溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "金渝": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.52,
+      "confusion": 0
+    },
+    "鱼嘴": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "盘溪": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "丹鹤": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "人和": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "土湾": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 11.5,
+      "confusion": 0
+    },
+    "仁济": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "沙坡": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 9.25,
+      "confusion": 0
+    },
+    "普福": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "鹿栖": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.64,
+      "confusion": 0
+    },
+    "渝鲁": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    },
+    "大路": {
+      "collisionPixels": 0,
+      "routePixels": 0,
+      "stationDistance": 10.5,
+      "confusion": 0
+    }
+  }
+}

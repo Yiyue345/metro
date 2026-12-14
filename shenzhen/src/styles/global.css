@@ -618,6 +618,7 @@ main {
 }
 
 .map-workspace {
+  --express-color: #b9550f;
   position: relative;
   width: 100%;
   height: 100%;
@@ -751,6 +752,16 @@ main {
 
 .station-hotspot.selected .station-symbol {
   transform: scale(1.28);
+}
+
+/* Keep a visible channel between Chongqing's platform circles even when
+   the station is selected. Only multi-part stations have a connector. */
+[data-city="chongqing"] .station-hotspot:is(:hover, :focus-visible, .selected) > .station-connection ~ [data-symbol-part] .station-symbol {
+  transform: scale(1.1);
+}
+
+[data-city="chongqing"] .station-hotspot:is(:hover, :focus-visible, .selected) > .station-connection.out-of-station ~ [data-symbol-part] .station-symbol {
+  transform: scale(1.05);
 }
 
 .station-hotspot.visited .station-border {
@@ -1139,6 +1150,21 @@ body.map-only .neighbor-city-link {
   flex-shrink: 0;
 }
 
+.line-sign-caption {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 10px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.station-line-sign {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .line-grid .line-badge {
   width: 100%;
   height: auto;
@@ -1298,6 +1324,22 @@ body.map-only .neighbor-city-link {
   flex-wrap: wrap;
   gap: 6px;
   margin-top: 14px;
+}
+
+.station-express {
+  display: inline-flex;
+  flex: 0 0 100%;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.station-express::before {
+  content: '';
+  width: 16px;
+  border-top: 2px dashed var(--express-color);
 }
 
 .station-pills {
@@ -1804,4 +1846,74 @@ body.map-only .neighbor-city-link {
   .station-card {
     bottom: 76px;
   }
+}
+
+.express-diagram {
+  fill: none;
+  pointer-events: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.express-casing {
+  stroke-linecap: butt;
+  stroke: var(--paper);
+  stroke-width: 3.1;
+}
+
+.express-track {
+  stroke: var(--express-color);
+  stroke-width: 1.65;
+  stroke-dasharray: 5 3.6;
+}
+
+.express-stop-tag {
+  pointer-events: none;
+}
+
+.express-stop-tag rect {
+  fill: var(--express-color);
+  stroke: var(--paper);
+  stroke-width: .7;
+}
+
+.express-stop-tag text {
+  fill: #fff;
+  font-family: var(--font);
+  font-weight: 600;
+}
+
+.express-map-key {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 8px;
+  padding-inline: 3px;
+  color: var(--ink);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.express-map-key > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.express-key-track::before {
+  content: "";
+  width: 20px;
+  border-top: 2px dashed var(--express-color);
+}
+
+.express-map-key b {
+  width: 13px;
+  line-height: 13px;
+  font-size: 10.5px;
+  border-radius: 1.25px;
+  background: var(--express-color);
+  color: white;
+  text-align: center;
+  font-weight: 600;
 }

@@ -13,6 +13,7 @@ const cities = [
   ['杭州', new URL('../../hangzhou/data/', import.meta.url)],
   ['绍兴', new URL('../../shaoxing/data/', import.meta.url)],
   ['成都', new URL('../../chengdu/data/', import.meta.url)],
+  ['重庆', new URL('../../chongqing/data/', import.meta.url)],
   ['沈阳', new URL('../../shenyang/data/', import.meta.url)],
   ['天津', new URL('../../tianjin/data/', import.meta.url)],
   ['武汉', new URL('../../wuhan/data/', import.meta.url)],

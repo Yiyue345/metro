@@ -12,6 +12,8 @@ export const railwayTransportModes = {
   '南广铁路': 'highSpeedRail', '南钦铁路': 'highSpeedRail', '贵南高速铁路': 'highSpeedRail',
   '南珠高铁南玉段': 'highSpeedRail',
   '贵阳市域快铁西南环线': 'rail', '贵开铁路': 'rail', '贵广高速铁路': 'highSpeedRail',
+  '渝怀铁路': 'rail', '渝贵铁路': 'rail', '渝利铁路': 'rail', '重庆铁路枢纽东环线': 'rail',
+  '郑渝高速铁路': 'highSpeedRail', '渝昆高速铁路': 'highSpeedRail', '渝厦高速铁路': 'highSpeedRail', '渝万城际铁路': 'highSpeedRail',
   '沪昆铁路': 'rail', '成昆铁路': 'rail',
   '成灌铁路': 'rail', '成蒲铁路': 'rail', '遂成铁路': 'rail', '成花铁路': 'rail',
   '西成客运专线': 'highSpeedRail', '成贵客运专线': 'highSpeedRail',

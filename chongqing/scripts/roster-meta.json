@@ -1,0 +1,35 @@
+{
+  "asOf": "2026-12-14",
+  "scope": "重庆轨道交通 3.0 / 2026.12：含璧铜、江跳和璧山云巴；段场和未来延伸不计。",
+  "sources": [
+    {
+      "file": "amap.json",
+      "url": "https://map.amap.com/service/subway?srhdata=5000_drw_chongqing.json",
+      "sha256": "880be46b317d49c5227e4acba2caf5320b03f89118f81867d3aac2e31a9fbf89",
+      "note": "16 路径，GCJ-02 sl 由北京坐标模块 12 次迭代转 WGS84。大石坝取 4、5 号线独立站位的 WGS84 中点；英文取 multilang.n.en。"
+    },
+    {
+      "file": "osm-stations.json",
+      "url": "https://download.geofabrik.de/asia/china/chongqing/chongqing-261213.osm.pbf",
+      "attribution": "© OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright",
+      "pbfSHA256": "6419aa58c036ec3d04bda4e2731c48049260c8bfcdebc4b2ba2ee462af4abc91",
+      "sha256": "7d6f1058b51015b02d4b39f4e8767ed89e5e7530934bb8022bf2bf64a5d59877",
+      "note": "nodes: [OSM id, longitude, latitude] WGS84；云巴用同站双向 stop_position 的中点及 station way 的英文，三处预留取站点节点。"
+    }
+  ],
+  "operating": 297,
+  "planned": [
+    "顺水寺公园",
+    "青龙湖",
+    "南坪（10号线）"
+  ],
+  "geometryPaths": 17,
+  "geometryVisits": 363,
+  "geometrySegments": 347,
+  "nonDuplicatedBranchVisits": 358,
+  "counting": "17 路径含 3A/6E 分支，363 站次减三处预留及同编号分岔站碧津、刘家坪各一次 = 358 运营站次；按站名去重为 297 个运营站。直快不重复计数。",
+  "adjacentMeters": {
+    "min": 523.22,
+    "max": 10318.95
+  }
+}

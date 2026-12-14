@@ -1,0 +1,44 @@
+{
+  "metro": {
+    "id": "chongqing-metro",
+    "name": "重庆轨道交通",
+    "company": "重庆轨道交通运营有限公司",
+    "url": "https://jtysw.cq.gov.cn/zwgk_240/zfxxgkml/ggqsydwxx/202602/t20260205_15385585.html",
+    "logo": "/chongqing/operators/crt.svg"
+  },
+  "four": {
+    "id": "chongqing-four",
+    "name": "重庆轨道四号线",
+    "company": "重庆轨道四号线建设运营有限公司",
+    "url": "https://jtysw.cq.gov.cn/zwgk_240/zfxxgkml/ggqsydwxx/202602/t20260205_15385585.html",
+    "logo": "/chongqing/operators/crec.png"
+  },
+  "eighteen": {
+    "id": "chongqing-eighteen",
+    "name": "重庆轨道十八号线",
+    "company": "重庆轨道十八号线建设运营有限公司",
+    "url": "https://jtysw.cq.gov.cn/zwgk_240/zfxxgkml/ggqsydwxx/202602/t20260205_15385585.html",
+    "logo": "/chongqing/operators/crcc.png"
+  },
+  "jt": {
+    "id": "chongqing-jt",
+    "name": "江跳线",
+    "company": "重庆江跳线轨道交通运营管理有限公司",
+    "url": "https://gzw.cq.gov.cn/gqzp/202407/t20240702_13339392.html",
+    "logo": "/chongqing/operators/cctd.png"
+  },
+  "bt": {
+    "id": "chongqing-bt",
+    "name": "璧铜线",
+    "company": "重庆璧铜线轨道交通运营管理有限公司",
+    "url": "https://gzw.cq.gov.cn/gqzp/202409/t20240911_13618787.html",
+    "logo": "/chongqing/operators/cctd.png"
+  },
+  "yg": {
+    "id": "chongqing-yg",
+    "name": "璧山云巴",
+    "company": "重庆云巴轨道交通运营管理有限公司",
+    "url": "https://www.cqgyzy.edu.cn/index.php?a=show&c=index&catid=86&id=15158&m=content",
+    "logo": "/chongqing/operators/byd.png"
+  }
+}

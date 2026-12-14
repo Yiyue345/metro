@@ -3,6 +3,7 @@ export const cities = [
   { id: 'shenzhen', name: '深圳', initial: 'S', href: '/', assets: 'root' },
   { id: 'beijing', name: '北京', initial: 'B', href: '/beijing/', assets: 'without-maps' },
   { id: 'chengdu', name: '成都', initial: 'C', href: '/chengdu/', assets: 'without-maps' },
+  { id: 'chongqing', name: '重庆', initial: 'C', href: '/chongqing/', assets: 'without-maps' },
   { id: 'dalian', name: '大连', initial: 'D', href: '/dalian/', assets: 'without-maps' },
   { id: 'dongguan', name: '东莞', initial: 'D', href: '/dongguan/', assets: 'all' },
   { id: 'guiyang', name: '贵阳', initial: 'G', href: '/guiyang/', assets: 'without-maps' },

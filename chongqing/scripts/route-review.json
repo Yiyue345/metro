@@ -1,0 +1,372 @@
+{
+  "1": {
+    "intervals": 24,
+    "samples": 3911,
+    "midsections": 3777,
+    "driftP95": 0.219,
+    "maxDrift": 0.754,
+    "maxDriftAt": [
+      975.8,
+      784.1
+    ],
+    "distanceMax": 0.702,
+    "distanceMaxAt": [
+      1157.5,
+      730.5
+    ],
+    "peak12": 12.952,
+    "peak12At": [
+      914.3,
+      772.1
+    ],
+    "approachCurvatureJump": 4.1e-05
+  },
+  "2": {
+    "intervals": 24,
+    "samples": 2413,
+    "midsections": 1831,
+    "driftP95": 0.343,
+    "maxDrift": 0.861,
+    "maxDriftAt": [
+      1018.9,
+      842.4
+    ],
+    "distanceMax": 1.047,
+    "distanceMaxAt": [
+      934.1,
+      991.5
+    ],
+    "peak12": 20.172,
+    "peak12At": [
+      958.2,
+      891.8
+    ],
+    "approachCurvatureJump": 1.8e-05
+  },
+  "3": {
+    "intervals": 38,
+    "samples": 4495,
+    "midsections": 3737,
+    "driftP95": 0.284,
+    "maxDrift": 0.829,
+    "maxDriftAt": [
+      1272.6,
+      340.4
+    ],
+    "distanceMax": 2.187,
+    "distanceMaxAt": [
+      1091.4,
+      595.8
+    ],
+    "peak12": 19.224,
+    "peak12At": [
+      1139.0,
+      536.9
+    ],
+    "approachCurvatureJump": 9.3e-05
+  },
+  "3A": {
+    "intervals": 6,
+    "samples": 911,
+    "midsections": 785,
+    "driftP95": 0.159,
+    "maxDrift": 0.898,
+    "maxDriftAt": [
+      1303.5,
+      223.5
+    ],
+    "distanceMax": 0.897,
+    "distanceMaxAt": [
+      1312.1,
+      192.1
+    ],
+    "peak12": 10.735,
+    "peak12At": [
+      1318.9,
+      168.5
+    ],
+    "approachCurvatureJump": 3.2e-05
+  },
+  "4": {
+    "intervals": 32,
+    "samples": 5317,
+    "midsections": 4840,
+    "driftP95": 0.237,
+    "maxDrift": 0.923,
+    "maxDriftAt": [
+      1030.3,
+      612.7
+    ],
+    "distanceMax": 2.331,
+    "distanceMaxAt": [
+      1090.3,
+      595.7
+    ],
+    "peak12": 13.423,
+    "peak12At": [
+      1270.7,
+      583.1
+    ],
+    "approachCurvatureJump": 9.6e-05
+  },
+  "5": {
+    "intervals": 31,
+    "samples": 4075,
+    "midsections": 3627,
+    "driftP95": 0.464,
+    "maxDrift": 1.073,
+    "maxDriftAt": [
+      952.8,
+      791.8
+    ],
+    "distanceMax": 3.974,
+    "distanceMaxAt": [
+      865.0,
+      875.4
+    ],
+    "peak12": 17.284,
+    "peak12At": [
+      1005.8,
+      572.8
+    ],
+    "approachCurvatureJump": 0.000107
+  },
+  "6": {
+    "intervals": 27,
+    "samples": 5571,
+    "midsections": 4996,
+    "driftP95": 0.186,
+    "maxDrift": 1.164,
+    "maxDriftAt": [
+      983.9,
+      656.1
+    ],
+    "distanceMax": 3.529,
+    "distanceMaxAt": [
+      985.0,
+      603.5
+    ],
+    "peak12": 10.235,
+    "peak12At": [
+      982.1,
+      304.5
+    ],
+    "approachCurvatureJump": 5.9e-05
+  },
+  "6E": {
+    "intervals": 3,
+    "samples": 532,
+    "midsections": 447,
+    "driftP95": 0.165,
+    "maxDrift": 0.316,
+    "maxDriftAt": [
+      1331.9,
+      818.2
+    ],
+    "distanceMax": 0.705,
+    "distanceMaxAt": [
+      1330.5,
+      895.5
+    ],
+    "peak12": 11.547,
+    "peak12At": [
+      1337.5,
+      830.6
+    ]
+  },
+  "9": {
+    "intervals": 28,
+    "samples": 3243,
+    "midsections": 2621,
+    "driftP95": 0.374,
+    "maxDrift": 1.27,
+    "maxDriftAt": [
+      1132.4,
+      670.2
+    ],
+    "distanceMax": 3.288,
+    "distanceMaxAt": [
+      1204.6,
+      413.9
+    ],
+    "peak12": 13.33,
+    "peak12At": [
+      995.8,
+      744.1
+    ],
+    "approachCurvatureJump": 0.000114
+  },
+  "10": {
+    "intervals": 26,
+    "samples": 3780,
+    "midsections": 3246,
+    "driftP95": 0.38,
+    "maxDrift": 1.256,
+    "maxDriftAt": [
+      1205.1,
+      509.7
+    ],
+    "distanceMax": 5.507,
+    "distanceMaxAt": [
+      1268.4,
+      344.0
+    ],
+    "peak12": 16.555,
+    "peak12At": [
+      1106.6,
+      811.4
+    ],
+    "approachCurvatureJump": 0.000103
+  },
+  "15": {
+    "intervals": 17,
+    "samples": 4647,
+    "midsections": 4291,
+    "driftP95": 0.129,
+    "maxDrift": 0.782,
+    "maxDriftAt": [
+      1132.4,
+      523.7
+    ],
+    "distanceMax": 5.495,
+    "distanceMaxAt": [
+      999.3,
+      455.4
+    ],
+    "peak12": 11.745,
+    "peak12At": [
+      1004.5,
+      461.4
+    ]
+  },
+  "18": {
+    "intervals": 18,
+    "samples": 2444,
+    "midsections": 1742,
+    "driftP95": 0.191,
+    "maxDrift": 0.623,
+    "maxDriftAt": [
+      854.5,
+      1093.7
+    ],
+    "distanceMax": 2.713,
+    "distanceMaxAt": [
+      980.4,
+      745.3
+    ],
+    "peak12": 14.173,
+    "peak12At": [
+      1073.6,
+      907.1
+    ],
+    "approachCurvatureJump": 3.7e-05
+  },
+  "GB": {
+    "intervals": 12,
+    "samples": 2357,
+    "midsections": 2186,
+    "driftP95": 0.387,
+    "maxDrift": 0.95,
+    "maxDriftAt": [
+      1085.7,
+      294.6
+    ],
+    "distanceMax": 0.715,
+    "distanceMaxAt": [
+      1085.6,
+      293.4
+    ],
+    "peak12": 9.387,
+    "peak12At": [
+      1053.3,
+      443.5
+    ],
+    "approachCurvatureJump": 7.8e-05
+  },
+  "Loop": {
+    "intervals": 33,
+    "samples": 4318,
+    "midsections": 3451,
+    "driftP95": 0.493,
+    "maxDrift": 1.288,
+    "maxDriftAt": [
+      859.8,
+      840.1
+    ],
+    "distanceMax": 1.485,
+    "distanceMaxAt": [
+      1112.8,
+      628.5
+    ],
+    "peak12": 16.828,
+    "peak12At": [
+      949.0,
+      671.5
+    ],
+    "approachCurvatureJump": 3.4e-05
+  },
+  "JT": {
+    "intervals": 6,
+    "samples": 2647,
+    "midsections": 2630,
+    "driftP95": 0.126,
+    "maxDrift": 0.719,
+    "maxDriftAt": [
+      853.5,
+      1091.1
+    ],
+    "distanceMax": 0.696,
+    "distanceMaxAt": [
+      483.5,
+      1161.5
+    ],
+    "peak12": 9.076,
+    "peak12At": [
+      851.4,
+      1094.2
+    ],
+    "approachCurvatureJump": 6.6e-05
+  },
+  "BT": {
+    "intervals": 8,
+    "samples": 3686,
+    "midsections": 3644,
+    "driftP95": 0.099,
+    "maxDrift": 0.288,
+    "maxDriftAt": [
+      99.6,
+      68.3
+    ],
+    "distanceMax": 0.698,
+    "distanceMaxAt": [
+      175.5,
+      138.5
+    ],
+    "peak12": 5.633,
+    "peak12At": [
+      402.4,
+      564.7
+    ]
+  },
+  "YG": {
+    "intervals": 14,
+    "samples": 1298,
+    "midsections": 1185,
+    "driftP95": 0.215,
+    "maxDrift": 0.459,
+    "maxDriftAt": [
+      386.7,
+      861.3
+    ],
+    "distanceMax": 0.695,
+    "distanceMaxAt": [
+      355.5,
+      804.5
+    ],
+    "peak12": 18.571,
+    "peak12At": [
+      388.8,
+      863.6
+    ]
+  }
+}

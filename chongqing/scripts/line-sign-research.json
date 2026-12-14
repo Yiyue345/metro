@@ -1,0 +1,200 @@
+{
+  "standard": "https://zfcxjw.cq.gov.cn/zwxx_166/gsgg/202411/t20241122_13824980.html",
+  "basis": "DBJ50/T-274-2024 自 2025-02-01 施行。公告用于确认现行版本，不是矢量素材来源。以下均为据公开示例与实拍绘制的导向牌，非运营方源文件。",
+  "guide": "https://www.csgpc.org/ueditor/php/upload/file/20250725/1753413466964579.pdf#page=10",
+  "guideNote": "中国测绘学会网站所载团体标准草案，第 10 页图 1 所引的重庆线路示例（2024-09-27 版色卡）。取其制式图形、色条、线号、中文和英文层次；并非 DBJ50/T-274-2024 正文。图例早于新版正式实施，不能拿其中的旧璧铜紫、江跳浅蓝替代新版色值。",
+  "operatingMap": "https://jtj.cq.gov.cn/zwgk_240/zfxxgkml/gggs/tzgg/202503/W020250305556609678968.pdf#page=1",
+  "mapKey": "交通运输委线网图和礼学路站实拍中的圆形端点是地图标注，并非这里采用的换乘导向牌。",
+  "networkPhoto": "https://www.jrcq.cn/news/110/2026-11-12/82694.html",
+  "photos": {
+    "loop56": "https://www.chinaxiantour.com/media/2026/03/metro-sign.webp",
+    "cqEast": "https://www.chinadiscovery.com/assets/images/chongqing/transportation/chongqing-east-railway-station/2.jpg",
+    "jt": "https://x0.ifengimg.com/ucms/2022_32/2E52D958BF77A4BB9BDF1013EF039E541C59F4D8_size50_w480_h590.jpg",
+    "bt": "https://imagecdn.cqliving.com/images/10/img/12927db014d548a8811a0222ef03d5ab.jpg",
+    "yg": "https://portuguese.people.com.cn/NMediaFile/2021/0419/FOREIGN202104191549000552464077384.jpg"
+  },
+  "paletteReference": "https://github.com/railmapgen/rmg-palette/issues/1591",
+  "paletteNote": "对照新版公共调色板的转录值和运营图，江跳、璧铜和 15 号线均用 2935 C。RGB 是网页显示近似，并非从照片取色。线路轨迹颜色由示意图另行管理。",
+  "artwork": "三种制式图形、色条和大数字按图例手绘；中文与英文采用 Noto Sans SC 字形轮廓。保留白底深色字的乘车标志，不复制不同安装位置的箭头、站名、出口信息或背景。示例按线路逐项比对；实拍为样式交叉验证，非逐站全覆盖。",
+  "lines": [
+    {
+      "id": "Loop",
+      "name": "环线",
+      "english": "Loop Line",
+      "pictogram": "地铁",
+      "srgb": "#F2A900",
+      "sha256": "7f62b5c71729a8561a22f0152b38b7e47b54793ffd0e60a700019dcefd89af6c",
+      "pantone": "130 C",
+      "crosscheck": [
+        "loop56"
+      ]
+    },
+    {
+      "id": "1",
+      "name": "1号线",
+      "english": "Line 1",
+      "pictogram": "地铁",
+      "srgb": "#E4002B",
+      "sha256": "5b588206081b79a18f8fc83501376458ab0b177608ce15af62991a58fe3353ae",
+      "pantone": "185 C"
+    },
+    {
+      "id": "2",
+      "name": "2号线",
+      "english": "Line 2",
+      "pictogram": "单轨",
+      "srgb": "#007A33",
+      "sha256": "82da9f02e782e397ff0d3413bb2f2afa529013153eaa4d0458cfad17be0c9fae",
+      "pantone": "356 C"
+    },
+    {
+      "id": "3",
+      "name": "3号线",
+      "english": "Line 3",
+      "pictogram": "单轨",
+      "srgb": "#003DA5",
+      "sha256": "803f8ae3c105a13fc70334c9c6b267e7f06846ca5116a2dd4f5db16cfd8e9bdb",
+      "pantone": "293 C"
+    },
+    {
+      "id": "3A",
+      "name": "空港线",
+      "english": "Konggang Line",
+      "pictogram": "单轨",
+      "srgb": "#003DA5",
+      "sha256": "1cf262ecc1d17acc0142fa61884c6fef278d90180f7290ad03aee574a7202ad5",
+      "pantone": "293 C"
+    },
+    {
+      "id": "4",
+      "name": "4号线",
+      "english": "Line 4",
+      "pictogram": "地铁",
+      "srgb": "#DC8633",
+      "sha256": "5af8d403f9eae1af16c045cbbfa8b7ae526613d67252d39db8fa59ab8057796c",
+      "pantone": "7413 C"
+    },
+    {
+      "id": "5",
+      "name": "5号线",
+      "english": "Line 5",
+      "pictogram": "地铁",
+      "srgb": "#00A3E0",
+      "sha256": "31632c75c624ea0d51a7f7954477f6a5ee578e2cc95bf2a9a5f541f5a9d352f0",
+      "pantone": "299 C",
+      "crosscheck": [
+        "loop56"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "6号线",
+      "english": "Line 6",
+      "pictogram": "地铁",
+      "srgb": "#F67599",
+      "sha256": "8074b4acb205cb690acca77a512e1ae487d599e46f5abe22f5f4897ec3029811",
+      "pantone": "190 C",
+      "crosscheck": [
+        "loop56",
+        "cqEast"
+      ]
+    },
+    {
+      "id": "6E",
+      "name": "6号线",
+      "english": "Line 6",
+      "pictogram": "地铁",
+      "srgb": "#F67599",
+      "sha256": "8074b4acb205cb690acca77a512e1ae487d599e46f5abe22f5f4897ec3029811",
+      "pantone": "190 C",
+      "crosscheck": [
+        "cqEast"
+      ],
+      "note": "重庆东站段属于 6 号线，图形与 6 完全一致。交路说明由界面文字表达。"
+    },
+    {
+      "id": "GB",
+      "name": "国博线",
+      "english": "International EXPO Line",
+      "pictogram": "地铁",
+      "srgb": "#F67599",
+      "sha256": "78543f8539decb477b3ddc6f0c6f653327b86993e516622c7e3be24d250326a2",
+      "pantone": "190 C"
+    },
+    {
+      "id": "9",
+      "name": "9号线",
+      "english": "Line 9",
+      "pictogram": "地铁",
+      "srgb": "#862041",
+      "sha256": "9918e37f15fcaf5d92dd0982196a4c14afcf4f1f641ed873d8e13e4d398d4c2f",
+      "pantone": "208 C"
+    },
+    {
+      "id": "10",
+      "name": "10号线",
+      "english": "Line 10",
+      "pictogram": "地铁",
+      "srgb": "#5F249F",
+      "sha256": "29d764e9c7543cc12e8396800f8d2701394f6d9c8dbe7368596a382f944ed868",
+      "pantone": "267 C"
+    },
+    {
+      "id": "15",
+      "name": "15号线",
+      "english": "Line 15",
+      "pictogram": "地铁",
+      "srgb": "#0057B7",
+      "sha256": "f50e9434c83f5fb037451e089fa097be34372b06124239cd4b1d080e0bfee726",
+      "pantone": "2935 C"
+    },
+    {
+      "id": "18",
+      "name": "18号线",
+      "english": "Line 18",
+      "pictogram": "地铁",
+      "srgb": "#2CD5C4",
+      "sha256": "7502c3f262e4416b0c5a0a3f9c7ab8154a1a35b82aa442d8869cf1baa45d01cf",
+      "pantone": "3255 C"
+    },
+    {
+      "id": "JT",
+      "name": "江跳线",
+      "english": "Jiangtiao Line",
+      "pictogram": "市郊铁路",
+      "srgb": "#0057B7",
+      "sha256": "75aa7f85aead66f84455c06f4551c910d80ec2ae16b072b5e7ddfc6bd554a7b4",
+      "pantone": "2935 C",
+      "crosscheck": [
+        "jt"
+      ],
+      "note": "实拍有箭头、乘车字样和单独排列的列车图形，本项目采用识别色图例中的紧凑式。"
+    },
+    {
+      "id": "BT",
+      "name": "璧铜线",
+      "english": "Bitong Line",
+      "pictogram": "市郊铁路",
+      "srgb": "#0057B7",
+      "sha256": "46e84afd6dcf2e44a9991cdb6fee801f293639da5c02f14d43c4736a60be8fef",
+      "pantone": "2935 C",
+      "crosscheck": [
+        "bt"
+      ],
+      "note": "车内实拍仅佐证蓝色及线路名称。制式图形和字级来自图例。"
+    },
+    {
+      "id": "YG",
+      "name": "璧山云巴",
+      "english": "SkyShuttle",
+      "pictogram": "云巴",
+      "srgb": "#5084a5",
+      "sha256": "13ebdc002d0815d5aab754d9d3f3ffb928cadbb39d2240d2bc3e6851e109db04",
+      "crosscheck": [
+        "yg"
+      ],
+      "note": "云巴不在上述图例中。按车辆侧面特征和站点服务名称绘制网站辨识图，色条取自参考图的蓝灰色系；未核实运营方的独立线徽。",
+      "source": "https://www.bishan.gov.cn/sy_241/ywdt/202406/t20240603_13257722_wap.html"
+    }
+  ]
+}

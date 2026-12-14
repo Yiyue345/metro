@@ -30,8 +30,23 @@ export interface TransportTransfer {
   destination: string; access: 'direct' | 'walk' | 'shuttle';
   railways?: string[];
 }
+export interface MetroExpressDiagram {
+  paths: string[];
+  lines: string[];
+  stops: string[];
+  passes: string[];
+  markers?: Record<string, { x: number; y: number }>;
+  pathLines?: string[][];
+  dashLengths?: number[];
+}
+export type OverviewPadding = { top: number; right: number; bottom: number; left: number };
 export interface MetroCityDataset {
-  city: { id: string; name: string; assetBase: string; center: [number, number]; geographicBounds: [[number, number], [number, number]] };
+  express?: MetroExpressDiagram;
+  city: {
+    id: string; name: string; assetBase: string; center: [number, number];
+    geographicBounds: [[number, number], [number, number]];
+    overviewPadding?: { desktop: OverviewPadding; mobile: OverviewPadding };
+  };
   mapMeta: { width: number; height: number };
   stations: MetroStation[]; plannedStations: MetroStation[];
   lines: { id: string; name: string; color: string }[];

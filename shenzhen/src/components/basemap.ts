@@ -216,6 +216,11 @@ interface MapHooks {
   isSwitching(): boolean;
 }
 
+export function overviewPadding(city: MetroPayload['city']) {
+  const mobile = window.matchMedia('(max-width: 600px)').matches;
+  return city.overviewPadding?.[mobile ? 'mobile' : 'desktop'];
+}
+
 export function createBasemap(
   workspace: HTMLElement, container: HTMLElement, status: HTMLElement, data: MetroPayload,
   coordinates: Record<string, Coordinate>, signal: AbortSignal, hooks: MapHooks,
@@ -281,7 +286,7 @@ export function createBasemap(
     } else {
       const topPadding = window.matchMedia('(max-width: 600px)').matches ? 80 : 96;
       const camera = overviewBounds && map.cameraForBounds(overviewBounds, {
-        padding: { top: topPadding, right: 40, bottom: 44, left: 40 }, maxZoom: 12,
+        padding: overviewPadding(city) ?? { top: topPadding, right: 40, bottom: 44, left: 40 }, maxZoom: 12,
       });
       if (camera) map.jumpTo(camera);
       else if (!overviewBounds) map.jumpTo({ center: city.center, zoom: 11 });

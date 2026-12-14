@@ -92,9 +92,9 @@ export function createMapOverlay(
         });
         markers.set(station.id, { element, lines: station.lines });
       });
-      main.querySelectorAll<SVGGElement>('[data-route], [data-label]').forEach(element => {
-        const { route, label } = element.dataset;
-        lineGroups.push({ element, lines: route ? [route] : stationById.get(label ?? '')?.lines ?? [] });
+      main.querySelectorAll<SVGGElement>('[data-route], [data-label], [data-express-route]').forEach(element => {
+        const { route, label, expressRoute } = element.dataset;
+        lineGroups.push({ element, lines: expressRoute ? expressRoute.split(' ') : route ? [route] : stationById.get(label ?? '')?.lines ?? [] });
       });
       updateMarkers();
       updateLines();

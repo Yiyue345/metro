@@ -2,7 +2,8 @@ import type { CameraOptions, Map as MapLibreMap } from 'maplibre-gl';
 import { cities } from '../data/cities.mjs';
 import { registerDiagram } from '../data/map-registration.mjs';
 import { networkBounds } from '../data/neighbor-navigation.mjs';
-import { setMapHandlers } from './basemap';
+import { overviewPadding, setMapHandlers } from './basemap';
+import type { OverviewPadding } from '../data/metro-city';
 import { cityListener, type MetroPayload } from './map-dom';
 import { boundsCenter } from './neighbor-controls';
 
@@ -22,9 +23,9 @@ export function readCityPayload(page: Document): MetroPayload {
 
 type Bounds = MetroPayload['city']['geographicBounds'];
 
-async function destinationCamera(map: MapLibreMap, bounds: Bounds, limits: Bounds, maxZoom: number, fallback: [number, number]): Promise<CameraOptions> {
+async function destinationCamera(map: MapLibreMap, bounds: Bounds, limits: Bounds, maxZoom: number, fallback: [number, number], padding: OverviewPadding | number = 40): Promise<CameraOptions> {
   const { LngLat, LngLatBounds } = await import('maplibre-gl');
-  const camera = map.cameraForBounds(bounds, { padding: 40, maxZoom: Math.min(12, maxZoom) });
+  const camera = map.cameraForBounds(bounds, { padding, maxZoom: Math.min(12, maxZoom) });
   // Constrain a clone to the destination without moving the live map.
   const transform = map.transform.clone();
   transform.setMinZoom(0);
@@ -38,7 +39,7 @@ async function destinationCamera(map: MapLibreMap, bounds: Bounds, limits: Bound
 function flightCamera(map: MapLibreMap, target: MetroPayload) {
   const registered = registerDiagram(target.stations, target.coordinates, target.meta.width, target.diagramRegistration);
   const bounds = networkBounds(Object.values(registered.stationCoordinates));
-  return destinationCamera(map, bounds, target.city.geographicBounds, target.basemap.maxZoom, target.city.center);
+  return destinationCamera(map, bounds, target.city.geographicBounds, target.basemap.maxZoom, target.city.center, overviewPadding(target.city));
 }
 
 function flyToCity(map: MapLibreMap, camera: CameraOptions, maxZoom: number, signal: AbortSignal) {

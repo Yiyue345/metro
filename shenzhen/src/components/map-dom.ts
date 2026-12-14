@@ -6,9 +6,10 @@ export type MetroPayload = Pick<MetroCityDataset,
   | 'connectedStationNames' | 'throughServices' | 'diagramRegistration' | 'externalLinesByStation'
   | 'lines' | 'visitedStations' | 'coordinates'> & {
   stations: (MetroStation & { englishName: string })[];
-  lineBadgeSizes: Record<string, { width: number; height: number }>;
+  lineBadgeSizes: Record<string, { width: number; height: number; caption?: string }>;
   meta: MetroCityDataset['mapMeta'];
   neighbors: NeighborCity[];
+  express?: { stops: string[]; passes: string[] };
 };
 
 declare global {

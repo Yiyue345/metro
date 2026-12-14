@@ -1,0 +1,144 @@
+{
+  "重庆北站南广场": [
+    {
+      "mode": "rail",
+      "destination": "重庆北站",
+      "access": "direct",
+      "railways": [
+        "渝怀铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "重庆北站",
+      "access": "direct",
+      "railways": [
+        "郑渝高速铁路"
+      ]
+    }
+  ],
+  "重庆北站北广场": [
+    {
+      "mode": "rail",
+      "destination": "重庆北站",
+      "access": "direct",
+      "railways": [
+        "渝怀铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "重庆北站",
+      "access": "direct",
+      "railways": [
+        "郑渝高速铁路"
+      ]
+    }
+  ],
+  "重庆西站": [
+    {
+      "mode": "rail",
+      "destination": "重庆西站",
+      "access": "direct",
+      "railways": [
+        "渝贵铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "重庆西站",
+      "access": "direct",
+      "railways": [
+        "渝昆高速铁路"
+      ]
+    }
+  ],
+  "重庆东站": [
+    {
+      "mode": "rail",
+      "destination": "重庆东站",
+      "access": "direct",
+      "railways": [
+        "重庆铁路枢纽东环线"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "重庆东站",
+      "access": "direct",
+      "railways": [
+        "渝厦高速铁路"
+      ]
+    }
+  ],
+  "沙坪坝": [
+    {
+      "mode": "highSpeedRail",
+      "destination": "沙坪坝站",
+      "access": "direct",
+      "railways": [
+        "成渝高速铁路"
+      ]
+    }
+  ],
+  "江津高铁": [
+    {
+      "mode": "highSpeedRail",
+      "destination": "江津北站",
+      "access": "direct",
+      "railways": [
+        "渝昆高速铁路"
+      ]
+    }
+  ],
+  "复盛": [
+    {
+      "mode": "rail",
+      "destination": "复盛站",
+      "access": "walk",
+      "railways": [
+        "渝利铁路"
+      ]
+    },
+    {
+      "mode": "highSpeedRail",
+      "destination": "复盛站",
+      "access": "walk",
+      "railways": [
+        "渝万城际铁路"
+      ]
+    }
+  ],
+  "成渝高铁站": [
+    {
+      "mode": "highSpeedRail",
+      "destination": "璧山站",
+      "access": "walk",
+      "railways": [
+        "成渝高速铁路"
+      ]
+    }
+  ],
+  "江北机场T3航站楼": [
+    {
+      "mode": "rail",
+      "destination": "江北机场站",
+      "access": "direct",
+      "railways": [
+        "重庆铁路枢纽东环线"
+      ]
+    },
+    {
+      "mode": "airport",
+      "destination": "重庆江北国际机场",
+      "access": "direct"
+    }
+  ],
+  "江北机场T2航站楼": [
+    {
+      "mode": "airport",
+      "destination": "重庆江北国际机场",
+      "access": "direct"
+    }
+  ]
+}

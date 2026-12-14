@@ -1,0 +1,13 @@
+---
+import type { MetroExpressDiagram } from '../data/metro-city';
+interface Props { express: MetroExpressDiagram }
+const { express } = Astro.props;
+---
+{express.paths.map((path, index) => {
+  const services = express.pathLines?.[index] ?? express.lines;
+  const length = express.dashLengths?.[index];
+  return <g class="metro-route express-diagram" data-express-route={services.join(' ')} aria-hidden="true">
+    <path d={path} class="express-casing" />
+    <path d={path} class="express-track" pathLength={length} stroke-dashoffset={length ? 2.5 : undefined} />
+  </g>;
+})}

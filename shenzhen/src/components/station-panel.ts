@@ -13,6 +13,8 @@ export function createStationPanel(
   const stationById = new Map(stations.map(station => [station.id, station]));
   const lineById = new Map(lines.map(line => [line.id, line]));
   const visited = new Set(data.visitedStations);
+  const expressStops = new Set(data.express?.stops);
+  const expressPasses = new Set(data.express?.passes);
   const search = requireElement<HTMLInputElement>(workspace, '#station-search');
   const searchClear = requireElement<HTMLButtonElement>(workspace, '#search-clear');
   const searchShortcut = requireElement<HTMLElement>(workspace, '#search-shortcut');
@@ -111,7 +113,15 @@ export function createStationPanel(
       const badgeSize = data.lineBadgeSizes[lineId];
       image.width = badgeSize.width;
       image.height = badgeSize.height;
-      return image;
+      if (!badgeSize.caption) return image;
+      const sign = document.createElement('span');
+      sign.className = 'station-line-sign';
+      const caption = document.createElement('span');
+      caption.className = 'line-sign-caption';
+      caption.setAttribute('aria-hidden', 'true');
+      caption.textContent = badgeSize.caption;
+      sign.append(image, caption);
+      return sign;
     }), ...(externalLinesByStation[id] ?? []).map(line => {
       const image = document.createElement('img');
       image.className = 'line-badge';
@@ -121,6 +131,13 @@ export function createStationPanel(
       image.height = 100;
       return image;
     }));
+
+    if (expressStops.has(id) || expressPasses.has(id)) {
+      const service = document.createElement('span');
+      service.className = 'station-express';
+      service.textContent = expressStops.has(id) ? '直快列车停靠' : '直快列车经过，不停靠';
+      tags.append(service);
+    }
 
     const destinations = [...new Set([
       ...(transportTransfers[id] ?? []).map(transfer =>

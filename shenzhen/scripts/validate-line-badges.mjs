@@ -5,7 +5,7 @@ import { lineBadgeSize } from '../src/data/line-badge-size.mjs';
 
 let total = 0;
 const artworkColors = JSON.parse(readFileSync(new URL('../src/data/line-badge-colors.json', import.meta.url), 'utf8'));
-for (const city of ['beijing', 'dalian', 'dongguan', 'guiyang', 'nanning', 'kunming', 'hangzhou', 'shaoxing', 'chengdu', 'shenyang', 'tianjin', 'wuhan']) {
+for (const city of ['beijing', 'dalian', 'dongguan', 'guiyang', 'nanning', 'kunming', 'hangzhou', 'shaoxing', 'chengdu', 'chongqing', 'shenyang', 'tianjin', 'wuhan']) {
   const directory = new URL(`../../${city}/`, import.meta.url);
   const colors = JSON.parse(readFileSync(new URL('data/line-colors.json', directory), 'utf8'));
   for (const id of Object.keys(colors)) {

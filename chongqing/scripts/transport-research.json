@@ -1,0 +1,223 @@
+{
+  "asOf": "2026-12-14",
+  "scope": "重庆 2026.12 运营版。线路、分支、预计开通站、直快保留不同层；不重复计算通过站。接驳只记录代表性已接入铁路，非全部车次。",
+  "coverage": [
+    {
+      "note": "15号线 井口至两江影视城 18站已于11月12日投运。15条线路、358站次：本图17路径减3A、6E两条同编号支线；支线分岔点只计一次。",
+      "sources": [
+        "https://cq.people.com.cn/n2/2026/1112/c367697-41749061.html",
+        "https://www.mot.gov.cn/xinwen/tupianxinwen/202611/t20261117_4227887.html"
+      ]
+    },
+    {
+      "note": "4号线西延至石马河立交。顺水寺公园暂缓开通，保留灰站和灰段。大石坝作为同名换乘枢纽处理。",
+      "sources": [
+        "https://zfcxjw.cq.gov.cn/zwxx_166/bmdt/bmdt_23631/202602/t20260210_15410795.html"
+      ]
+    },
+    {
+      "note": "璧铜线9站建成、8站办理客运；河边与大路间的青龙湖不列入到访分母。璧山与1号线站内换乘，与云巴1号地铁站站外衔接。",
+      "sources": [
+        "https://www.cq.gov.cn/ywdt/bmts/202501/t20250102_14041929.html",
+        "https://www.cqnews.net/1/detail/1323684575725752320/web/content_1323684575725752320.html",
+        "https://www.bishan.gov.cn/sy_241/ywdt/202406/t20240603_13257722_wap.html"
+      ]
+    },
+    {
+      "note": "10号线南坪 12 月 9 日起列车调试临停，不办理上下车，不合并为3号线已运营换乘；9号线新桥等参考图范围外未运营延伸不加。",
+      "sources": [
+        "https://weibo.com/2/detail/5373926729320453"
+      ]
+    },
+    {
+      "note": "碧津至举人坝单独运行，国博线以礼嘉为端点，刘家坪至重庆东站尚无贯通条件；不因分支同色而作贯通筛选。5号线江跳线有部分贯通班次，与4环5直快系不同服务。",
+      "sources": [
+        "https://wap.cqcb.com/newsDetail?id=4245028",
+        "https://cq.gov.cn/ywdt/bmts/202605/t20260520_15691061.html",
+        "https://www.cqrb.cn/quxiantoutiao/2026-04-28/2651030_pc.html",
+        "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202608/t20260807_15905973.html"
+      ]
+    },
+    {
+      "note": "直快 4→环→5 两次跨线，双向停靠同一组12站。4号线增设港城站后合计29站、17越站，非2021年的16越站。10号线快速另属单线服务，不照搬三线直快标注。",
+      "sources": [
+        "https://www.cq.gov.cn/zwgk/zfxxgkml/hygq/202112/t20211229_10251886.html",
+        "https://www.cq.gov.cn/ywdt/bmts/202310/t20231007_12402445.html",
+        "https://app.cqrb.cn/economic/2024-02-16/1888381_pc.html",
+        "https://www.cq.gov.cn/zwgk/zfxxgkml/hygq/202606/t20260604_15729602.html"
+      ]
+    },
+    {
+      "note": "云巴15站按用户图中独立蓝灰细线保留。其余按高德原名，仅对南坪的独立调试站位使用带后缀 ID。站序独立记录于 station-order.json，实际坐标与来源见 roster-meta.json。",
+      "sources": [
+        "https://www.cq.gov.cn/ywdt/tpxw/202104/t20210416_9183518.html",
+        "https://metro.jamesthang.com/zh-hans/chongqing-metro/",
+        "https://dwxcbwlgzb.swu.edu.cn/info/1028/3316.htm"
+      ]
+    }
+  ],
+  "operators": {
+    "metro": {
+      "lines": [
+        "1",
+        "2",
+        "3",
+        "3A",
+        "5",
+        "6",
+        "6E",
+        "9",
+        "10",
+        "15",
+        "GB",
+        "Loop"
+      ],
+      "note": "重庆轨道交通运营有限公司，非原轨道集团旧名。按2026市交通运输委公开的城市轨道运营主体及15号线安全预评估参会运营方归类。官网SVG仅保留绿色图形，不带右侧中英文。",
+      "sources": [
+        "https://jtysw.cq.gov.cn/zwgk_240/zfxxgkml/ggqsydwxx/202602/t20260205_15385585.html",
+        "https://gzw.cq.gov.cn/gqdj/202504/t20250430_14573417_wap.html",
+        "https://jtysw.cq.gov.cn/sy_240/bmdt/202608/t20260819_15951204.html"
+      ],
+      "logo": "https://www.cqmetro.cn/common/images/greenLOGO.svg"
+    },
+    "four": {
+      "lines": [
+        "4"
+      ],
+      "note": "重庆轨道四号线建设运营有限公司；图形为出资牵头方中国中铁，不冒称项目公司原标。",
+      "sources": [
+        "https://jtysw.cq.gov.cn/zwgk_240/zfxxgkml/ggqsydwxx/202602/t20260205_15385585.html",
+        "https://cq.bendibao.com/job/20261126/169257.shtm",
+        "https://cq.bendibao.com/traffic/2025125/159902.shtm"
+      ],
+      "logo": "guiyang/public/operators/crec.png"
+    },
+    "eighteen": {
+      "lines": [
+        "18"
+      ],
+      "note": "重庆轨道十八号线建设运营有限公司；图形为联合体牵头方中国铁建。",
+      "sources": [
+        "https://jtysw.cq.gov.cn/zwgk_240/zfxxgkml/ggqsydwxx/202602/t20260205_15385585.html",
+        "https://www.ctjx.net/html/27/content/22/08/4040.shtml"
+      ],
+      "logo": "guiyang/public/operators/crcc.png"
+    },
+    "jt": {
+      "lines": [
+        "JT"
+      ],
+      "note": "实际运营管理公司与江跳线建设主体不同；采用所属重庆交通开投集团图形。",
+      "sources": [
+        "https://gzw.cq.gov.cn/gqzp/202407/t20240702_13339392.html",
+        "https://www.cqrailway.com/contents/62/8280.html",
+        "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-04-30/245126_20260430_YTE4.pdf#page=122"
+      ],
+      "logo": "https://www.cqjtkt.cn/pcassets/imgs/logo.png"
+    },
+    "bt": {
+      "lines": [
+        "BT"
+      ],
+      "note": "璧铜线委托运营方，非渝西快线项目业主。采用所属重庆交通开投集团图形。",
+      "sources": [
+        "https://gzw.cq.gov.cn/gqzp/202409/t20240911_13618787.html",
+        "https://www.cqstl.gov.cn/bm/qjtj_71111/zwgk_70831/fdzdgknr_70834/qtfdxx_455105/qtgknr/202507/t20250703_14775764.html",
+        "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-04-30/245126_20260430_YTE4.pdf#page=122"
+      ],
+      "logo": "https://www.cqjtkt.cn/pcassets/imgs/logo.png"
+    },
+    "yg": {
+      "lines": [
+        "YG"
+      ],
+      "note": "运营方是重庆云巴轨道交通运营管理有限公司；按上市公司披露的股权结构使用比亚迪集团图形，而非由列车制造商推断。",
+      "sources": [
+        "https://www.cqgyzy.edu.cn/index.php?a=show&c=index&catid=86&id=15158&m=content",
+        "https://static.cninfo.com.cn/finalpage/2022-03-30/1212730511.PDF#page=5",
+        "https://std.samr.gov.cn/db/search/stdDBDetailedCNF?id=48DD6E85EDBE83E3E06397BE0A0A7CD9"
+      ],
+      "logo": "https://www.bydglobal.com/material/group-official-website/common/logo.png"
+    }
+  },
+  "connections": [
+    {
+      "stations": [
+        "重庆北站北广场",
+        "重庆北站南广场"
+      ],
+      "note": "同一国铁客站两处轨道站，均接渝怀铁路、郑渝高铁。",
+      "sources": [
+        "https://www.cq.gov.cn/zt/cyscjjq/xtfz/xdjcsswl/202512/t20251223_15265422.html"
+      ]
+    },
+    {
+      "stations": [
+        "重庆西站"
+      ],
+      "note": "既有渝贵铁路客货共线及渝昆高铁。",
+      "sources": [
+        "https://www.cq.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdxm/dtxx/202404/t20240421_13146401.html",
+        "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202608/t20260807_15905973.html"
+      ]
+    },
+    {
+      "stations": [
+        "重庆东站"
+      ],
+      "note": "重庆东站渝厦高铁场与既有铁路枢纽东环场。",
+      "sources": [
+        "https://jkq.cq.gov.cn/zwxx/jkdt/202506/t20250627_14753611_wap.html",
+        "https://jtj.cq.gov.cn/sy_240/bmdt/202505/t20250516_14628318.html"
+      ]
+    },
+    {
+      "stations": [
+        "沙坪坝",
+        "成渝高铁站"
+      ],
+      "note": "成渝高速铁路沙坪坝站及璧山站，后者经站前广场接云巴，区别于轨道1号线璧山站。",
+      "sources": [
+        "https://cq.people.com.cn/n2/2022/0930/c367668-40146142.html",
+        "https://www.cq.gov.cn/ywdt/tpxw/202104/t20210416_9183518.html"
+      ]
+    },
+    {
+      "stations": [
+        "复盛"
+      ],
+      "note": "渝利铁路与渝万城际共站；15号线已开，换乘保守标出站步行。",
+      "sources": [
+        "https://www.ndrc.gov.cn/xwdt/ztzl/xxczhjs/ghzc/202202/P020220228617374100630.pdf#page=24",
+        "https://www.cq.xinhuanet.com.cn/20261113/e46594c1995846ee812e1cd68304e678/c.html"
+      ]
+    },
+    {
+      "stations": [
+        "江津高铁"
+      ],
+      "note": "通道连接渝昆高铁江津北站。",
+      "sources": [
+        "https://www.cq.gov.cn/zwgk/zfxxgkml/zdlyxxgk/jt/jtzx/202608/t20260807_15905973.html"
+      ]
+    },
+    {
+      "stations": [
+        "江北机场T3航站楼",
+        "江北机场T2航站楼"
+      ],
+      "note": "两站均服务江北国际机场。东环铁路江北机场站位于T3，铁路仅在T3标示。",
+      "sources": [
+        "https://www.cqa.cn/jtzn/25/",
+        "https://jtj.cq.gov.cn/sy_240/jdtp/202301/t20230103_11443884.html",
+        "https://wap.cq.gov.cn/ywdt/bmts/202410/t20241012_13701929.html"
+      ]
+    }
+  ],
+  "exclusions": [
+    {
+      "note": "重庆站（菜园坝）在改建，不在两路口添加铁路接驳。",
+      "source": "https://zfcxjw.cq.gov.cn/cqcjdag/csjy/202607/t20260731_15878559.html"
+    }
+  ]
+}

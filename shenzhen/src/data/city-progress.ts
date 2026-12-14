@@ -1,6 +1,7 @@
 import { shenzhenDataset, type MetroCityDataset } from './metro-city';
 import { beijingDataset } from './beijing-city';
 import { chengduDataset } from './chengdu-city';
+import { chongqingDataset } from './chongqing-city';
 import { dalianDataset } from './dalian-city';
 import { dongguanDataset } from './dongguan-city';
 import { guiyangDataset } from './guiyang-city';
@@ -24,6 +25,7 @@ const allDatasets: MetroCityDataset[] = [
   shenzhenDataset,
   beijingDataset,
   chengduDataset,
+  chongqingDataset,
   dalianDataset,
   dongguanDataset,
   guiyangDataset,

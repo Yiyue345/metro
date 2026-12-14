@@ -4,7 +4,7 @@ import sharp from 'sharp';
 
 // Sample the artwork, since sign palettes can differ from schematic route colors.
 const result = {};
-for (const city of ['shenzhen', 'beijing', 'chengdu', 'dalian', 'dongguan', 'guiyang', 'hangzhou', 'kunming', 'nanning', 'shaoxing', 'shenyang', 'tianjin', 'wuhan']) {
+for (const city of ['shenzhen', 'beijing', 'chengdu', 'chongqing', 'dalian', 'dongguan', 'guiyang', 'hangzhou', 'kunming', 'nanning', 'shaoxing', 'shenyang', 'tianjin', 'wuhan']) {
   const base = new URL(`../../${city}/`, import.meta.url);
   const colorsPath = city === 'shenzhen' ? 'src/data/line-colors.json' : 'data/line-colors.json';
   const colors = JSON.parse(readFileSync(new URL(colorsPath, base), 'utf8'));

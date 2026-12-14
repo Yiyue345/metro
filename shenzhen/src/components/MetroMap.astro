@@ -10,6 +10,7 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 interface Props { dataset?: MetroCityDataset }
 const { dataset = shenzhenDataset } = Astro.props;
 const { city, mapMeta, stations, plannedStations, lines, englishNames, visitedStations, coordinates, stationNotes, basemap, operatorsByStation, lineNames, transportTransfers = {}, connectedStationNames, throughServices = [], diagramRegistration, externalLinesByStation = {} } = dataset;
+const { express } = dataset;
 const stationIds = new Set(stations.map(station => station.id));
 validateVisitedStations(visitedStations, stationIds);
 const allStations = [...stations, ...plannedStations];
@@ -24,7 +25,7 @@ const contextDatasets = contextualDatasets(city.id);
 const overlayDatasets = [...neighborDatasets, ...contextDatasets];
 const neighbors = [...neighborDatasets.map(neighbor => neighborCity(neighbor)), ...contextDatasets.map(context => neighborCity(context, false))];
 // Notes remain plain text even when they contain HTML script-closing sequences.
-const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBadgeSizes, meta: mapMeta, visitedStations, coordinates, city, stationNotes, basemap, operatorsByStation, lineNames, neighbors, transportTransfers, connectedStationNames, throughServices, diagramRegistration, externalLinesByStation }).replace(/</g, '\\u003c');
+const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBadgeSizes, meta: mapMeta, visitedStations, coordinates, city, stationNotes, basemap, operatorsByStation, lineNames, neighbors, transportTransfers, connectedStationNames, throughServices, diagramRegistration, externalLinesByStation, express: express && { stops: express.stops, passes: express.passes } }).replace(/</g, '\\u003c');
 ---
 <section class="map-workspace" data-map-mode="geographic" aria-label={`${city.name}地铁交互地图`}>
   <template id="metro-diagram-source"><MetroDiagram dataset={dataset} /></template>
@@ -51,10 +52,15 @@ const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBa
         <svg class="chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m5 6 3 3 3-3"/></svg>
       </summary>
       <div class="line-options">
+        {express && <p class="express-map-key">
+          直快列车
+          <span class="express-key-track">经过区段</span>
+          <span><b>直</b>经停站</span>
+        </p>}
         <div class="line-grid" style={`--line-columns: ${lineColumns}`}>
           {lines.map(line => {
             const size = lineBadgeSizes[line.id], ratio = size.width / size.height;
-            return <button class:list={['line-choice', { 'line-choice-wide': ratio > wideBadgeRatio }]} style={`--badge-ratio: ${ratio}; --line-sign-color: ${size.color}`} type="button" data-line={line.id} aria-label={line.name} aria-pressed="false"><span class="line-sign"><img class="line-badge" src={`${city.assetBase}/lines/${line.id}.svg`} alt={line.name} width={size.width} height={size.height} /></span></button>;
+            return <button class:list={['line-choice', { 'line-choice-wide': ratio > wideBadgeRatio }]} style={`--badge-ratio: ${ratio}; --line-sign-color: ${size.color}`} type="button" data-line={line.id} aria-label={line.name} aria-pressed="false"><span class="line-sign"><img class="line-badge" src={`${city.assetBase}/lines/${line.id}.svg`} alt={line.name} width={size.width} height={size.height} />{size.caption && <span class="line-sign-caption" aria-hidden="true">{size.caption}</span>}</span></button>;
           })}
         </div>
       </div>

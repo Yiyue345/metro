@@ -257,6 +257,76 @@
       "sha256": "4e795676406c23607dc21806a28dba8d68b4e121b53b8eec9db00e82c7d52e3d"
     }
   },
+  "chongqing": {
+    "1": {
+      "color": "#e4002b",
+      "sha256": "5b588206081b79a18f8fc83501376458ab0b177608ce15af62991a58fe3353ae"
+    },
+    "2": {
+      "color": "#007a33",
+      "sha256": "82da9f02e782e397ff0d3413bb2f2afa529013153eaa4d0458cfad17be0c9fae"
+    },
+    "3": {
+      "color": "#003da5",
+      "sha256": "803f8ae3c105a13fc70334c9c6b267e7f06846ca5116a2dd4f5db16cfd8e9bdb"
+    },
+    "4": {
+      "color": "#dc8633",
+      "sha256": "5af8d403f9eae1af16c045cbbfa8b7ae526613d67252d39db8fa59ab8057796c"
+    },
+    "5": {
+      "color": "#00a3e0",
+      "sha256": "31632c75c624ea0d51a7f7954477f6a5ee578e2cc95bf2a9a5f541f5a9d352f0"
+    },
+    "6": {
+      "color": "#f67599",
+      "sha256": "8074b4acb205cb690acca77a512e1ae487d599e46f5abe22f5f4897ec3029811"
+    },
+    "9": {
+      "color": "#862041",
+      "sha256": "9918e37f15fcaf5d92dd0982196a4c14afcf4f1f641ed873d8e13e4d398d4c2f"
+    },
+    "10": {
+      "color": "#5f249f",
+      "sha256": "29d764e9c7543cc12e8396800f8d2701394f6d9c8dbe7368596a382f944ed868"
+    },
+    "15": {
+      "color": "#0057b7",
+      "sha256": "f50e9434c83f5fb037451e089fa097be34372b06124239cd4b1d080e0bfee726"
+    },
+    "18": {
+      "color": "#2cd5c4",
+      "sha256": "7502c3f262e4416b0c5a0a3f9c7ab8154a1a35b82aa442d8869cf1baa45d01cf"
+    },
+    "Loop": {
+      "color": "#f2a900",
+      "sha256": "7f62b5c71729a8561a22f0152b38b7e47b54793ffd0e60a700019dcefd89af6c"
+    },
+    "3A": {
+      "color": "#003da5",
+      "sha256": "1cf262ecc1d17acc0142fa61884c6fef278d90180f7290ad03aee574a7202ad5"
+    },
+    "6E": {
+      "color": "#f67599",
+      "sha256": "8074b4acb205cb690acca77a512e1ae487d599e46f5abe22f5f4897ec3029811"
+    },
+    "GB": {
+      "color": "#f67599",
+      "sha256": "78543f8539decb477b3ddc6f0c6f653327b86993e516622c7e3be24d250326a2"
+    },
+    "JT": {
+      "color": "#0057b7",
+      "sha256": "75aa7f85aead66f84455c06f4551c910d80ec2ae16b072b5e7ddfc6bd554a7b4"
+    },
+    "BT": {
+      "color": "#0057b7",
+      "sha256": "46e84afd6dcf2e44a9991cdb6fee801f293639da5c02f14d43c4736a60be8fef"
+    },
+    "YG": {
+      "color": "#5084a5",
+      "sha256": "13ebdc002d0815d5aab754d9d3f3ffb928cadbb39d2240d2bc3e6851e109db04"
+    }
+  },
   "dalian": {
     "1": {
       "color": "#008549",

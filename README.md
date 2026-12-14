@@ -1,11 +1,12 @@
 # 地铁足迹
 
-北京、成都、大连、东莞、贵阳、杭州、昆明、南宁、绍兴、沈阳、深圳、天津与武汉共用一个 Astro 网站，只提供在线地图，通过左上角按城市名拼音排序的城市列表切换。
+北京、成都、重庆、大连、东莞、贵阳、杭州、昆明、南宁、绍兴、沈阳、深圳、天津与武汉共用一个 Astro 网站，只提供在线地图，通过左上角按城市名拼音排序的城市列表切换。
 
 | 城市 | 页面 | 独立数据与资源 |
 | --- | --- | --- |
 | 北京 | `/beijing/` | `beijing/data/`、`beijing/public/` |
 | 成都 | `/chengdu/` | `chengdu/data/`、`chengdu/public/` |
+| 重庆 | `/chongqing/` | `chongqing/data/`、`chongqing/public/` |
 | 大连 | `/dalian/` | `dalian/data/`、`dalian/public/` |
 | 东莞 | `/dongguan/` | `dongguan/data/`、`dongguan/public/` |
 | 贵阳 | `/guiyang/` | `guiyang/data/`、`guiyang/public/` |

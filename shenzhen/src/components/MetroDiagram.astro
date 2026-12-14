@@ -2,13 +2,16 @@
 import type { MetroCityDataset, StationSymbolGeometry } from '../data/metro-city';
 import StationSymbol from './StationSymbol.astro';
 import JoinedStationSymbol from './JoinedStationSymbol.astro';
+import ExpressTracks from './ExpressTracks.astro';
 import TransportBadge from './TransportBadge.astro';
 import BorderCrossings from './BorderCrossings.astro';
 import type { BorderCrossing } from '../data/hongkong-context';
 import { transportModeLabels, transportAccessLabels, validateTransportTransfers } from '../data/transport-transfers.mjs';
 interface Props { dataset: MetroCityDataset; neighbor?: boolean; omitStations?: Set<string>; crossings?: BorderCrossing[] }
 const { dataset, neighbor = false, omitStations = new Set<string>(), crossings = [] } = Astro.props;
-const { city, mapMeta, stations, plannedStations, lines, symbols, routes, labels, englishNames } = dataset;
+const { city, mapMeta, stations, plannedStations, lines, symbols, routes, labels, englishNames, express } = dataset;
+const expressStops = new Set(express?.stops);
+const expressPasses = new Set(express?.passes);
 const allStations = [...stations, ...plannedStations].filter(station => !omitStations.has(station.id));
 const plannedById = new Map(plannedStations.map(station => [station.id, station]));
 const colors = new Map(lines.map(line => [line.id, line.color]));
@@ -29,12 +32,16 @@ function englishLines(name: string, maxLength = 24) {
   <g class="vector-layer routes-layer" aria-hidden="true">
     {routes.map(route => <g class="metro-route" data-route={route.id} stroke={route.color} stroke-width={route.width} fill="none">{route.paths.map(path => <path d={path} />)}{route.branchPaths?.map(path => <path d={path} />)}{route.terminalMarkers?.map(marker => <circle cx={marker.x} cy={marker.y} r={marker.radius} fill={route.color} stroke="#fff" stroke-width="1.8" />)}{route.inactivePaths?.map(path => <path d={path} stroke="#b6b6b6" />)}</g>)}
   </g>
+  {express && <ExpressTracks express={express} />}
   <g id={neighbor ? `${idPrefix}-stations` : 'geographic-station-hotspots'}>
     {allStations.map((station, index) => {
       const geometry: StationSymbolGeometry = (plannedById.get(station.id)?.symbol ?? symbols[station.id]) ?? { parts: [{ x: station.x, y: station.y, width: 10, height: 10, angle: 0, lines: station.lines, transfer: station.lines.length > 1 }] };
       const connections = (transfers[station.id] ?? []).map(transfer => `${transportModeLabels[transfer.mode]}：${transfer.destination}（${transportAccessLabels[transfer.access]}）`).join('；');
       const stationName = station.name.endsWith('站') ? station.name : `${station.name}站`;
-      return <g class={neighbor ? 'neighbor-station' : 'station-hotspot'} data-station={station.id} tabindex={neighbor ? undefined : '-1'} role={neighbor ? undefined : 'button'} aria-disabled={neighbor ? undefined : 'true'} aria-label={neighbor ? undefined : `${stationName}${connections ? `；可换乘${connections}` : ''}`}>
+      const expressNotice = expressStops.has(station.id)
+        ? '；直快列车停靠'
+        : expressPasses.has(station.id) ? '；直快列车经过，不停靠' : '';
+      return <g class={neighbor ? 'neighbor-station' : 'station-hotspot'} data-station={station.id} tabindex={neighbor ? undefined : '-1'} role={neighbor ? undefined : 'button'} aria-disabled={neighbor ? undefined : 'true'} aria-label={neighbor ? undefined : `${stationName}${connections ? `；可换乘${connections}` : ''}${expressNotice}`}>
         <title>{station.name}</title>
         {geometry.connections?.map(connection => <polyline class:list={['station-connection', connection.kind]} points={connection.points ?? `${connection.x1},${connection.y1} ${connection.x2},${connection.y2}`} />)}
         {geometry.joined
@@ -51,8 +58,18 @@ function englishLines(name: string, maxLength = 24) {
       const textWidth = [...station.name].reduce((width, character) => width + label.fontSize * (/^[\x00-\x7f]$/.test(character) ? .6 : 1), 0);
       const textEnd = label.x + (label.anchor === 'end' ? 0 : label.anchor === 'middle' ? textWidth / 2 : textWidth);
       const badgeSize = label.fontSize + 2;
+      const transferCount = transfers[station.id]?.length ?? 0;
+      // Align the square with adjacent transfer icons, otherwise with the Chinese name.
+      const expressPosition = express?.markers?.[station.id] ?? {
+        x: textEnd + 5 + (label.badgeOffsetX ?? 0) + transferCount * (badgeSize + 4),
+        y: label.y - label.fontSize - (transferCount ? 1.5 : 0) + (label.badgeOffsetY ?? 0),
+      };
       return <g class="station-label-group" data-label={station.id}>
         <text class:list={['station-label', { planned: !!station.status }]} x={label.x} y={label.y} text-anchor={label.anchor} font-size={label.fontSize}><tspan>{station.name}</tspan>{englishLines(englishName, label.englishLineLength).map(name => <tspan class="station-label-en" x={label.x} dy="9" font-size="8" lang="en">{name}</tspan>)}</text>
+        {expressStops.has(station.id) && <g class="express-stop-tag" data-express-stop={station.id} transform={`translate(${expressPosition.x} ${expressPosition.y})`}>
+          <rect width="13" height="13" rx="1.25" />
+          <text x="6.5" y="10.35" text-anchor="middle" font-size="10.5">直</text>
+        </g>}
         {(transfers[station.id] ?? []).map((transfer, index) => <TransportBadge transfer={transfer} x={textEnd + 5 + (label.badgeOffsetX ?? 0) + index * (badgeSize + 4)} y={label.y - label.fontSize - 3 + (label.badgeOffsetY ?? 0)} size={badgeSize} />)}
       </g>;
     })}
