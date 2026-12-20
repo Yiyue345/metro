@@ -1,6 +1,7 @@
 ---
 import { shenzhenDataset, type MetroCityDataset } from '../data/metro-city';
 import MetroDiagram from './MetroDiagram.astro';
+import NanningPlaces from './NanningPlaces.astro';
 import { neighboringDatasets, contextualDatasets, neighborCity } from '../data/neighbor-cities';
 import { borderCrossings } from '../data/hongkong-context';
 import { validateVisitedStations } from '../data/validate-visited.mjs';
@@ -30,6 +31,7 @@ const metroPayload = JSON.stringify({ stations: bilingualStations, lines, lineBa
 <section class="map-workspace" data-map-mode="geographic" aria-label={`${city.name}地铁交互地图`}>
   <template id="metro-diagram-source"><MetroDiagram dataset={dataset} /></template>
   <div id="geographic-map" aria-label={`${city.name}地铁真实地图，可拖动和缩放`}></div>
+  {city.id === 'nanning' && <NanningPlaces />}
   {overlayDatasets.map(neighbor => <template data-neighbor-diagram={neighbor.city.id}><MetroDiagram dataset={neighbor} neighbor crossings={borderCrossings(dataset, neighbor)} omitStations={new Set(Object.keys(externalLinesByStation))} /></template>)}
   <nav class="neighbor-city-controls" aria-label="附近城市">
     {neighbors.filter(neighbor => neighbor.href).map(neighbor => <a class="neighbor-city-link" data-neighbor-city={neighbor.id} href={neighbor.href} aria-label={`切换到${neighbor.name}地铁地图`} aria-hidden="true" tabindex="-1">

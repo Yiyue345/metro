@@ -7,6 +7,7 @@ import { cityListener, requireElement, type MetroPayload } from './map-dom';
 import { createMapOverlay } from './map-overlay';
 import { createNeighborControls } from './neighbor-controls';
 import { createStationPanel } from './station-panel';
+import { createNanningPlaces } from './nanning-places';
 
 const main = requireElement(document, 'main');
 const brandCity = requireElement(document, '.brand-city');
@@ -83,18 +84,27 @@ function mountCity(
     }
   });
   const panel = createStationPanel(
-    workspace, data, signal, overlay.updateSelection,
+    workspace, data, signal, (selected, line) => {
+      overlay.updateSelection(selected, line);
+      places?.selection(line);
+    },
     id => basemap.locate(id),
     stationIds => basemap.fitStations(stationIds),
     () => switching,
   );
+  const places = data.city.id === 'nanning'
+    ? createNanningPlaces(workspace, signal, panel.closePanels, id => panel.select(id, true)) : undefined;
   const neighbors = createNeighborControls(workspace, tools, zoom, data.neighbors,
     homeBounds, data.city.geographicBounds, neighborLinks);
   const basemap = createBasemap(workspace, container, status, data, registration.stationCoordinates, signal, {
     attach: overlay.attach,
-    detach: overlay.detach,
+    detach() {
+      overlay.detach();
+      places?.detach();
+    },
     move(map, exploring) {
       overlay.position(map);
+      places?.position(map);
       neighbors.update(map, exploring && !switching);
     },
     zoom: overlay.updateZoom,

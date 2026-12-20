@@ -1120,7 +1120,7 @@
         "lines": [
           "capital-airport"
         ],
-        "transfer": true
+        "transfer": false
       }
     ],
     "label": [
@@ -2540,7 +2540,7 @@
         "lines": [
           "capital-airport"
         ],
-        "transfer": true
+        "transfer": false
       },
       {
         "x": 2898.6,
@@ -2551,7 +2551,7 @@
         "lines": [
           "5"
         ],
-        "transfer": true
+        "transfer": false
       }
     ],
     "label": [
@@ -5241,7 +5241,7 @@
         "lines": [
           "capital-airport"
         ],
-        "transfer": true
+        "transfer": false
       },
       {
         "x": 3096.2,

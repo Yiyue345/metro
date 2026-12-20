@@ -820,21 +820,9 @@
         "lines": [
           "capital-airport"
         ],
-        "transfer": true
+        "transfer": false
       }
-    ],
-    "joined": true,
-    "gradient": {
-      "x1": 2324.003,
-      "y1": 1976.084,
-      "x2": 2334.5,
-      "y2": 1979.4,
-      "lines": [
-        "2",
-        "13",
-        "capital-airport"
-      ]
-    }
+    ]
   },
   "东四十条": {
     "parts": [
@@ -1819,7 +1807,7 @@
         "lines": [
           "capital-airport"
         ],
-        "transfer": true
+        "transfer": false
       },
       {
         "x": 2238.668,
@@ -1830,20 +1818,9 @@
         "lines": [
           "5"
         ],
-        "transfer": true
+        "transfer": false
       }
-    ],
-    "joined": true,
-    "gradient": {
-      "x1": 2230.8,
-      "y1": 1982.6,
-      "x2": 2238.668,
-      "y2": 1982.698,
-      "lines": [
-        "capital-airport",
-        "5"
-      ]
-    }
+    ]
   },
   "和平里北街": {
     "parts": [
@@ -3745,7 +3722,7 @@
         "lines": [
           "capital-airport"
         ],
-        "transfer": true
+        "transfer": false
       },
       {
         "x": 2435.966,
@@ -3759,19 +3736,7 @@
         ],
         "transfer": true
       }
-    ],
-    "joined": true,
-    "gradient": {
-      "x1": 2429.2,
-      "y1": 1850.7,
-      "x2": 2435.966,
-      "y2": 1859.226,
-      "lines": [
-        "capital-airport",
-        "10",
-        "12"
-      ]
-    }
+    ]
   },
   "亮马桥": {
     "parts": [

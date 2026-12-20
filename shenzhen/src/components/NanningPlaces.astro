@@ -1,0 +1,47 @@
+---
+import { places } from '../../../nanning/data/places';
+---
+<div class="nanning-places" hidden>
+  <svg class="place-outline" aria-hidden="true"><path fill="#1677f21a" stroke="#1677f2" stroke-width="2" stroke-linejoin="round"/></svg>
+  {places.map(place => (
+    <div data-place={place.id} data-point={JSON.stringify(place.point)} data-boundary={JSON.stringify(place.boundary)} style={`--place-color: ${place.color}`}>
+      <button type="button" class:list={['place-pin', { visited: place.visited }]} aria-label={place.name} aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={place.icon}/></svg>
+      </button>
+      <aside class="station-card place-detail" aria-live="polite" hidden>
+        <div class="card-top">
+          <div class="station-title-row"><h2>{place.name}</h2>{place.visited && <span class="visited-badge">已去过</span>}</div>
+          <button type="button" class="icon-button" aria-label="关闭景点详情"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+        </div>
+        <p>{place.note}</p>
+        <div class="place-stations">
+          {place.stations.map(stop => <div class="place-arrival">
+            <button type="button" data-nearby={stop.id}>
+              <span aria-hidden="true">{stop.colors.map(color => <i style={{ backgroundColor: color }} />)}</span>
+              <span>{stop.id}站</span>
+            </button>
+            <span>{stop.hint}</span>
+          </div>)}
+        </div>
+      </aside>
+    </div>
+  ))}
+</div>
+<style is:inline>
+.place-outline{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.place-pin{position:absolute;left:0;top:0;width:30px;height:30px;display:grid;place-items:center;background:none;border:0;padding:0;cursor:pointer;will-change:transform}
+@media (pointer:coarse){.place-pin{width:40px;height:40px}}
+.place-pin svg{width:22px;height:22px;border-radius:50%;padding:4px;background:var(--place-color);stroke:white;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;transition:transform 140ms ease}
+.place-pin.visited svg{stroke:var(--station-visited)}
+.place-pin:hover svg,.place-pin[aria-expanded=true] svg{transform:scale(1.1)}
+.station-card.place-detail{--station-accent:var(--place-color);padding-bottom:10px}
+.place-detail p{font-size:14px;line-height:1.68;margin:12px 0;color:var(--ink)}
+.place-stations{display:grid;grid-template-columns:max-content max-content minmax(0,1fr);gap:5px 8px}
+.place-arrival{display:grid;grid-column:1/-1;grid-template-columns:subgrid;align-items:baseline;font-size:13px;line-height:1.55;color:var(--ink-soft)}
+.place-arrival button{display:grid;grid-column:1/3;grid-template-columns:subgrid;align-items:center;justify-items:start;padding:6px 0;background:none;border:0;color:var(--ink);font-weight:600;cursor:pointer}
+.place-arrival button:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:3px}
+.place-arrival button span:first-child{display:flex;gap:2px;justify-self:start;align-items:center}
+.place-arrival i{display:block;width:4px;height:14px;flex:none;border-radius:1.5px}
+.place-arrival>span{overflow-wrap:anywhere}
+.map-only .nanning-places,.city-switching .nanning-places{display:none}
+</style>

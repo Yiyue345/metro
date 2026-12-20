@@ -56,6 +56,7 @@ export async function validateMap() {
   assert.equal(routes.length,28);
   assert.equal(new Set(routes.map(r=>r.id)).size,28);
   const drawOrder = routes.map(route => route.id);
+  for(const line of ['10','12','14','17'])assert(drawOrder.indexOf(airport)<drawOrder.indexOf(line),line+' / 首都机场线');
   assert(drawOrder.includes('6') && drawOrder.indexOf('s1') > drawOrder.indexOf('6'), '苹果园至金安桥 S1 应在 6 号线上层');
   assert.equal(paths.length,31);
   const within=([x,y])=>Number.isFinite(x+y)&&x>=0&&x<=meta.canvas.width&&y>=0&&y<=meta.canvas.height;
@@ -103,6 +104,16 @@ export async function validateMap() {
     assert.deepEqual(paths.find(p=>p.id===id)?.stops,stops,id+' route roster');
   }
   assert.deepEqual(paths.filter(p=>p.id===airport).map(p=>p.stops),expectedAirport);
+  for(const [name,lines] of Object.entries({'北新桥':['5'],'东直门':['2','13'],'三元桥':['10','12']})){
+    const symbol=symbols[name];
+    assert(!symbol.joined && !symbol.gradient && symbol.parts.length===2,name);
+    const express=symbol.parts.find(p=>p.lines.includes(airport));
+    assert.deepEqual(express?.lines,[airport],name);
+    assert.equal(express.transfer,false,name);
+    const metro=symbol.parts.find(p=>p!==express);
+    assert.deepEqual(metro?.lines,lines,name);
+    assert.equal(metro.transfer,lines.length>1,name);
+  }
   assert.deepEqual(paths.find(p=>p.id==='t1')?.stops,tram.map(r=>r[0]));
   assert.equal(paths.find(p=>p.id==='18').stops.length,11);
   assert.equal(paths.find(p=>p.id==='17').stops.length,20);

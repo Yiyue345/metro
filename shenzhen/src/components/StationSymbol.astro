@@ -1,14 +1,15 @@
 ---
 import type { StationSymbolGeometry } from '../data/metro-city';
+import { borderGrowth as transferGrowth, outlineWidth, ringWidth } from './station-rings';
 type Part = StationSymbolGeometry['parts'][number] & { cornerRadius?: number };
 interface Props { part: Part; partIndex?: number; colors: Map<string, string>; gradientId: string; layer: 'border' | 'keyline' | 'fill' }
 const { part, partIndex = 0, colors, gradientId, layer } = Astro.props;
 const { width: w, height: h } = part;
-const borderGrowth = part.transfer ? .8 : 0;
+const borderGrowth = part.transfer ? transferGrowth : 0;
 // Scale the rings inward from their outer boundary; keep hit and label clearance unchanged.
-const ringDelta = (part.ringScale ?? 1) - 1;
-const keylineInset = 1 + (1 + borderGrowth) * ringDelta;
-const fillInset = 1.8 + (1.8 + borderGrowth) * ringDelta;
+const scale = part.ringScale ?? 1;
+const keylineInset = outlineWidth * scale - borderGrowth;
+const fillInset = (part.transfer ? ringWidth : 1.8) * scale - borderGrowth;
 const radius = part.cornerRadius ?? Math.min(w, h) / 2;
 const palette = part.planned ? ['#a6aaa8'] : part.lines.map(id => colors.get(id) ?? '#67736e');
 ---

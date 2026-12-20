@@ -85,7 +85,7 @@ export async function buildMap() {
     const special=Array.isArray(override)?override:override?.parts;
     if(!found&&!special)throw new Error('Missing source anchor '+id);
     const parts=special
-      ? special.map((part)=>sourcePart(part,record.lines.length>1&&!override?.separateRings))
+      ? special.map(part=>sourcePart(part,override?.separateRings ? part[5].length>1 : record.lines.length>1))
       : [sourcePart([found.x,found.y,Math.max(found.width,found.height),Math.min(found.width,found.height),
         found.angle+(found.width<found.height?90:0),record.lines],record.lines.length>1)];
     for(const part of parts) {
@@ -144,6 +144,9 @@ export async function buildMap() {
   // Elevated S1 crosses above line 6 between Jin'anqiao and Pingguoyuan.
   const [s1] = traced.routes.splice(traced.routes.findIndex(route => route.id === 's1'), 1);
   traced.routes.splice(traced.routes.findIndex(route => route.id === '6') + 1, 0, s1);
+  // The reference draws lines 10, 12, 14 and 17 over the airport express.
+  const [express] = traced.routes.splice(traced.routes.findIndex(route => route.id === 'capital-airport'), 1);
+  traced.routes.splice(traced.routes.findIndex(route => route.id === '10'), 0, express);
   for(const route of traced.routes)route.color=colors[route.id];
   const transfers=await read(data('transport-transfers.json'));
   const labels=placeLabels([...stations,...planned],symbols,anchors,english,traced.routes,transfers,mapHeight,{}, {prioritizeProximity:true});

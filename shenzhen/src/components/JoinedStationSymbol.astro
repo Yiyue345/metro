@@ -1,9 +1,10 @@
 ---
 import type { StationSymbolGeometry } from '../data/metro-city';
 import { stationShapeUnionPath } from '../data/circle-union.mjs';
+import { borderGrowth, outlineWidth, ringWidth } from './station-rings';
 interface Props { geometry: StationSymbolGeometry; x: number; y: number; colors: Map<string, string>; id: string }
 const { geometry, x, y, colors, id } = Astro.props;
-const parts = geometry.parts.map(part => ({ x: part.x - x, y: part.y - y, width: part.width + 1.6, height: part.height + 1.6, angle: part.angle }));
+const parts = geometry.parts.map(part => ({ x: part.x - x, y: part.y - y, width: part.width + 2 * borderGrowth, height: part.height + 2 * borderGrowth, angle: part.angle }));
 const outline = stationShapeUnionPath(parts);
 const gradient = geometry.gradient!;
 const palette = gradient.lines.map(line => colors.get(line) ?? '#67736e');
@@ -20,8 +21,9 @@ const palette = gradient.lines.map(line => colors.get(line) ?? '#67736e');
     <path class="station-border" d={outline} />
     <g clip-path={`url(#${id}-clip)`}>
       <path class="station-fill" d={outline} fill={`url(#${id}-gradient)`} />
-      <path class="station-keyline" d={outline} fill="none" stroke="#fff" stroke-width="3.6" stroke-linejoin="round" />
-      <path class="station-joined-outline" d={outline} fill="none" stroke-width="2" stroke-linejoin="round" />
+      {/* Clipping removes the outer half of each centered stroke. */}
+      <path class="station-keyline" d={outline} fill="none" stroke="#fff" stroke-width={2 * ringWidth} stroke-linejoin="round" />
+      <path class="station-joined-outline" d={outline} fill="none" stroke-width={2 * outlineWidth} stroke-linejoin="round" />
     </g>
   </g>
 </g>
