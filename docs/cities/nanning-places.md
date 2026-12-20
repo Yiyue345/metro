@@ -9,15 +9,15 @@
 | 农院路夜市 | [广西大学 M 口约 360 米到农院路美食街](https://news.gxnews.com.cn/staticpages/20230420/newgx6441027a-21135838-4.shtml)，[2026 年 8 月现场报道](https://www.gxnews.com.cn/staticpages/20260807/newgx6a759dad-21978535.shtml) | 农院路南段参考点，无摊区边界 |
 | 平西夜市 | [福建园站](https://news.sina.com.cn/zx/gj/2025-04-22/doc-inetzzsn7553763.shtml)，[D 口参考](https://www.sina.cn/news/detail/5305760762563715.html) | 平西路参考点，无摊区边界 |
 | 埌西夜市 | [埌西站，金洲路东一巷](https://v.gxnews.com.cn/a/21719717)，兼容搜索“琅西” | 巷口附近参考点，无摊区边界 |
-| 南湖公园 | [南湖站优先，麻村站 B 口约 700 米](https://www.sohu.com/a/872810333_121106875) | [公园外缘](https://www.openstreetmap.org/relation/12477526) |
-| 青秀山 | [3 号线青秀山站 B 口步行至西门](https://www.qxsfjq.com/Introduction.html?bindStyle=list&columnId=22&fy=4&type=3)，北门、东门暂不列地铁近站 | [整个景区](https://www.openstreetmap.org/relation/9649267) |
-| 广西壮族自治区博物馆 | [民族广场站 B 口](https://m.nn.bendibao.com/tour/70504.shtm) | [馆舍](https://www.openstreetmap.org/way/476559327)，不含整个院区 |
+| 南湖公园 | 南湖站 B1/B2 口约 300 米至湖边；[麻村站 B 口约 700 米](https://www.sohu.com/a/872810333_121106875) | [公园外缘](https://www.openstreetmap.org/relation/12477526) |
+| 青秀山 | [3 号线青秀山站 B 口约 200 米至西门](https://www.qxsfjq.com/Introduction.html?bindStyle=list&columnId=22&fy=4&type=3)，北门、东门暂不列地铁近站 | [整个景区](https://www.openstreetmap.org/relation/9649267) |
+| 广西壮族自治区博物馆 | [民族广场站 B 口约 100 米](https://m.nn.bendibao.com/tour/70504.shtm) | [馆舍](https://www.openstreetmap.org/way/476559327)，不含整个院区 |
 | 南宁博物馆 | [市博物馆站 D 口沿龙堤路向东步行](https://nn.bendibao.com/tour/2023523/68073.shtm)（直线约 640 米、步行约 700 米） | [馆区外缘](https://www.openstreetmap.org/way/1006681827)，锚点位于馆舍中心 [node/12135700080](https://www.openstreetmap.org/node/12135700080) 附近 |
-| 三街两巷 | [朝阳广场站](https://travelnews.qunar.com/ugc/nanning-2-3-hour-old-street)，最近入口待复核 | [商业街区](https://www.openstreetmap.org/way/908428559)，不代表历史保护区界线 |
+| 三街两巷 | [朝阳广场站 E/F/G 口步行约 400 米](https://travelnews.qunar.com/ugc/nanning-2-3-hour-old-street) | [商业街区](https://www.openstreetmap.org/way/908428559)，不代表历史保护区界线 |
 | 南宁动物园 | [动物园站 C 口](https://nn.bendibao.com/tour/20191216/48152.shtm) | [园区](https://www.openstreetmap.org/relation/20998616) |
 | 狮山公园 | [狮山公园站 D 口至南门](https://www.sina.cn/news/detail/4841903503448961.html) | [公园](https://www.openstreetmap.org/way/136058562) |
-| 五象湖公园 | [五象湖站](https://ditietong.cn/cities/nanning/stations/wuxianghu/guide)靠近东侧，另可从[庆歌路站方向步行](https://www.sohu.com/a/872810333_121106875)，具体出口待核 | [全部四片](https://www.openstreetmap.org/relation/13418985) |
-| 五象岭森林公园 | [五象岭站、建设路站](https://www.sohu.com/a/872810333_121106875)，后者属 2 号线。不同入口开放情况与距离待核 | [森林公园](https://www.openstreetmap.org/way/875709408) |
+| 五象湖公园 | [五象湖站 A 口约 300 米至东南湖区](https://ditietong.cn/cities/nanning/stations/wuxianghu/guide)，[庆歌路站 D 口约 600 米至北侧湖区](https://www.sohu.com/a/872810333_121106875) | [全部四片](https://www.openstreetmap.org/relation/13418985) |
+| 五象岭森林公园 | [五象岭站 B/C 口沿五象岭路步行或骑行前往](https://www.sohu.com/a/872810333_121106875) | [森林公园](https://www.openstreetmap.org/way/875709408) |
 | 人民公园 | [朝阳广场 D 口约 1.3 公里](https://www.sohu.com/a/1004091435_121117450)，稍远 | [公园](https://www.openstreetmap.org/way/388690530) |
 | 南宁之夜 | [庆歌路、五象湖、广西规划馆](https://nn.bendibao.com/xiuxian/2023620/68623.shtm)，较远，建议骑行接驳 | [商业街区](https://www.openstreetmap.org/way/1135441548) |
 

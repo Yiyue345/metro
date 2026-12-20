@@ -3,18 +3,29 @@ import { cityListener, requireElement } from './map-dom';
 
 type Point = [number, number];
 
-export function createNanningPlaces(workspace: HTMLElement, signal: AbortSignal,
-  closePanels: () => void, selectStation: (id: string) => void) {
-  const root = requireElement<HTMLElement>(workspace, '.nanning-places');
+export function createCityPlaces(
+  workspace: HTMLElement,
+  signal: AbortSignal,
+  closePanels: () => void,
+  selectStation: (id: string) => void,
+) {
+  const root = requireElement<HTMLElement>(workspace, '.city-places');
   const listen = cityListener(signal);
   const path = requireElement<SVGPathElement>(root, '.place-outline path');
-  const places = [...root.querySelectorAll<HTMLElement>('[data-place]')].map(row => ({
-    point: JSON.parse(row.dataset.point!) as Point,
-    id: row.dataset.place,
-    boundary: JSON.parse(row.dataset.boundary!) as Point[][],
-    pin: requireElement<HTMLButtonElement>(row, '.place-pin'),
-    card: requireElement<HTMLElement>(row, '.place-detail'),
-  }));
+  const places = [...root.querySelectorAll<HTMLElement>('[data-place]')].map(row => {
+    const pin = requireElement<HTMLButtonElement>(row, '.place-pin');
+    const name = pin.getAttribute('aria-label')!;
+    const aliases = row.dataset.aliases ? (JSON.parse(row.dataset.aliases) as string[]) : [];
+    return {
+      point: JSON.parse(row.dataset.point!) as Point,
+      id: row.dataset.place!,
+      name,
+      searchTerms: [name, ...aliases].map(term => term.toLowerCase()),
+      boundary: JSON.parse(row.dataset.boundary!) as Point[][],
+      pin,
+      card: requireElement<HTMLElement>(row, '.place-detail'),
+    };
+  });
   let current: typeof places[number] | undefined;
   let map: MapLibreMap | undefined;
   let line: string | null = null;
@@ -62,8 +73,8 @@ export function createNanningPlaces(workspace: HTMLElement, signal: AbortSignal,
     workspace.classList.add('card-open');
     const mobile = workspace.clientWidth <= 600;
     const points = place.boundary.length ? place.boundary.flat() : [place.point];
-    const [west, south, east, north] = points.reduce<number[]>(([w,s,e,n], [x,y]) =>
-      [Math.min(w,x), Math.min(s,y), Math.max(e,x), Math.max(n,y)], [180,90,-180,-90]);
+    const [west, south, east, north] = points.reduce<number[]>(([w, s, e, n], [x, y]) =>
+      [Math.min(w, x), Math.min(s, y), Math.max(e, x), Math.max(n, y)], [180, 90, -180, -90]);
     const padding = mobile
       ? { top: 175, right: 20, bottom: Math.min(place.card.offsetHeight + 32, workspace.clientHeight * .5), left: 20 }
       : { top: 98, right: 32, bottom: 70, left: 330 };
@@ -87,21 +98,20 @@ export function createNanningPlaces(workspace: HTMLElement, signal: AbortSignal,
   search.placeholder = '搜索地铁站或景点';
   search.setAttribute('aria-label', search.placeholder);
   listen(search, 'input', () => {
-    const query = search.value.trim().replace('琅西', '埌西');
+    const query = search.value.trim().toLowerCase();
     if (!query) return;
     for (const place of places) {
-      const name = place.pin.getAttribute('aria-label')!;
-      if (!name.includes(query) && !(place.id === '广西壮族自治区博物馆' && '广西博物馆'.includes(query))) continue;
+      if (!place.searchTerms.some(term => term.includes(query))) continue;
       results.querySelector('.search-empty')?.remove();
       const button = document.createElement('button');
       button.className = 'search-result';
-      button.textContent = name;
+      button.textContent = place.name;
       const kind = document.createElement('small');
       kind.textContent = '景点';
       button.append(kind);
       button.addEventListener('click', () => {
         if (line) workspace.querySelector<HTMLButtonElement>('.line-choice.active')?.click();
-        search.value = name;
+        search.value = place.name;
         search.blur();
         open(place);
       });

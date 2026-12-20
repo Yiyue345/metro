@@ -37,7 +37,9 @@ npm run dev
 
 说明以纯文本显示在站点详情中，支持换行，不解析 HTML 或 Markdown。空白内容隐藏；未知站名、非字符串和超过 5000 字符的说明会在构建时被拒绝。静态部署后修改配置需要重新构建。
 
-地图最大缩放由 `src/data/basemap.json` 的 `maxZoom` 控制，当前限制为 **Z14**，搜索定位同样遵循此上限。缩放下限随屏幕大小计算，初始及重置视野仍以深圳线网为准。线路、站点、换乘通道和双语标签来自同一隐藏 SVG 模板，只对整体等比缩放和平移；保留所有内部几何比例，不再单独计算文字偏移或缩放。
+地图最大缩放由 `src/data/basemap.json` 的 `maxZoom` 控制，当前为 **Z15**，搜索定位同样遵循此上限。缩放下限随屏幕大小计算，初始及重置视野仍以深圳线网为准。线路、站点、换乘通道和双语标签来自同一隐藏 SVG 模板，只对整体等比缩放和平移；保留所有内部几何比例，不再单独计算文字偏移或缩放。
+
+深圳与南宁共用 `src/components/CityPlaces.astro` 景点图层。深圳首批收录 38 处地铁沿线景点（覆盖海滨、山林、生态湿地、文博展馆、古城古墟、主题乐园与文创夜游 7 类配色图标），数据位于 `src/data/places.ts` 与 `src/data/place-boundaries.json`，来源复核见 [深圳景点复核](../docs/cities/shenzhen-places.md)。景点默认在 `Z13.2` 之后自动显示，避免在中低缩放下干扰线路与站名；支持搜索中文名及常用简称。已去过的景点在 `src/data/visited-places.json` 中直接填写中文景点名称数组（例如 `["莲花山公园", "南头古城"]`），修改后重新构建即可生效。
 
 在线地图使用 MapLibre GL JS 与 VersaTiles 的公开 OSM 矢量瓦片，页面首次打开即加载地图库和底图，需要网络连接。底图采用白底、蓝色水域和绿色公园，保留浅灰道路与建筑（建筑从 Z14 起显示），隐藏额外的 OSM 轨道、道路标签和公交站，突出彩色地铁线路。样式由 `@versatiles/style` 的 `osm()` 生成，并通过 `inlineSources()` 解析 TileJSON 的相对瓦片地址。底图资源根地址、瓦片源、主题、署名和最大缩放级别配置在 `src/data/basemap.json`。瓦片源自[VersaTiles 公开服务](https://docs.versatiles.org/guides/use_tiles_versatiles_org.html)；页面保留 OpenStreetMap、ESA WorldCover 和 VersaTiles 的署名，高流量部署应使用适用的瓦片服务或自托管。
 

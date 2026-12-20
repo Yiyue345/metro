@@ -10,6 +10,8 @@ import basemap from './basemap.json';
 import transportTransfers from './transport-transfers.json';
 import { stationOperators } from './operators';
 import { lineNames } from './line-names';
+import { places as shenzhenPlaces } from './places';
+import type { CityPlace } from './place-types';
 
 export interface Coordinate { lat: number; lon: number }
 export interface StationSymbolGeometry {
@@ -61,6 +63,7 @@ export interface MetroCityDataset {
   throughServices?: string[][];
   diagramRegistration?: { origin: Coordinate; east: Coordinate };
   externalLinesByStation?: Record<string, ExternalMetroLine[]>;
+  places?: readonly CityPlace[];
 }
 
 export const shenzhenDataset: MetroCityDataset = {
@@ -72,4 +75,5 @@ export const shenzhenDataset: MetroCityDataset = {
   transportTransfers: transportTransfers as Record<string, TransportTransfer[]>,
   throughServices: [['2', '8']],
   operatorsByStation: Object.fromEntries([...stations, ...plannedStations].map(station => [station.id, stationOperators(station)])),
+  places: shenzhenPlaces,
 };

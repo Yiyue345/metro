@@ -8,6 +8,7 @@ import coordinates from '../../../nanning/data/station-coordinates.json';
 import stationNotes from '../../../nanning/data/station-notes.json';
 import basemap from '../../../nanning/data/basemap.json';
 import transportTransfers from '../../../nanning/data/transport-transfers.json';
+import { places as nanningPlaces } from '../../../nanning/data/places';
 import { registerDiagram } from './map-registration.mjs';
 import type { MetroCityDataset, Coordinate, StationLabel, StationSymbolGeometry, TransportTransfer } from './metro-city';
 
@@ -28,4 +29,5 @@ export const nanningDataset: MetroCityDataset = {
   visitedStations, coordinates, stationNotes, basemap, lineNames: {},
   transportTransfers: transportTransfers as Record<string, TransportTransfer[]>,
   operatorsByStation: Object.fromEntries(stations.map(station => [station.id, [operator]])),
+  places: nanningPlaces,
 };
