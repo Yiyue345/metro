@@ -1,3 +1,4 @@
+import { planRaster } from './pinggu.mjs';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
@@ -50,15 +51,15 @@ export async function validateMap() {
   ].map(fromScripts));
   const byStation=new Map([...stations,...planned].map(s=>[s.id,s]));
   const active=new Set(stations.map(s=>s.id));
-  assert.equal(stations.length,423);
-  assert.equal(byStation.size,424);
+  assert.equal(stations.length,440);
+  assert.equal(byStation.size,441);
   assert.deepEqual(planned.map(s=>[s.id,s.status]),[['八角游乐园','suspended']]);
-  assert.equal(routes.length,28);
-  assert.equal(new Set(routes.map(r=>r.id)).size,28);
+  assert.equal(routes.length,29);
+  assert.equal(new Set(routes.map(r=>r.id)).size,29);
   const drawOrder = routes.map(route => route.id);
   for(const line of ['10','12','14','17'])assert(drawOrder.indexOf(airport)<drawOrder.indexOf(line),line+' / 首都机场线');
   assert(drawOrder.includes('6') && drawOrder.indexOf('s1') > drawOrder.indexOf('6'), '苹果园至金安桥 S1 应在 6 号线上层');
-  assert.equal(paths.length,31);
+  assert.equal(paths.length,32);
   const within=([x,y])=>Number.isFinite(x+y)&&x>=0&&x<=meta.canvas.width&&y>=0&&y<=meta.canvas.height;
   assert(meta.canvas.height>meta.mainCrop[3]&&meta.edition==='2026.12');
   assert.equal(Object.keys(coords).length,byStation.size);
@@ -100,9 +101,28 @@ export async function validateMap() {
     const id=lineId(line.ln);
     if(id===airport)continue;
     const stops=line.st.map(s=>s.n);
+    if(id==='14')stops.splice(stops.indexOf('金台路')+1,0,'红庙');
     if(line.lo==='1')stops.push(stops[0]);
     assert.deepEqual(paths.find(p=>p.id===id)?.stops,stops,id+' route roster');
   }
+  const pinggu=paths.find(p=>p.id==='22').stops;
+  assert.deepEqual(pinggu.map(id=>byStation.get(id).name),
+    '红庙 慈云寺 甘露园 定福庄 管庄 永顺 运河商务区 芙蓉西路 北运河东 潞源 潞源东 燕郊 神威大街 潮白大街 高楼 齐心庄 马坊物流港 马昌营 国农港 平谷'.split(' '));
+  assert.deepEqual(pinggu.map(id=>byStation.get(id).lines).filter(ids=>ids.length>1),
+    [['14','22'],['1','22'],['6','22'],['6','22']]);
+  for(const id of pinggu){
+    const part=symbols[id].parts[0];
+    assert.equal(part.transfer,part.lines.length>1);
+    if(!part.transfer)continue;
+    const axis=part.angle*Math.PI/180;
+    const along=part.lines.map(line=>{
+      const r=review.find(r=>r.line===line);
+      const [x,y]=r.contacts[r.stops.indexOf(id)];
+      return x*Math.cos(axis)+y*Math.sin(axis);
+    });
+    assert(along[0]<along[1],id+' gradient direction');
+  }
+  assert.equal(ops.lines['22'],'beijing-rail');
   assert.deepEqual(paths.filter(p=>p.id===airport).map(p=>p.stops),expectedAirport);
   for(const [name,lines] of Object.entries({'北新桥':['5'],'东直门':['2','13'],'三元桥':['10','12']})){
     const symbol=symbols[name];
@@ -165,7 +185,7 @@ export async function validateMap() {
       curvesCount+=c.length;
     }
   }
-  assert.equal(intervalCount,516);
+  assert.equal(intervalCount,536);
   assert.equal(tangents.length,0,'Degenerate or discontinuous joins '+JSON.stringify(tangents.slice(0,15)));
   const {inset,origin,east}=registrations;
   assert(inset.fitRows>0&&inset.insetFitRmse<2&&inset.bridgeNodes>0);
@@ -218,8 +238,8 @@ export async function validateMap() {
   }
   const assets=new URL('../public/lines/',import.meta.url);
   const svgs=(await readdir(assets)).filter(f=>f.endsWith('.svg'));
-  assert.equal(svgs.length,28);
-  assert.equal(research.lines.length,28);
+  assert.equal(svgs.length,29);
+  assert.equal(research.lines.length,29);
   for(const line of routes){
     const asset=await readFile(new URL(line.id+'.svg',assets),'utf8');
     assert(/viewBox="0 0 \d+ \d+"/.test(asset)&&/<path\b/.test(asset));
@@ -254,7 +274,9 @@ export async function validateMap() {
     groups.push({id,boxes});
   }
   const turns=sharpTurns(routes);
-  const geometry=measureGeometry(routes,review,await raster(),registrations.inset.transform);
+  const raw=await raster();
+  raw.plan=await planRaster(registrations.pinggu);
+  const geometry=measureGeometry(routes,review,raw,registrations.inset.transform);
   assert.equal(geometry.stationWarnings.length,0,'Station kinks: '+JSON.stringify(geometry.stationWarnings));
   assert.equal(geometry.jitterWarnings.length,0,'Straight track jitter: '+JSON.stringify(geometry.jitterWarnings));
   const visible=coverage.intervals.reduce((total,r)=>total+r.total,0);

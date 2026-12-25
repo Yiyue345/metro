@@ -1,18 +1,18 @@
 {
-  "lines": 28,
-  "operatingStations": 423,
-  "sourceStations": 424,
-  "coordinates": 424,
-  "operatingStationCalls": 540,
+  "lines": 29,
+  "operatingStations": 440,
+  "sourceStations": 441,
+  "coordinates": 441,
+  "operatingStationCalls": 561,
   "suspended": 1,
-  "intervalCount": 516,
-  "paths": 31,
-  "bezierCurves": 2419,
-  "capsuleContactOccurrences": 193,
-  "measuredStems": 1003,
-  "stemCount": 1032,
+  "intervalCount": 536,
+  "paths": 32,
+  "bezierCurves": 2603,
+  "capsuleContactOccurrences": 201,
+  "measuredStems": 1040,
+  "stemCount": 1072,
   "maxStationDistance": 0,
-  "maxCenterDistance": 12.053,
+  "maxCenterDistance": 17.131,
   "maxTangentAngle": 0.0316,
   "geographicResidualMeters": {
     "median": 47.037,
@@ -33,25 +33,25 @@
       1792.1
     ],
     "airportTarget": [
-      2897.263429007271,
-      4653.79125472356
+      2897.2634290072683,
+      4653.791254723554
     ],
     "target": [
-      2897.263429007271,
-      4653.79125472356
+      2897.2634290072683,
+      4653.791254723554
     ],
     "transform": {
       "scale": 3.865,
       "offset": [
-        1401.894929007271,
-        -2272.6752452764404
+        1401.8949290072683,
+        -2272.6752452764467
       ]
     },
     "fitRows": 41,
     "insetFitRmse": 0.717,
     "insetStart": [
-      2748.847429007271,
-      4096.84475472356
+      2748.847429007268,
+      4096.844754723554
     ],
     "seamResiduals": [
       0.815,
@@ -97,14 +97,14 @@
   "labelConflicts": [],
   "labelDistanceP95": 16.76,
   "geometry": {
-    "stations": 236,
-    "windows": 1501,
+    "stations": 246,
+    "windows": 1617,
     "maxStationDeviation": 1.224,
     "maxStraightJitter": 1.8,
     "stationWarnings": [],
     "jitterWarnings": []
   },
-  "visibleBandCoverage": 0.993,
+  "visibleBandCoverage": 0.9929,
   "weakIntervals": [
     {
       "line": "6",

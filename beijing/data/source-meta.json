@@ -15,8 +15,66 @@
     4710,
     4000
   ],
+  "pinggu": {
+    "date": "2026-12-26",
+    "source": "amap-22.json",
+    "sha256": "280a8f7bb78a1536cfb0e5cab7c66646d542379b28d1f4c3c95ac4724d764d12",
+    "planFiles": {
+      "plain": "dfe923610b8cdd78b4b35189b550ad93aba2eaa69424b9d18ed008fe35b2c449",
+      "map": "641656be079ad8e8f22c4095f5b9e8b1f0c0b599046b08d1285ae04811aa1818"
+    },
+    "transform": {
+      "scale": 1.1466497397027327,
+      "offset": [
+        -88.89605880758882,
+        -2741.7374636980608
+      ]
+    },
+    "controls": [
+      {
+        "source": [
+          5047,
+          3509
+        ],
+        "target": [
+          5700.233967850566,
+          1283.2271613635774
+        ]
+      },
+      {
+        "source": [
+          5144,
+          3007
+        ],
+        "target": [
+          5809.891649600182,
+          705.6805829210995
+        ]
+      },
+      {
+        "source": [
+          5342,
+          2977
+        ],
+        "target": [
+          6034.49980236068,
+          670.6537055558708
+        ]
+      },
+      {
+        "source": [
+          5447,
+          2977
+        ],
+        "target": [
+          6156.501883921552,
+          672.210949460286
+        ]
+      }
+    ]
+  },
   "canvas": {
-    "width": 4050,
+    "width": 5600,
     "height": 4750,
     "edition": "2026.12"
   },
@@ -26,7 +84,7 @@
     "crs": "GCJ-02"
   },
   "lookup": {
-    "scope": "简办动态演示 2026.12 运营版彩色线网",
+    "scope": "简办动态演示 2026.12 运营版彩色线网及 3.0-c 规划版红庙至平谷段",
     "atlas": "Source plain and source map use the same main pixel coordinates",
     "tram": "https://www.mtr.bj.cn/service/line/distable/Yizhuang%20T1%20Line.html"
   }

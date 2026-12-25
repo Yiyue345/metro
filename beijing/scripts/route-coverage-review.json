@@ -1019,8 +1019,8 @@
       "line": "6",
       "from": "北运河东",
       "to": "北运河西",
-      "supported": 47,
-      "total": 47,
+      "supported": 46,
+      "total": 46,
       "longest": 0
     },
     {
@@ -1035,8 +1035,8 @@
       "line": "6",
       "from": "通运门",
       "to": "通州北关",
-      "supported": 39,
-      "total": 39,
+      "supported": 37,
+      "total": 37,
       "longest": 0
     },
     {
@@ -1948,6 +1948,58 @@
       ]
     },
     {
+      "line": "capital-airport",
+      "from": "北新桥",
+      "to": "东直门",
+      "supported": 39,
+      "total": 39,
+      "longest": 0
+    },
+    {
+      "line": "capital-airport",
+      "from": "东直门",
+      "to": "三元桥",
+      "supported": 79,
+      "total": 86,
+      "longest": 4,
+      "miss": [
+        3077,
+        1871
+      ]
+    },
+    {
+      "line": "capital-airport",
+      "from": "三元桥",
+      "to": "3号航站楼",
+      "supported": 624,
+      "total": 632,
+      "longest": 4,
+      "miss": [
+        3104,
+        1842
+      ]
+    },
+    {
+      "line": "capital-airport",
+      "from": "3号航站楼",
+      "to": "2号航站楼",
+      "supported": 256,
+      "total": 256,
+      "longest": 0
+    },
+    {
+      "line": "capital-airport",
+      "from": "2号航站楼",
+      "to": "三元桥",
+      "supported": 721,
+      "total": 730,
+      "longest": 5,
+      "miss": [
+        3101,
+        1844
+      ]
+    },
+    {
       "line": "10",
       "from": "巴沟",
       "to": "苏州街",
@@ -2714,14 +2766,18 @@
     {
       "line": "14",
       "from": "金台路",
+      "to": "红庙",
+      "supported": 14,
+      "total": 14,
+      "longest": 0
+    },
+    {
+      "line": "14",
+      "from": "红庙",
       "to": "大望路",
-      "supported": 43,
-      "total": 45,
-      "longest": 1,
-      "miss": [
-        3194,
-        2135
-      ]
+      "supported": 15,
+      "total": 15,
+      "longest": 0
     },
     {
       "line": "14",
@@ -3937,58 +3993,6 @@
       "longest": 0
     },
     {
-      "line": "capital-airport",
-      "from": "北新桥",
-      "to": "东直门",
-      "supported": 39,
-      "total": 39,
-      "longest": 0
-    },
-    {
-      "line": "capital-airport",
-      "from": "东直门",
-      "to": "三元桥",
-      "supported": 79,
-      "total": 86,
-      "longest": 4,
-      "miss": [
-        3077,
-        1871
-      ]
-    },
-    {
-      "line": "capital-airport",
-      "from": "三元桥",
-      "to": "3号航站楼",
-      "supported": 624,
-      "total": 632,
-      "longest": 4,
-      "miss": [
-        3104,
-        1842
-      ]
-    },
-    {
-      "line": "capital-airport",
-      "from": "3号航站楼",
-      "to": "2号航站楼",
-      "supported": 256,
-      "total": 256,
-      "longest": 0
-    },
-    {
-      "line": "capital-airport",
-      "from": "2号航站楼",
-      "to": "三元桥",
-      "supported": 721,
-      "total": 730,
-      "longest": 5,
-      "miss": [
-        3101,
-        1844
-      ]
-    },
-    {
       "line": "xijiao",
       "from": "巴沟",
       "to": "颐和园西门",
@@ -4310,6 +4314,170 @@
       "to": "屈庄",
       "supported": 16,
       "total": 16,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "红庙",
+      "to": "慈云寺",
+      "supported": 18,
+      "total": 18,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "慈云寺",
+      "to": "甘露园",
+      "supported": 73,
+      "total": 78,
+      "longest": 5,
+      "miss": [
+        3347,
+        2138
+      ]
+    },
+    {
+      "line": "22",
+      "from": "甘露园",
+      "to": "定福庄",
+      "supported": 114,
+      "total": 114,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "定福庄",
+      "to": "管庄",
+      "supported": 103,
+      "total": 103,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "管庄",
+      "to": "永顺",
+      "supported": 125,
+      "total": 125,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "永顺",
+      "to": "通州北关",
+      "supported": 50,
+      "total": 50,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "通州北关",
+      "to": "芙蓉西路",
+      "supported": 70,
+      "total": 70,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "芙蓉西路",
+      "to": "北运河东",
+      "supported": 71,
+      "total": 74,
+      "longest": 2,
+      "miss": [
+        4199,
+        2175
+      ]
+    },
+    {
+      "line": "22",
+      "from": "北运河东",
+      "to": "潞源",
+      "supported": 43,
+      "total": 43,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "潞源",
+      "to": "潞源东",
+      "supported": 35,
+      "total": 35,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "潞源东",
+      "to": "燕郊",
+      "supported": 286,
+      "total": 286,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "燕郊",
+      "to": "神威大街",
+      "supported": 131,
+      "total": 131,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "神威大街",
+      "to": "潮白大街",
+      "supported": 59,
+      "total": 59,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "潮白大街",
+      "to": "高楼",
+      "supported": 180,
+      "total": 180,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "高楼",
+      "to": "齐心庄",
+      "supported": 277,
+      "total": 277,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "齐心庄",
+      "to": "马坊物流港",
+      "supported": 303,
+      "total": 317,
+      "longest": 14,
+      "miss": [
+        5614,
+        1562
+      ]
+    },
+    {
+      "line": "22",
+      "from": "马坊物流港",
+      "to": "马昌营",
+      "supported": 368,
+      "total": 368,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "马昌营",
+      "to": "国农港",
+      "supported": 157,
+      "total": 157,
+      "longest": 0
+    },
+    {
+      "line": "22",
+      "from": "国农港",
+      "to": "平谷",
+      "supported": 56,
+      "total": 56,
       "longest": 0
     }
   ]

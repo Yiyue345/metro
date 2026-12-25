@@ -1,3 +1,4 @@
+import { addPinggu, planRaster } from './pinggu.mjs';
 import { alignStations } from './align-stations.mjs';
 import { writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
@@ -74,6 +75,7 @@ export async function buildMap() {
     overrides[name]??=[[x,y,6.6,6.6,0,['t1']]];
   }
   paths.push({id:'t1',key:'t1',stops:tram.map(row=>row[0])});
+  lineNames['22']='22号线';
   const order=Object.keys(lineNames);
   const lines=order.map(id=>({id,name:lineNames[id],color:colors[id]}));
   const anchors={};
@@ -118,6 +120,14 @@ export async function buildMap() {
   const mapHeight=Math.ceil((airport[1]+90)/10)*10;
   const mapMeta={width:mapWidth,height:mapHeight,edition};
 
+  const waypoints=await read(script('route-waypoints.json'));
+  const trace=services=>traceNetwork(geometryInput,services.map(path=>({...path,stops:path.stops.map(n=>({n}))})),anchors,waypoints,boundaries);
+  const traced=trace(paths);
+  const pinggu=await addPinggu({records,coordinates,paths,anchors,toMain,traced});
+  geometryInput.plan=await planRaster(pinggu.transform);
+  const extension=trace(paths.filter(p=>p.id==='22'));
+  traced.routes.push(...extension.routes);
+  traced.review.push(...extension.review);
   const stations=[],planned=[],symbols={},english={};
   const walking=new Set(['巴沟','荣昌东街','木樨地']);
   for(const [id,record] of Object.entries(records)) {
@@ -138,8 +148,6 @@ export async function buildMap() {
     english[id]=record.english;
   }
 
-  const waypoints=await read(script('route-waypoints.json'));
-  const traced=traceNetwork(geometryInput,paths.map(path=>({...path,stops:path.stops.map(n=>({n}))})),anchors,waypoints,boundaries);
   alignStraightTracks(traced.routes,traced.review,geometryInput,insetFit,symbols);
   // Elevated S1 crosses above line 6 between Jin'anqiao and Pingguoyuan.
   const [s1] = traced.routes.splice(traced.routes.findIndex(route => route.id === 's1'), 1);
@@ -149,7 +157,13 @@ export async function buildMap() {
   traced.routes.splice(traced.routes.findIndex(route => route.id === '10'), 0, express);
   for(const route of traced.routes)route.color=colors[route.id];
   const transfers=await read(data('transport-transfers.json'));
-  const labels=placeLabels([...stations,...planned],symbols,anchors,english,traced.routes,transfers,mapHeight,{}, {prioritizeProximity:true});
+  const labels=placeLabels([...stations,...planned],symbols,anchors,english,traced.routes,transfers,mapHeight,{
+    // Keep the long interchange label above the bend and the two
+    // horizontal names below their tracks, including on narrow screens.
+    北运河东:{x:3616,y:2182,fontSize:14,englishLineLength:12,anchor:'end',badgeOffsetX:-41,badgeOffsetY:-16},
+    双桥:{x:3009,y:2203,fontSize:14,englishLineLength:22,anchor:'middle'},
+    平谷:{x:5497,y:695,fontSize:14,englishLineLength:22,anchor:'middle'},
+  }, {prioritizeProximity:true});
   alignStations([...stations,...planned],symbols,traced.routes,traced.review);
   // Keep the corrected label closer to its own ring than to Xidan.
   labels.positions['太平桥'].x-=1.5;
@@ -178,7 +192,7 @@ export async function buildMap() {
   const values=residuals.map(r=>r.meters);
   const meta={
     edition, author:'简办动态演示',sourceSize:[width,height],sha256:files,
-    mainCrop:[mapOrigin[0],mapOrigin[1],mapWidth+mapOrigin[0],height],
+    mainCrop:[mapOrigin[0],mapOrigin[1],4710,height],pinggu,
     canvas:mapMeta,sourceSnapshot:{url:providers.amap,sha256:await sha256(script('amap-beijing-source.json')),crs:'GCJ-02'},
     lookup:sourceNotes,
   };
@@ -189,7 +203,7 @@ export async function buildMap() {
   const registrationReview={
     origin:registration.origin,east:registration.east,controlCount:controls.length,
     residualMeters:{median:quantile(values,.5),p95:quantile(values,.95),max:Math.max(...values)},
-    inset, residuals:residuals.sort((a,b)=>b.meters-a.meters),
+    inset, pinggu:pinggu.transform, residuals:residuals.sort((a,b)=>b.meters-a.meters),
   };
   const filesToWrite={
     'operating-stations.json':stations,'planned-stations.json':planned,'station-symbols.json':symbols,

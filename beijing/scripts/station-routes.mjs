@@ -135,12 +135,16 @@ function recenter(points, clean, id, first, last) {
 
 // This is the centre of the pair of outlines, including the white channel.
 export function bandWeight(raw) {
+  // Only the opening section uses the registered planning sheet.
+  const plan=raw.plan && bandWeight(raw.plan);
+  const stride=raw.width??sourceWidth;
   const {rgb}=raw;
   const samples=[[2,0],[0,2],[2,2],[2,-2],[3,0],[0,3],[3,2],[2,3],[3,-2],[2,-3]];
   function color(x,y,id) {
+    if(plan && id==='22')return plan.color(x,y,id);
     x=Math.round(x); y=Math.round(y);
-    if(x<0||x>=sourceWidth||y<0||y>=sourceHeight)return 0;
-    const i=(y*sourceWidth+x)*3;
+    if(x<0||x>=stride||y<0||y>=sourceHeight)return 0;
+    const i=(y*stride+x)*3;
     const [r,g,b]=palette[id];
     const pixel=[rgb[i],rgb[i+1],rgb[i+2]];
     const distance=Math.hypot(pixel[0]-r,pixel[1]-g,pixel[2]-b);
@@ -159,12 +163,13 @@ export function bandWeight(raw) {
   // A soft palette score guides A* across obstructions. Only this strict
   // pixel classification can influence a fitted centreline.
   const keys=Object.keys(palette);
-  const rivals=Object.fromEntries(keys.map(id=>[id,keys.filter(key=>key!==id&&
+  const rivals=Object.fromEntries(keys.map(id=>[id,keys.filter(key=>key!=='22'&&key!==id&&
     Math.hypot(...palette[id].map((v,i)=>v-palette[key][i]))>27)]));
   function clean(x,y,id) {
+    if(plan && id==='22')return plan.clean(x,y,id);
     x=Math.round(x);y=Math.round(y);
-    if(x<0||x>=sourceWidth||y<0||y>=sourceHeight)return false;
-    const at=(y*sourceWidth+x)*3, r=rgb[at], g=rgb[at+1], b=rgb[at+2];
+    if(x<0||x>=stride||y<0||y>=sourceHeight)return false;
+    const at=(y*stride+x)*3, r=rgb[at], g=rgb[at+1], b=rgb[at+2];
     const chroma=Math.max(r,g,b)-Math.min(r,g,b);
     if(chroma<(id==='capital-airport'?18:29)||Math.max(r,g,b)<76)return false;
     const error=([R,G,B])=>(r-R)**2+(g-G)**2+(b-B)**2;

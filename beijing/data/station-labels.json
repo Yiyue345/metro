@@ -76,6 +76,15 @@
     "y": 1349.24,
     "anchor": "start"
   },
+  "北运河东": {
+    "x": 3616,
+    "y": 2182,
+    "fontSize": 14,
+    "englishLineLength": 12,
+    "anchor": "end",
+    "badgeOffsetX": -41,
+    "badgeOffsetY": -16
+  },
   "3号航站楼": {
     "fontSize": 14,
     "englishLineLength": 36,
@@ -117,13 +126,6 @@
     "x": 1785,
     "y": 1996.75,
     "anchor": "end"
-  },
-  "北运河东": {
-    "fontSize": 14,
-    "englishLineLength": 22,
-    "x": 3636,
-    "y": 2249,
-    "anchor": "middle"
   },
   "朝阳站": {
     "fontSize": 14,
@@ -257,6 +259,13 @@
     "x": 1780.5,
     "y": 2216.52,
     "anchor": "middle"
+  },
+  "通州北关": {
+    "fontSize": 14,
+    "englishLineLength": 16,
+    "x": 3405.5,
+    "y": 2115.54,
+    "anchor": "end"
   },
   "丽泽商务区": {
     "fontSize": 14,
@@ -639,7 +648,7 @@
   "建国门": {
     "fontSize": 14,
     "englishLineLength": 36,
-    "x": 2352.8,
+    "x": 2347.8,
     "y": 2166.8,
     "anchor": "middle"
   },
@@ -762,6 +771,13 @@
     "y": 1630.04,
     "anchor": "start"
   },
+  "马坊物流港": {
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "x": 5046.24,
+    "y": 1281.86,
+    "anchor": "start"
+  },
   "复兴门": {
     "fontSize": 14,
     "englishLineLength": 36,
@@ -862,7 +878,7 @@
   },
   "传媒大学": {
     "fontSize": 14,
-    "englishLineLength": 36,
+    "englishLineLength": 22,
     "x": 2902,
     "y": 2204.32,
     "anchor": "middle"
@@ -958,19 +974,12 @@
     "y": 1878.04,
     "anchor": "end"
   },
-  "通州北关": {
-    "fontSize": 14,
-    "englishLineLength": 16,
-    "x": 3424,
-    "y": 2123.04,
-    "anchor": "start"
-  },
   "物资学院路": {
     "fontSize": 14,
     "englishLineLength": 16,
-    "x": 3310,
-    "y": 2093.32,
-    "anchor": "middle"
+    "x": 3301,
+    "y": 2093.04,
+    "anchor": "end"
   },
   "海淀五路居": {
     "fontSize": 14,
@@ -992,6 +1001,13 @@
     "x": 2646,
     "y": 2440.04,
     "anchor": "start"
+  },
+  "管庄": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3109.5,
+    "y": 2200.54,
+    "anchor": "end"
   },
   "天通苑南": {
     "fontSize": 14,
@@ -1069,6 +1085,13 @@
     "x": 194,
     "y": 3448.04,
     "anchor": "start"
+  },
+  "红庙": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2524.22,
+    "y": 2147.5,
+    "anchor": "end"
   },
   "东单": {
     "fontSize": 14,
@@ -1219,7 +1242,7 @@
   },
   "北运河西": {
     "fontSize": 14,
-    "englishLineLength": 12,
+    "englishLineLength": 16,
     "x": 3543,
     "y": 2245.32,
     "anchor": "middle"
@@ -1332,9 +1355,9 @@
   "金台夕照": {
     "fontSize": 14,
     "englishLineLength": 36,
-    "x": 2464,
-    "y": 2151.04,
-    "anchor": "start"
+    "x": 2446,
+    "y": 2147.04,
+    "anchor": "end"
   },
   "四季青桥": {
     "fontSize": 14,
@@ -1349,6 +1372,20 @@
     "x": 1141,
     "y": 1206.32,
     "anchor": "middle"
+  },
+  "神威大街": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 4152,
+    "y": 1791,
+    "anchor": "start"
+  },
+  "潮白大街": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 4146,
+    "y": 1666,
+    "anchor": "start"
   },
   "天安门西": {
     "fontSize": 14,
@@ -1412,6 +1449,13 @@
     "x": 2627.5,
     "y": 2581.04,
     "anchor": "start"
+  },
+  "芙蓉西路": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3541,
+    "y": 2142,
+    "anchor": "middle"
   },
   "国展": {
     "fontSize": 14,
@@ -1700,6 +1744,13 @@
     "y": 3345.44,
     "anchor": "start"
   },
+  "定福庄": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2947,
+    "y": 2162.32,
+    "anchor": "middle"
+  },
   "阜成门": {
     "fontSize": 14,
     "englishLineLength": 36,
@@ -1724,16 +1775,16 @@
   "通运门": {
     "fontSize": 14,
     "englishLineLength": 36,
-    "x": 3483,
-    "y": 2168.04,
-    "anchor": "start"
+    "x": 3465,
+    "y": 2184.04,
+    "anchor": "end"
   },
   "青年路": {
     "fontSize": 14,
     "englishLineLength": 36,
-    "x": 2723,
-    "y": 2116.32,
-    "anchor": "middle"
+    "x": 2714,
+    "y": 2114.04,
+    "anchor": "end"
   },
   "黑庄户": {
     "fontSize": 14,
@@ -1874,6 +1925,34 @@
     "x": 2662.9,
     "y": 3300.84,
     "anchor": "start"
+  },
+  "潞源东": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3810,
+    "y": 2187.04,
+    "anchor": "start"
+  },
+  "齐心庄": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 4787,
+    "y": 1668.04,
+    "anchor": "start"
+  },
+  "马昌营": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 5157.47,
+    "y": 706.24,
+    "anchor": "start"
+  },
+  "国农港": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 5376.51,
+    "y": 694.16,
+    "anchor": "middle"
   },
   "四道桥": {
     "fontSize": 14,
@@ -2152,7 +2231,7 @@
     "fontSize": 14,
     "englishLineLength": 36,
     "x": 3687,
-    "y": 2201,
+    "y": 2243.32,
     "anchor": "middle"
   },
   "高楼金": {
@@ -2272,6 +2351,13 @@
     "englishLineLength": 36,
     "x": 1740,
     "y": 2766.32,
+    "anchor": "middle"
+  },
+  "甘露园": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2741,
+    "y": 2155.32,
     "anchor": "middle"
   },
   "五棵松": {
@@ -2445,9 +2531,9 @@
   "十里堡": {
     "fontSize": 14,
     "englishLineLength": 36,
-    "x": 2648,
-    "y": 2117.82,
-    "anchor": "middle"
+    "x": 2638.5,
+    "y": 2115.04,
+    "anchor": "end"
   },
   "科怡路": {
     "fontSize": 14,
@@ -2491,6 +2577,13 @@
     "y": 3341.04,
     "anchor": "end"
   },
+  "慈云寺": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 2590,
+    "y": 2165.32,
+    "anchor": "middle"
+  },
   "香山": {
     "fontSize": 14,
     "englishLineLength": 36,
@@ -2499,17 +2592,10 @@
     "anchor": "end"
   },
   "双桥": {
+    "x": 3009,
+    "y": 2203,
     "fontSize": 14,
-    "englishLineLength": 36,
-    "x": 3018,
-    "y": 2198.04,
-    "anchor": "start"
-  },
-  "管庄": {
-    "fontSize": 14,
-    "englishLineLength": 36,
-    "x": 3119,
-    "y": 2206.32,
+    "englishLineLength": 22,
     "anchor": "middle"
   },
   "杨庄": {
@@ -2652,6 +2738,13 @@
     "y": 3387.24,
     "anchor": "start"
   },
+  "永顺": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3330,
+    "y": 2173.04,
+    "anchor": "start"
+  },
   "古城": {
     "fontSize": 14,
     "englishLineLength": 36,
@@ -2690,7 +2783,7 @@
   "草房": {
     "fontSize": 14,
     "englishLineLength": 36,
-    "x": 3198,
+    "x": 3195,
     "y": 2108.32,
     "anchor": "middle"
   },
@@ -2806,6 +2899,13 @@
     "y": 2673.32,
     "anchor": "middle"
   },
+  "燕郊": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 4169,
+    "y": 2027,
+    "anchor": "start"
+  },
   "梨园": {
     "fontSize": 14,
     "englishLineLength": 36,
@@ -2896,6 +2996,27 @@
     "x": 609,
     "y": 3405.5,
     "anchor": "start"
+  },
+  "潞源": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 3717,
+    "y": 2197.32,
+    "anchor": "middle"
+  },
+  "高楼": {
+    "fontSize": 14,
+    "englishLineLength": 36,
+    "x": 4382,
+    "y": 1610.04,
+    "anchor": "start"
+  },
+  "平谷": {
+    "x": 5497,
+    "y": 695,
+    "fontSize": 14,
+    "englishLineLength": 22,
+    "anchor": "middle"
   },
   "四惠": {
     "fontSize": 14,

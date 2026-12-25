@@ -65,6 +65,12 @@
     "stationDistance": 14.58,
     "confusion": 0
   },
+  "北运河东": {
+    "collisionPixels": 0,
+    "routePixels": 11,
+    "stationDistance": 24.51,
+    "confusion": 0
+  },
   "3号航站楼": {
     "collisionPixels": 0,
     "routePixels": 0,
@@ -99,12 +105,6 @@
     "collisionPixels": 0,
     "routePixels": 108,
     "stationDistance": 8.78,
-    "confusion": 0
-  },
-  "北运河东": {
-    "collisionPixels": 0,
-    "routePixels": 0,
-    "stationDistance": 13.68,
     "confusion": 0
   },
   "朝阳站": {
@@ -219,6 +219,12 @@
     "collisionPixels": 0,
     "routePixels": 204,
     "stationDistance": 9.5,
+    "confusion": 0
+  },
+  "通州北关": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 10.84,
     "confusion": 0
   },
   "丽泽商务区": {
@@ -547,7 +553,7 @@
   },
   "建国门": {
     "collisionPixels": 0,
-    "routePixels": 85,
+    "routePixels": 178,
     "stationDistance": 17.26,
     "confusion": 0
   },
@@ -651,6 +657,12 @@
     "collisionPixels": 0,
     "routePixels": 0,
     "stationDistance": 12.12,
+    "confusion": 0
+  },
+  "马坊物流港": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 7,
     "confusion": 0
   },
   "复兴门": {
@@ -821,16 +833,10 @@
     "stationDistance": 8,
     "confusion": 0
   },
-  "通州北关": {
-    "collisionPixels": 0,
-    "routePixels": 0,
-    "stationDistance": 8,
-    "confusion": 0
-  },
   "物资学院路": {
     "collisionPixels": 0,
-    "routePixels": 0,
-    "stationDistance": 9,
+    "routePixels": 1,
+    "stationDistance": 11.83,
     "confusion": 0
   },
   "海淀五路居": {
@@ -849,6 +855,12 @@
     "collisionPixels": 0,
     "routePixels": 0,
     "stationDistance": 8.18,
+    "confusion": 0
+  },
+  "管庄": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 10.84,
     "confusion": 0
   },
   "天通苑南": {
@@ -915,6 +927,12 @@
     "collisionPixels": 0,
     "routePixels": 6,
     "stationDistance": 8.18,
+    "confusion": 0
+  },
+  "红庙": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 8.64,
     "confusion": 0
   },
   "东单": {
@@ -1141,8 +1159,8 @@
   },
   "金台夕照": {
     "collisionPixels": 0,
-    "routePixels": 20,
-    "stationDistance": 8.18,
+    "routePixels": 196,
+    "stationDistance": 8,
     "confusion": 0
   },
   "四季青桥": {
@@ -1155,6 +1173,18 @@
     "collisionPixels": 0,
     "routePixels": 0,
     "stationDistance": 9,
+    "confusion": 0
+  },
+  "神威大街": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 7,
+    "confusion": 0
+  },
+  "潮白大街": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 7,
     "confusion": 0
   },
   "天安门西": {
@@ -1209,6 +1239,12 @@
     "collisionPixels": 0,
     "routePixels": 8,
     "stationDistance": 8.67,
+    "confusion": 0
+  },
+  "芙蓉西路": {
+    "collisionPixels": 0,
+    "routePixels": 39,
+    "stationDistance": 16.76,
     "confusion": 0
   },
   "国展": {
@@ -1457,6 +1493,12 @@
     "stationDistance": 6.3,
     "confusion": 0
   },
+  "定福庄": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 9,
+    "confusion": 0
+  },
   "阜成门": {
     "collisionPixels": 0,
     "routePixels": 0,
@@ -1477,14 +1519,14 @@
   },
   "通运门": {
     "collisionPixels": 0,
-    "routePixels": 13,
-    "stationDistance": 8.18,
+    "routePixels": 1,
+    "stationDistance": 8,
     "confusion": 0
   },
   "青年路": {
     "collisionPixels": 0,
     "routePixels": 0,
-    "stationDistance": 9,
+    "stationDistance": 10.45,
     "confusion": 0
   },
   "黑庄户": {
@@ -1606,6 +1648,30 @@
     "collisionPixels": 0,
     "routePixels": 0,
     "stationDistance": 6.3,
+    "confusion": 0
+  },
+  "潞源东": {
+    "collisionPixels": 0,
+    "routePixels": 11,
+    "stationDistance": 8.18,
+    "confusion": 0
+  },
+  "齐心庄": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 8.18,
+    "confusion": 0
+  },
+  "马昌营": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 7,
+    "confusion": 0
+  },
+  "国农港": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 9,
     "confusion": 0
   },
   "四道桥": {
@@ -1845,7 +1911,7 @@
   "郝家府": {
     "collisionPixels": 0,
     "routePixels": 0,
-    "stationDistance": 16.76,
+    "stationDistance": 9,
     "confusion": 0
   },
   "高楼金": {
@@ -1945,6 +2011,12 @@
     "confusion": 0
   },
   "白盆窑": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 9,
+    "confusion": 0
+  },
+  "甘露园": {
     "collisionPixels": 0,
     "routePixels": 0,
     "stationDistance": 9,
@@ -2097,7 +2169,7 @@
   "十里堡": {
     "collisionPixels": 0,
     "routePixels": 0,
-    "stationDistance": 9.5,
+    "stationDistance": 10.84,
     "confusion": 0
   },
   "科怡路": {
@@ -2136,6 +2208,12 @@
     "stationDistance": 8,
     "confusion": 0
   },
+  "慈云寺": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 9,
+    "confusion": 0
+  },
   "香山": {
     "collisionPixels": 0,
     "routePixels": 0,
@@ -2145,13 +2223,7 @@
   "双桥": {
     "collisionPixels": 0,
     "routePixels": 0,
-    "stationDistance": 10.45,
-    "confusion": 0
-  },
-  "管庄": {
-    "collisionPixels": 0,
-    "routePixels": 0,
-    "stationDistance": 9,
+    "stationDistance": 11.68,
     "confusion": 0
   },
   "杨庄": {
@@ -2272,6 +2344,12 @@
     "collisionPixels": 0,
     "routePixels": 0,
     "stationDistance": 6.3,
+    "confusion": 0
+  },
+  "永顺": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 8.18,
     "confusion": 0
   },
   "古城": {
@@ -2406,6 +2484,12 @@
     "stationDistance": 9,
     "confusion": 0
   },
+  "燕郊": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 7,
+    "confusion": 0
+  },
   "梨园": {
     "collisionPixels": 0,
     "routePixels": 6,
@@ -2482,6 +2566,24 @@
     "collisionPixels": 0,
     "routePixels": 0,
     "stationDistance": 8.18,
+    "confusion": 0
+  },
+  "潞源": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 9,
+    "confusion": 0
+  },
+  "高楼": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 8.18,
+    "confusion": 0
+  },
+  "平谷": {
+    "collisionPixels": 0,
+    "routePixels": 0,
+    "stationDistance": 9.84,
     "confusion": 0
   },
   "四惠": {

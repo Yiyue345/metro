@@ -18,7 +18,7 @@ export const quantile = (values, q) => [...values].sort((a,b) => a-b)[Math.floor
 export const width = 5600;
 export const height = 4000;
 export const cropOrigin = [660, 0];
-export const mapWidth = 4050;
+export const mapWidth = 5600;
 
 export const ids = {
   '1号线八通线': '1', '4号线大兴线': '4', 'S1线': 's1', '昌平线': 'changping',
@@ -30,13 +30,13 @@ export const colors = {
   '1': '#c23931', '2': '#006198', '3': '#e70034', '4': '#008d9e', '5': '#a72180',
   '6': '#d29600', '7': '#fac670', '8': '#019a6b', '9': '#8ec21f', '10': '#009bc1',
   '11': '#ed7769', '12': '#c66b00', '13': '#f9e701', '14': '#d7a8a2', '15': '#69357d',
-  '16': '#77a22c', '17': '#00a8a9', '18': '#5754a3', '19': '#d6abbf',
+  '16': '#77a22c', '17': '#00a8a9', '18': '#5754a3', '19': '#d6abbf', '22': '#ea6183',
   s1: '#b35a20', changping: '#df80b3', fangshan: '#e96020', yanfang: '#e96020',
   yizhuang: '#ea0078', xijiao: '#e80038', 'capital-airport': '#a49cbb',
   'daxing-airport': '#0048a0', t1: '#eb002a',
 };
 export const palette = Object.fromEntries(Object.entries(colors).map(([id, hex]) => [id,
-  [...Buffer.from(hex.slice(1),'hex')]]));
+  [...Buffer.from(id==='22'?'f6bfc9':hex.slice(1),'hex')]]));
 export const difference = (a, b) => (a[0]-b[0])**2 + (a[1]-b[1])**2 + (a[2]-b[2])**2;
 export const project = ([lon,lat]) => [lon, -Math.asinh(Math.tan(lat*Math.PI/180))*180/Math.PI];
 export const unproject = ([x,y]) => [x, Math.atan(Math.sinh(-y*Math.PI/180))*180/Math.PI];

@@ -1,3 +1,4 @@
+import { planRaster } from './pinggu.mjs';
 import { writeFile } from 'node:fs/promises';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { readPath, sampleCurve } from './curves.mjs';
@@ -23,6 +24,7 @@ export async function auditRoutes() {
   const anchors=await read(script('station-anchors.json'));
   const registration=await read(script('registration-review.json'));
   const raw=await raster();
+  raw.plan=await planRaster(registration.pinggu);
   const {color}=bandWeight(raw);
   const reports=[];
   for(const line of routes) {
@@ -89,7 +91,10 @@ export async function makeOverlays() {
   const insetOverlay='<g fill="none" stroke="#581dff" stroke-width="5" transform="translate('+((ox-offset[0])/scale-left)+' '+((oy-offset[1])/scale-top)+') scale('+(1/scale)+')">'+sourceD(dax)+'</g>';
   const insetClose=await sharp(insetImage).composite([{input:svg(width,height,insetOverlay)}]).png().toBuffer();
   await writeFile(review('overlay-daxing-inset.png'),insetClose);
-  const main=await sharp(map).extract({left:ox,top:oy,width:mapMeta.width,height:4000}).png().toBuffer();
+  const east=await planRaster(registration.pinggu,'map');
+  const original=await sharp(map).extract({left:ox,top:oy,width:4050,height:4000}).png().toBuffer();
+  const main=await sharp(east).extract({left:ox,top:oy,width:mapMeta.width,height:4000})
+    .composite([{input:original,left:0,top:0}]).png().toBuffer();
   const full=await sharp(main).extend({top:0,left:0,right:0,bottom:mapMeta.height-4000,background:'#f9f9f9'}).png().toBuffer();
   const all=await sharp(full).composite([{input:svg(mapMeta.width,mapMeta.height,plot(0,0))}]).png().toBuffer();
   await sharp(all).resize({width:1760}).png().toBuffer().then(v=>writeFile(review('overlay-full.png'),v));

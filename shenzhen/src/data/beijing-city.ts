@@ -44,8 +44,8 @@ for (const [source, destination] of transferLinks.virtual ?? []) {
 }
 
 export const beijingDataset: MetroCityDataset = {
-  // Keep Xiaojie at the southeast edge for Tianjin navigation.
-  city: { id: 'beijing', name: '北京', assetBase: '/beijing', center: [116.40, 39.91], geographicBounds: [[115.72, 39.30], [117.095, 40.42]] },
+  // Leave room for Pinggu and its label while keeping Xiaojie accessible in the southeast.
+  city: { id: 'beijing', name: '北京', assetBase: '/beijing', center: [116.40, 39.91], geographicBounds: [[115.72, 39.30], [117.13, 40.42]] },
   mapMeta, stations, plannedStations, lines, routes,
   symbols: symbols as Record<string, StationSymbolGeometry>,
   labels: labels as Record<string, StationLabel>,

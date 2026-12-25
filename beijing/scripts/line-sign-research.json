@@ -234,6 +234,17 @@
       "reconstructed": true
     },
     {
+      "id": "22",
+      "name": "22号线",
+      "width": 46,
+      "height": 36,
+      "background": "#ea6183",
+      "foreground": "#ffffff",
+      "info": "数字色块，沿用 2 号线字形及双位编号间距，颜色取高德开通快照",
+      "source": "https://map.amap.com/service/subway?srhdata=1100_drw_beijing.json",
+      "reconstructed": true
+    },
+    {
       "id": "s1",
       "name": "S1线",
       "width": 49,

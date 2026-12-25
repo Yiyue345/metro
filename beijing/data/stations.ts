@@ -4,7 +4,7 @@ import roster from './operating-stations.json';
 export const plannedStations = planned as (typeof roster[number] & { status: 'planned' | 'suspended' })[];
 export const stations = roster;
 export const mapMeta = {
-  "width": 4050,
+  "width": 5600,
   "height": 4750,
   "edition": "2026.12"
 };
@@ -103,6 +103,11 @@ export const lines = [
     "id": "19",
     "name": "19号线",
     "color": "#d6abbf"
+  },
+  {
+    "id": "22",
+    "name": "22号线",
+    "color": "#ea6183"
   },
   {
     "id": "s1",
