@@ -28,7 +28,7 @@ function englishLines(name: string, maxLength = 24) {
   return result;
 }
 ---
-<svg id={neighbor ? `neighbor-diagram-${city.id}` : 'geographic-diagram'} data-city={city.id} class={neighbor ? 'geographic-neighbor-diagram' : undefined} role={neighbor ? undefined : 'group'} aria-hidden={neighbor ? 'true' : undefined} aria-label={neighbor ? undefined : `${city.name}地铁站点地图，可拖动和缩放`} viewBox={`0 0 ${mapMeta.width} ${mapMeta.height}`}>
+<svg id={neighbor ? `neighbor-diagram-${city.id}` : 'geographic-diagram'} data-city={city.id} class={neighbor ? 'geographic-neighbor-diagram' : undefined} role={neighbor ? undefined : 'group'} aria-hidden={neighbor ? 'true' : undefined} aria-label={neighbor ? undefined : `${city.name}地铁站点地图，可拖动和缩放`} viewBox={`0 ${mapMeta.minY ?? 0} ${mapMeta.width} ${mapMeta.height}`}>
   <g class="vector-layer routes-layer" aria-hidden="true">
     {routes.map(route => <g class="metro-route" data-route={route.id} stroke={route.color} stroke-width={route.width} fill="none">{route.paths.map(path => <path d={path} />)}{route.branchPaths?.map(path => <path d={path} />)}{route.terminalMarkers?.map(marker => <circle cx={marker.x} cy={marker.y} r={marker.radius} fill={route.color} stroke="#fff" stroke-width="1.8" />)}{route.inactivePaths?.map(path => <path d={path} stroke="#b6b6b6" />)}</g>)}
   </g>

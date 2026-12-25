@@ -6,18 +6,17 @@ stations and crosses small occlusions at station rings/interchanges. Ground
 and underground track decorations are reduced to one colored center stroke.
 """
 from pathlib import Path
-import sys,json,math,heapq,time
+import sys,json,math,time
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT.parent/'shenzhen/.ocr-deps'))
 import cv2
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
-from route_curves import make_curve
+from route_curves import make_curve, trace
 
 sys.path.insert(0, str(ROOT.parent/'shenzhen/scripts'))
 from align_station_parts import restore_sources, run as align_parts
 
-SCALE=2
 source=Image.open(ROOT/'public/maps/hangzhou-reference.jpg').convert('RGB')
 pure=ROOT/'public/maps/hangzhou-reference-pure.jpg'
 trace_source=Image.open(pure).convert('RGB')
@@ -58,48 +57,6 @@ def position(name,line_id):
             anchors.append((float(np.median(xx[selected])),float(np.median(yy[selected]))))
         else:anchors.append((p['x'],p['y']))
     return (sum(p[0] for p in anchors)/len(anchors),sum(p[1] for p in anchors)/len(anchors))
-
-def trace(start,end,distance,inside):
-    a=tuple(round(v/SCALE) for v in start);b=tuple(round(v/SCALE) for v in end)
-    span=math.dist(a,b);margin=round(min(200,max(55,span*.4)))
-    x0=max(0,min(a[0],b[0])-margin);x1=min(2954,max(a[0],b[0])+margin)
-    y0=max(0,min(a[1],b[1])-margin);y1=min(1599,max(a[1],b[1])+margin)
-    d=distance[y0:y1+1,x0:x1+1]
-    ins=inside[y0:y1+1,x0:x1+1]
-    cost=(1+.9*np.minimum(d,55)**1.7+.7/(ins+1)).astype(np.float32)
-    aa=(a[0]-x0,a[1]-y0);bb=(b[0]-x0,b[1]-y0)
-    # Fill node rings so a tiny white/black gap cannot pull the trace around them.
-    for cx,cy in [aa,bb]:
-        cv2.circle(cost,(cx,cy),3,1.0,-1)
-    w=cost.shape[1];h=cost.shape[0]
-    startkey=aa[1]*w+aa[0];endkey=bb[1]*w+bb[0]
-    best=np.full(w*h,np.inf,dtype=np.float64);best[startkey]=0
-    previous=np.full(w*h,-1,dtype=np.int32)
-    queue=[(math.dist(aa,bb),0,startkey)]
-    directions=[(-1,0,1),(1,0,1),(0,-1,1),(0,1,1),(-1,-1,1.41421356),(-1,1,1.41421356),(1,-1,1.41421356),(1,1,1.41421356)]
-    expanded=0
-    while queue:
-        _,g,k=heapq.heappop(queue)
-        if g>best[k]:continue
-        if k==endkey:break
-        expanded+=1
-        y,x=divmod(k,w)
-        for dx,dy,length in directions:
-            nx=x+dx;ny=y+dy
-            if not(0<=nx<w and 0<=ny<h):continue
-            nk=ny*w+nx;ng=g+length*float((cost[y,x]+cost[ny,nx])*.5)
-            if ng<best[nk]:
-                best[nk]=ng;previous[nk]=k
-                heapq.heappush(queue,(ng+math.hypot(nx-bb[0],ny-bb[1]),ng,nk))
-    assert previous[endkey]>=0 or startkey==endkey,'A* failed'
-    keys=[endkey]
-    while keys[-1]!=startkey:keys.append(int(previous[keys[-1]]))
-    points=[((k%w+x0)*SCALE,(k//w+y0)*SCALE) for k in reversed(keys)]
-    points[0]=start;points[-1]=end
-    departures=[float(distance[min(1599,round(y/SCALE)),min(2954,round(x/SCALE))])*SCALE for x,y in points]
-    length=sum(math.dist(p,q) for p,q in zip(points,points[1:]))
-    info={'length':round(length,1),'directLength':round(math.dist(start,end),1),'maxColorDistance':round(max(departures),1),'offBandFraction':round(sum(d>6 for d in departures)/len(departures),3),'expanded':expanded}
-    return points,info
 
 def refine_huanglong_bend(controls, rgb):
     # Audit #1 uses cropped-image pixels from the 2026.05 pure reference.

@@ -1,0 +1,109 @@
+{
+  "quality": {
+    "kind": "globally tangent-continuous cubic Bezier",
+    "cubicCount": 199,
+    "rawPointCount": 925,
+    "maxTracedCorridorDeviation": 1.73,
+    "p95TracedCorridorDeviation": 1.22
+  },
+  "intervals": [
+    {
+      "length": 158.1,
+      "directLength": 130.5,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 638
+    },
+    {
+      "length": 172.1,
+      "directLength": 154.7,
+      "maxColorDistance": 2.8,
+      "offBandFraction": 0.0,
+      "expanded": 758
+    },
+    {
+      "length": 85.9,
+      "directLength": 84.1,
+      "maxColorDistance": 2.8,
+      "offBandFraction": 0.0,
+      "expanded": 246
+    },
+    {
+      "length": 122.3,
+      "directLength": 101.0,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 517
+    },
+    {
+      "length": 121.1,
+      "directLength": 117.4,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 401
+    },
+    {
+      "length": 61.7,
+      "directLength": 60.1,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 138
+    },
+    {
+      "length": 248.9,
+      "directLength": 215.7,
+      "maxColorDistance": 2.8,
+      "offBandFraction": 0.0,
+      "expanded": 1505
+    },
+    {
+      "length": 213.0,
+      "directLength": 191.8,
+      "maxColorDistance": 2.8,
+      "offBandFraction": 0.0,
+      "expanded": 1071
+    },
+    {
+      "length": 330.6,
+      "directLength": 273.4,
+      "maxColorDistance": 2.8,
+      "offBandFraction": 0.0,
+      "expanded": 2162
+    },
+    {
+      "length": 128.9,
+      "directLength": 100.2,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 583
+    },
+    {
+      "length": 110.3,
+      "directLength": 102.0,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 410
+    },
+    {
+      "length": 89.4,
+      "directLength": 83.7,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 277
+    },
+    {
+      "length": 125.2,
+      "directLength": 119.7,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 454
+    },
+    {
+      "length": 124.9,
+      "directLength": 115.4,
+      "maxColorDistance": 2.0,
+      "offBandFraction": 0.0,
+      "expanded": 502
+    }
+  ]
+}

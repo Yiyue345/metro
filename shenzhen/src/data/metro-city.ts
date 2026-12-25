@@ -23,7 +23,7 @@ export interface StationSymbolGeometry {
 export interface StationLabel { x: number; y: number; anchor: 'start' | 'middle' | 'end'; fontSize: number; englishLineLength?: number; badgeOffsetX?: number; badgeOffsetY?: number }
 export interface MetroStation {
   id: string; name: string; x: number; y: number; lines: string[]; aliases?: string[];
-  status?: 'planned' | 'suspended'; englishName?: string; label?: StationLabel; symbol?: StationSymbolGeometry;
+  status?: 'planned' | 'suspended'; mobileLocateZoom?: number; englishName?: string; label?: StationLabel; symbol?: StationSymbolGeometry;
 }
 export interface MetroOperator { id: string; name: string; company: string; url: string; logo: string }
 export interface ExternalMetroLine { id: string; name: string; color: string; badge: string }
@@ -49,7 +49,7 @@ export interface MetroCityDataset {
     geographicBounds: [[number, number], [number, number]];
     overviewPadding?: { desktop: OverviewPadding; mobile: OverviewPadding };
   };
-  mapMeta: { width: number; height: number };
+  mapMeta: { width: number; height: number; minY?: number };
   stations: MetroStation[]; plannedStations: MetroStation[];
   lines: { id: string; name: string; color: string }[];
   symbols: Record<string, StationSymbolGeometry>;

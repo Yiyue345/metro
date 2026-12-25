@@ -328,7 +328,8 @@ export function createBasemap(
   function locate(id: string, targetZoom?: number) {
     const point = coordinateFor(id);
     if (!point || !map) return;
-    const zoom = Math.min(basemap.maxZoom, targetZoom ?? basemap.maxZoom);
+    const mobileZoom = workspace.clientWidth <= 600 ? data.stations.find(station => station.id === id)?.mobileLocateZoom : undefined;
+    const zoom = Math.min(basemap.maxZoom, targetZoom ?? basemap.maxZoom, mobileZoom ?? basemap.maxZoom);
     map.easeTo({
       center: [point.lon, point.lat],
       zoom,

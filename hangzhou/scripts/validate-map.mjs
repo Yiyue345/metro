@@ -52,11 +52,39 @@ check('2026.05 operating and planned roster', () => {
   assert.deepEqual(new Set(roster.lines.flatMap(l => l.stations)), ids);
   assert.equal(stations.reduce((sum, s) => sum + s.lines.length, 0), 319);
   assert.equal(checked.lineStationMembershipCount, 319);
+  assert(!ids.has('狮子山'));
   assert(ids.has('火车东站') && ids.has('火车东站(东广场)'));
   assert.deepEqual(stations.find(s => s.id === '火车东站').lines, ['1', '4']);
   assert.deepEqual(stations.find(s => s.id === '火车东站(东广场)').lines, ['6', '19']);
-  validateVisitedStations(read('visited-stations.json'), ids);
-  validateStationNotes(read('station-notes.json'), ids);
+});
+
+check('Hangde extension and reserved stop', () => {
+  const north = read('hangde.json'), source = json('hangde-source.json'), report = json('hangde-review.json');
+  const expected = '双陈 云会 东山漾 仁和 启航路 八字桥 下渚湖 舞阳 地信小镇 春晖公园 德清体育中心 狮子山 浙工大莫干山校区 德清高铁站'.split(' ');
+  assert.deepEqual(north.stations.map(s => s.id), expected);
+  assert.deepEqual(north.stations.filter(s => s.reserved).map(s => s.id), ['狮子山']);
+  assert.equal(north.minY, source.crop[1] - meta.crop[1]);
+  const eligible = new Set(ids), known = new Set(allIds);
+  for (const [i,s] of north.stations.entries()) {
+    const original = source.stations[i];
+    assert(!known.has(s.id) && s.name === original.name && s.englishName === original.english);
+    assert.deepEqual(s.lines, ['10']);
+    assert(original.node && s.lat === original.lat && s.lon === original.lon);
+    assert(s.lat > 30.38 && s.lat < 30.57 && s.lon > 119.95 && s.lon < 120.12);
+    assert(Math.hypot(s.x + meta.crop[0] - source.crop[0] - original.ring[0], s.y - north.minY - original.ring[1]) < 2);
+    known.add(s.id);
+    if (!s.reserved) eligible.add(s.id);
+  }
+  validateVisitedStations(read('visited-stations.json'), eligible);
+  validateStationNotes(read('station-notes.json'), known);
+  const base = routes.find(r => r.id === '10').paths[0];
+  assert.equal(north.path.split(' ').at(-1), base.split(' ')[1]);
+  const points = north.path.split(' ').filter(p => p.includes(',')).map(p => p.split(',').map(Number));
+  assert(points.every(([x,y]) => x >= 0 && x <= meta.width && y >= north.minY && y <= meta.height));
+  assert.equal(points.length, 1 + report.quality.cubicCount * 3);
+  assert.equal(report.intervals.length, expected.length);
+  assert(report.quality.maxTracedCorridorDeviation < 4.5);
+  assert(report.intervals.every(i => i.maxColorDistance < 8 && i.offBandFraction < .15));
 });
 
 check('Complete symbols, labels, English, coordinates and lines', () => {
@@ -229,4 +257,4 @@ check('Shared source registration at Guniangqiao', () => {
 if (failures.length) {
   console.error(`Hangzhou validation failed (${failures.length} checks):\n${failures.map(f => `- ${f}`).join('\n')}`);
   process.exitCode = 1;
-} else console.log('Verified 270 operating + 1 planned stations, 319 operating memberships, 13 lines, 271 source-backed coordinates, complete symbols/labels/English/badges, 15 continuous route paths and shared Hangzhou–Shaoxing registration.');
+} else console.log('Verified 13 northern stops + reserved Shizishan, base network of 270 operating + 1 planned stations, 319 operating memberships, 13 lines, 271 source-backed coordinates, complete symbols/labels/English/badges, 15 continuous route paths and shared Hangzhou–Shaoxing registration.');

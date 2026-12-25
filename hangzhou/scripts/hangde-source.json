@@ -1,0 +1,173 @@
+{
+  "edition": "2026.11",
+  "plain": "12ac33892b40ea326bb452a496dd00e7e8f728735cf1fd3c0d9c5f88c1727651",
+  "map": "8fbefa15ce2fb5809687e6583a45aa9ae6282145335d1bc34a3c552618723dd0",
+  "crop": [
+    1700,
+    200,
+    2670,
+    1370
+  ],
+  "credit": "© OpenStreetMap contributors, ODbL 1.0",
+  "source": "https://www.openstreetmap.org/node/",
+  "crs": "WGS84",
+  "retrieved": "2026-12-26",
+  "stations": [
+    {
+      "name": "双陈",
+      "english": "Shuangchen",
+      "node": 11870168510,
+      "lat": 30.3974157,
+      "lon": 120.0992255,
+      "ring": [
+        814,
+        1028
+      ]
+    },
+    {
+      "name": "云会",
+      "english": "Yunhui",
+      "node": 11806204511,
+      "lat": 30.4158325,
+      "lon": 120.096943,
+      "ring": [
+        801,
+        909
+      ]
+    },
+    {
+      "name": "东山漾",
+      "english": "Dongshanyang",
+      "node": 11816124550,
+      "lat": 30.4290147,
+      "lon": 120.0929764,
+      "ring": [
+        780,
+        828
+      ]
+    },
+    {
+      "name": "仁和",
+      "english": "Renhe",
+      "node": 14429721136,
+      "lat": 30.4438143,
+      "lon": 120.086618,
+      "ring": [
+        743,
+        733
+      ]
+    },
+    {
+      "name": "启航路",
+      "english": "Qihang Road",
+      "node": 11816124548,
+      "lat": 30.4529713,
+      "lon": 120.0717405,
+      "ring": [
+        662,
+        674
+      ]
+    },
+    {
+      "name": "八字桥",
+      "english": "Baziqiao",
+      "node": 14429805509,
+      "lat": 30.4738296,
+      "lon": 120.0296281,
+      "ring": [
+        422,
+        543
+      ]
+    },
+    {
+      "name": "下渚湖",
+      "english": "Xiazhuhu",
+      "node": 14429805599,
+      "lat": 30.4909304,
+      "lon": 120.0068304,
+      "ring": [
+        300,
+        395
+      ]
+    },
+    {
+      "name": "舞阳",
+      "english": "Wuyang",
+      "node": 14429805604,
+      "lat": 30.5082301,
+      "lon": 119.971027,
+      "ring": [
+        104,
+        305
+      ]
+    },
+    {
+      "name": "地信小镇",
+      "english": "Geographic Information Town",
+      "node": 14429805609,
+      "lat": 30.5195118,
+      "lon": 119.9725161,
+      "ring": [
+        108,
+        245
+      ]
+    },
+    {
+      "name": "春晖公园",
+      "english": "Chunhui Park",
+      "node": 14427735439,
+      "lat": 30.537982,
+      "lon": 119.9745829,
+      "ring": [
+        118,
+        128
+      ]
+    },
+    {
+      "name": "德清体育中心",
+      "english": "Deqing Sports Center",
+      "node": 14429805610,
+      "lat": 30.5459798,
+      "lon": 119.9914144,
+      "ring": [
+        204,
+        75
+      ]
+    },
+    {
+      "name": "狮子山",
+      "english": "Shizishan",
+      "node": 14429805611,
+      "lat": 30.5463822,
+      "lon": 120.0041464,
+      "ring": [
+        288,
+        72
+      ],
+      "reserved": true
+    },
+    {
+      "name": "浙工大莫干山校区",
+      "english": "Moganshan Campus, Zhejiang University of Technology",
+      "node": 14429805612,
+      "lat": 30.5511922,
+      "lon": 120.0321505,
+      "ring": [
+        440,
+        43
+      ]
+    },
+    {
+      "name": "德清高铁站",
+      "english": "Deqing Railway Station",
+      "node": 14429805613,
+      "lat": 30.5466271,
+      "lon": 120.054534,
+      "ring": [
+        566,
+        77
+      ]
+    }
+  ],
+  "notice": "https://www.hzzx.gov.cn/cshz/content/2026-12/22/content_9441010.htm"
+}

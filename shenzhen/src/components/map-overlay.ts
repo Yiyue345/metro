@@ -104,7 +104,10 @@ export function createMapOverlay(
       for (const { element, registration: { origin, east }, width } of layers) {
         const start = map.project([origin.lon, origin.lat]);
         const end = map.project([east.lon, east.lat]);
-        element.style.transform = `translate(${start.x}px, ${start.y}px) scale(${(end.x - start.x) / width})`;
+        const scale = (end.x - start.x) / width;
+        // The registered origin is diagram (0, 0), even if the viewBox extends north.
+        const top = start.y + element.viewBox.baseVal.y * scale;
+        element.style.transform = `translate(${start.x}px, ${top}px) scale(${scale})`;
       }
     },
     updateZoom(level: number) {
